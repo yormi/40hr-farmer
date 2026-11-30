@@ -4,20 +4,7 @@ Landing page, HubSpot funnel, and email automation for the 40hr Farmer coaching 
 
 ## Read before you write copy, design, or pitch anything
 
-These are the shared brand foundations. Always consult them before producing copy, imagery choices, or funnel changes.
-
-Brand foundations live in the `brand/` submodule. Public site: https://brand.orisha.io/. If the submodule is missing, run `git submodule update --init`.
-
-- [`brand/docs/brand/purpose.md`](brand/docs/brand/purpose.md) — Orisha mission, the Playbook, and the strategic path.
-- [`brand/docs/brand/positioning.md`](brand/docs/brand/positioning.md) — Pressure-relief-through-yield thesis and why greenhouse tomatoes are the lever.
-- [`brand/docs/brand/products.md`](brand/docs/brand/products.md) — Program pricing, GFM partnership, Helper and Chief Grower details.
-- [`brand/docs/brand/ideal-farmer.md`](brand/docs/brand/ideal-farmer.md) — Who the program is for and who it is not for.
-- [`brand/docs/brand/voice-and-values.md`](brand/docs/brand/voice-and-values.md) — Voice, style rules, positioning, scarcity, testimonials, red lines.
-- [`brand/docs/brand/email-sequences.md`](brand/docs/brand/email-sequences.md) — How we structure multi-email funnels (5-email arc, mechanics, what we do not do).
-- [`brand/docs/brand/visual-design.md`](brand/docs/brand/visual-design.md) — Quiet farm journal aesthetic.
-- [`brand/docs/internal/story-and-origin.md`](brand/docs/internal/story-and-origin.md) — Canonical 2024/2025 timeline, Drew, Gordon, consulting facts. Not published.
-- [`brand/docs/internal/drew-raw-notes.md`](brand/docs/internal/drew-raw-notes.md) — Drew's raw 2025 season field notes (archival source). Not published.
-- [`brand/docs/internal/gordon-raw-notes.md`](brand/docs/internal/gordon-raw-notes.md) — Gordon's raw 2025 weekly check-ins from Ten Mothers Farm (archival source). Not published.
+Brand foundations live in the `40hr-brand` skill (`~/.claude/skills/40hr-brand/`, source in the `claude-skills` repo). Load it before producing copy, imagery choices, or funnel changes. The `brand/` submodule and https://brand.orisha.io/ are frozen; don't read or edit them.
 
 ## Non-negotiables (inline, because they are easy to forget)
 
@@ -91,6 +78,6 @@ Push the current branch to staging with:
 - `email/compliance-footer.html` — CASL footer for marketing sends (Postmark unsubscribe token wired)
 - `outline/` — video outlines for the program (3-5 min). See `outline/CLAUDE.md`.
 - `docs/utm-links.md` — UTM scheme + canonical tagged URLs for the waitlist
-- `brand/` — brand foundations submodule (read these, see top of file)
+- `brand/` — frozen brand submodule (feeds brand.orisha.io). Ignore; use the `40hr-brand` skill.
 - `assets/clients/ferme-decembre/` — farm photography
 - `scripts/` — repo-wide utilities (dev server, doc map, staging deploy, ESP↔HubSpot unsubscribe sync scaffold)

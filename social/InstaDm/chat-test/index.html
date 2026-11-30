@@ -657,23 +657,68 @@ function edgeGeometry(from, fromHeight, to, toHeight, isBlocked) {
   return { points: [start, { x: start.x, y: start.y + reach }, { x: end.x, y: end.y - reach }, end], t: 0.62 };
 }
 
+// Columns follow the flow; each fork branch gets its own lane below. Wraps into bands that fit the pane width.
 function arrange(sequence, heights, layoutWidth, layoutHeight) {
-  const columns = Math.max(1, Math.min(sequence.length, Math.floor((layoutWidth - 2 * MARGIN + MIN_NODE_GAP) / (NODE_WIDTH + MIN_NODE_GAP))));
+  const columns = Math.max(1, Math.floor((layoutWidth - 2 * MARGIN + MIN_NODE_GAP) / (NODE_WIDTH + MIN_NODE_GAP)));
+  const depth = new Map();
+  const depthOf = (block) => {
+    if (depth.has(block.id)) return depth.get(block.id);
+    const parents = plan.filter((other) => other.next.some((edge) => edge.target === block.id));
+    depth.set(block.id, 0); // guards against loops
+    const value = parents.length ? Math.max(...parents.map(depthOf)) + 1 : 0;
+    depth.set(block.id, value);
+    return value;
+  };
+  sequence.forEach(depthOf);
+  const lane = new Map();
+  const parentLane = new Map();
+  let lanes = 0;
+  const assign = (block, blockLane) => {
+    if (lane.has(block.id)) return;
+    lane.set(block.id, blockLane);
+    block.next.forEach((edge, index) => {
+      const target = findBlock(edge.target);
+      if (!target || lane.has(target.id)) return;
+      if (index === 0) return assign(target, blockLane);
+      parentLane.set(lanes, blockLane);
+      assign(target, lanes++);
+    });
+  };
+  for (const block of sequence) if (!lane.has(block.id)) assign(block, lanes++);
+
+  const bands = [];
+  for (const block of sequence) {
+    const band = Math.floor(depth.get(block.id) / columns);
+    (bands[band] ??= []).push(block);
+  }
+  const clamp = (value, low, high) => Math.min(high, Math.max(low, value));
+  const usedColumns = Math.min(columns, Math.max(...sequence.map((block) => depth.get(block.id))) + 1);
+  const gap = usedColumns > 1 ? clamp((layoutWidth - 2 * MARGIN - usedColumns * NODE_WIDTH) / (usedColumns - 1), MIN_NODE_GAP, MAX_NODE_GAP) : 0;
+  const left = Math.max(MARGIN, (layoutWidth - (usedColumns * NODE_WIDTH + (usedColumns - 1) * gap)) / 2);
+  // Lanes share a row when their columns don't overlap; a branch stays below the lane it forks from.
   const rows = [];
-  for (let index = 0; index < sequence.length; index += columns) rows.push(sequence.slice(index, index + columns));
+  for (const band of bands.filter(Boolean)) {
+    const bandRows = [];
+    const laneRow = new Map();
+    for (const bandLane of [...new Set(band.map((block) => lane.get(block.id)))].sort((a, b) => a - b)) {
+      const members = band.filter((block) => lane.get(block.id) === bandLane);
+      const columnsUsed = members.map((block) => depth.get(block.id));
+      const from = Math.min(...columnsUsed) - 1;
+      const to = Math.max(...columnsUsed) + 1;
+      let row = laneRow.has(parentLane.get(bandLane)) ? laneRow.get(parentLane.get(bandLane)) + 1 : 0;
+      while (bandRows[row]?.some((block) => depth.get(block.id) >= from && depth.get(block.id) <= to)) row++;
+      (bandRows[row] ??= []).push(...members);
+      laneRow.set(bandLane, row);
+    }
+    rows.push(...bandRows.filter(Boolean));
+  }
   const rowHeights = rows.map((row) => Math.max(...row.map((block) => heights.get(block.id))));
   const totalHeight = rowHeights.reduce((sum, rowHeight) => sum + rowHeight, 0);
-  const clamp = (value, low, high) => Math.min(high, Math.max(low, value));
   const rowGap = rows.length > 1 ? clamp((layoutHeight - 2 * MARGIN - totalHeight) / (rows.length - 1), MIN_ROW_GAP, MAX_ROW_GAP) : 0;
-  const gap = columns > 1 ? clamp((layoutWidth - 2 * MARGIN - columns * NODE_WIDTH) / (columns - 1), MIN_NODE_GAP, MAX_NODE_GAP) : 0;
-  const left = Math.max(MARGIN, (layoutWidth - (columns * NODE_WIDTH + (columns - 1) * gap)) / 2);
   const positions = new Map();
   let top = rows.length > 1 ? MARGIN : Math.max(MARGIN, (layoutHeight - (rowHeights[0] ?? 0)) / 2);
   rows.forEach((row, rowIndex) => {
-    row.forEach((block, column) => {
-      const slot = rowIndex % 2 ? columns - 1 - column : column;
-      positions.set(block.id, { x: left + slot * (NODE_WIDTH + gap), y: top });
-    });
+    for (const block of row) positions.set(block.id, { x: left + (depth.get(block.id) % columns) * (NODE_WIDTH + gap), y: top });
     top += rowHeights[rowIndex] + rowGap;
   });
   const neededHeight = 2 * MARGIN + totalHeight + Math.max(0, rows.length - 1) * MIN_ROW_GAP;

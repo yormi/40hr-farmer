@@ -2,9 +2,9 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import type { IncomingHttpHeaders } from "node:http";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import type { Block } from "./server.ts";
+import type { Beat, Block } from "./server.ts";
 
-type Config = { plan: Block[]; tone: string; instructions: string };
+type Config = { plan: Block[]; tone: string; instructions: string; story?: Beat[] };
 type Message = { role: "user" | "assistant"; content: string };
 type Collected = Record<string, string>;
 type StoredMessage = Message & { at: string; step?: number | null };
@@ -62,7 +62,7 @@ async function fetchProfile(contactId: string) {
   });
   if (!response.ok) throw new Error(`HTTP ${response.status}`);
   const { data } = await response.json();
-  return { firstName: data.first_name ?? "", lastName: data.last_name ?? "", username: data.ig_username ?? "" };
+  return { firstName: data.first_name ?? "", lastName: data.last_name ?? "", username: data.ig_username ?? "", lastText: (data.last_input_text ?? "") as string };
 }
 
 // Visible part: from the PROFIT comment until 24 hours after the turn that completed the plan.
@@ -121,18 +121,28 @@ function delayBefore(previousMessage: string) {
   return Math.min(4000, Math.max(1200, 800 + 40 * previousMessage.length));
 }
 
-function buildContent(texts: string[], quickReplies: string[], linkButtons: LinkButton[]) {
+// A reply like "[image: name]" becomes that image, found by name in the plan.
+function imageUrl(text: string, config: Config) {
+  const name = /^\[image:\s*(.+?)\s*\]$/.exec(text.trim())?.[1];
+  const image = name && config.plan.flatMap((block) => block.images ?? []).find((candidate) => candidate.name === name);
+  return image ? `${process.env.PUBLIC_URL ?? "https://172-105-6-173.ip.linodeusercontent.com"}${image.url}` : null;
+}
+
+function buildContent(texts: string[], quickReplies: string[], linkButtons: LinkButton[], config: Config) {
   return {
-    messages: texts.map((text) => ({ type: "text", text, buttons: linkButtons.map((button) => ({ type: "url", ...button })) })),
+    messages: texts.map((text) => {
+      const url = imageUrl(text, config);
+      return url ? { type: "image", url } : { type: "text", text, buttons: linkButtons.map((button) => ({ type: "url", ...button })) };
+    }),
     actions: [],
     // The flow's External Request forwards the tapped caption to /ig-inbound.
     quick_replies: quickReplies.map((caption) => ({ type: "flow", caption, target: QUICK_REPLY_FLOW })),
   };
 }
 
-async function sendMessage(contactId: string, text: string, quickReplies: string[], linkButtons: LinkButton[]) {
+async function sendMessage(contactId: string, text: string, quickReplies: string[], linkButtons: LinkButton[], config: Config) {
   const baseUrl = process.env.MANYCHAT_API_URL ?? "https://api.manychat.com";
-  const content = { type: "instagram", ...buildContent([text], quickReplies, linkButtons) };
+  const content = { type: "instagram", ...buildContent([text], quickReplies, linkButtons, config) };
   const response = await fetch(`${baseUrl}/fb/sending/sendContent`, {
     method: "POST",
     headers: { "Content-Type": "application/json", Authorization: `Bearer ${process.env.MANYCHAT_API_KEY}` },
@@ -179,7 +189,8 @@ export async function receiveInbound(inbound: Inbound, runChat: RunChat) {
   latestRun.set(contactId, run);
   const growers = loadGrowers();
   const opening = inbound.trigger === "profit_comment";
-  const text = opening ? OPENING : inbound.text?.trim();
+  // Without "text" in the body, read it from ManyChat: a multi-line text breaks ManyChat's JSON body.
+  const text = opening ? OPENING : (inbound.text ?? (await fetchProfile(contactId).catch(() => null))?.lastText)?.trim();
   if (!text) return;
   if (!opening && !growers[contactId]) return console.log(`ig-inbound: ignored ${contactId}, no conversation`);
   const now = new Date().toISOString();
@@ -223,7 +234,7 @@ export async function receiveInbound(inbound: Inbound, runChat: RunChat) {
         break;
       }
       const isLast = index === turn.replies.length - 1;
-      await sendMessage(contactId, reply, isLast ? quickReplies : [], isLast ? turn.linkButtons : []);
+      await sendMessage(contactId, reply, isLast ? quickReplies : [], isLast ? turn.linkButtons : [], config);
       sent++;
     }
     status ||= `SUCCEEDED, ${sent} sent`;

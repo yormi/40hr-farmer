@@ -52,7 +52,7 @@ WantedBy=multi-user.target
 UNIT
 cat > /etc/caddy/Caddyfile <<'CADDY'
 $DOMAIN {
-	@inbound path /ig-inbound
+	@inbound path /ig-inbound /images/*
 	handle @inbound {
 		reverse_proxy 127.0.0.1:8791
 	}

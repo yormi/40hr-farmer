@@ -1,5 +1,8 @@
 # Ideas
 
+- Reuse the Sisyphus image: farmers as the modern Sisyphus. Show the way out with the same strategy idea (focus your energy where it has the biggest impact instead of spreading it), then bring people toward tomatoes.
+- Reuse the juggler with 27 balls: ask farmers if they feel like that. If they do, show the way out: stop spreading your energy across 27 things to improve on the farm, find the one place with the most leverage, and put all your energy there until you're excellent at it.
+
 - Hook with profitability
 - ouverture partnership
     - "Want help to adapt numbers to your farm ? It's free!"

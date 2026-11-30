@@ -180,7 +180,7 @@ async function reviewPrompt(prompt: string, history: Anthropic.MessageParam[]) {
     model: CHAT_MODEL,
     max_tokens: 16000,
     system: `You help a French Canadian founder polish Instagram DM copy sent to small tomato growers.
-The prompt below tells a chatbot what to send. Look at the messages it will send, usually in quotes.
+The prompt below tells a chatbot what to send. Review only the text inside quotes "": those are the messages sent. Never change the instructions outside quotes.
 Suggest simpler, more native English. Keep the meaning, emojis and {{placeholders}}. No dashes. Casual DM tone, short.
 Only suggest changes worth making. Copy each "before" exactly from the prompt, as short as possible but unique.
 When the user discusses, answer and update the full list of suggestions.

@@ -13,8 +13,8 @@
   ::-webkit-scrollbar-thumb { background: #dde2e6; border: 3px solid transparent; border-radius: 999px; background-clip: content-box; }
   ::-webkit-scrollbar-thumb:hover { background: #c4cbd1; background-clip: content-box; }
   body { font-family: system-ui, -apple-system, "Inter", sans-serif; font-size: 15px; line-height: 1.5; background: #f7f9f8; margin: 0; color: #1a1f24; }
-  .app { display: grid; grid-template-columns: 2fr 1fr 1fr; height: 100vh; }
-  .pane { display: flex; flex-direction: column; min-height: 0; overflow-y: auto; padding: 32px 28px; }
+  .app { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr); height: 100vh; }
+  .pane { display: flex; flex-direction: column; min-height: 0; overflow-y: auto; scrollbar-gutter: stable; padding: 32px 28px; }
   .plan-pane { border-right: 1px solid #eef1f3; overflow: hidden; }
   .detail-pane, .chat-pane { background: #fff; }
   .chat-pane { border-left: 1px solid #eef1f3; }
@@ -97,7 +97,7 @@
   .variable-row { display: flex; flex-direction: column; gap: 2px; margin-top: 10px; }
   .variable-row input { font: inherit; font-size: 13px; padding: 6px 10px; border: 1px solid #e3e8eb; border-radius: 8px; }
   .variable-row .muted { font-size: 12px; }
-  #variablesPanel[hidden], #storyPanel[hidden], #autoArrange[hidden] { display: none; }
+  #variablesPanel[hidden], #storyPanel[hidden], #notesPanel[hidden], #autoArrange[hidden] { display: none; }
   .graph[hidden], .story-view[hidden] { display: none; }
   .story-view { flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: 8px; }
   .beat-frame-label { position: absolute; z-index: 3; background: #fff; border: 0; padding: 2px 8px; border-radius: 8px; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; cursor: pointer; }
@@ -174,6 +174,7 @@
         <button class="secondary" id="instructionsItem">Instructions</button>
         <button class="secondary" id="storyItem">Story</button>
         <button class="secondary" id="variablesItem">Variables</button>
+        <button class="secondary" id="notesItem">Notes</button>
         <button class="secondary icon" id="addBlock" title="Add block" aria-label="Add block"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
         <button class="secondary" id="autoArrange">Auto-arrange</button>
         <span class="zoom-controls" id="zoomControls"><button class="secondary icon" id="zoomOut" title="Zoom out" aria-label="Zoom out">−</button><button class="secondary icon" id="zoomIn" title="Zoom in" aria-label="Zoom in">+</button></span>
@@ -209,6 +210,12 @@
       <h2>Variables</h2>
       <div class="muted">Info recorded by the blocks. Renaming one renames it across the whole plan.</div>
       <div id="variablesList"></div>
+    </div>
+    <div class="detail-panel" id="notesPanel" hidden>
+      <div class="field">
+        <label for="notesInput">Notes</label>
+        <textarea class="fill" id="notesInput" placeholder="Text to keep for later"></textarea>
+      </div>
     </div>
   </section>
   <section class="pane chat-pane">
@@ -265,6 +272,14 @@ const graph = document.getElementById("graph");
 const blockPanel = document.getElementById("blockPanel");
 const instructionsPanel = document.getElementById("instructionsPanel");
 const variablesPanel = document.getElementById("variablesPanel");
+const notesPanel = document.getElementById("notesPanel");
+const notesInput = document.getElementById("notesInput");
+notesInput.value = readStored("notes") ?? "";
+notesInput.addEventListener("input", () => {
+  notes = notesInput.value;
+  writeStored("notes", notes);
+  recordHistory();
+});
 const storyPanel = document.getElementById("storyPanel");
 const instructionsInput = document.getElementById("instructionsInput");
 const toneInput = document.getElementById("toneInput");
@@ -348,11 +363,12 @@ let plan = loadPlan();
 let story = JSON.parse(readStored("story") ?? "[]");
 let tone = readStored("tone") ?? DEFAULT_TONE;
 let instructions = readStored("instructions") ?? "";
+let notes = readStored("notes") ?? "";
 let undoStack = [];
 let redoStack = [];
 let committedState = currentState();
 let typingElement = null;
-let detailPage = null; // "variables" | "story" | null
+let detailPage = null; // "variables" | "story" | "beat" | "notes" | null
 let selectedIndex = loadSelectedIndex();
 let collected = {};
 let messages = [{ role: "user", content: START }];
@@ -378,7 +394,7 @@ function scheduleServerSave() {
   setSaveStatus("Saving…");
   serverSaveTimer = setTimeout(async () => {
     try {
-      const { ok } = await post("/config", { plan, tone, instructions, story });
+      const { ok } = await post("/config", { plan, tone, instructions, story, notes });
       setSaveStatus(ok ? "Saved" : "Save failed", !ok);
     } catch {
       setSaveStatus("Save failed", true);
@@ -387,7 +403,7 @@ function scheduleServerSave() {
 }
 
 function currentState() {
-  return JSON.stringify({ plan, tone, instructions, story });
+  return JSON.stringify({ plan, tone, instructions, story, notes });
 }
 
 function isTextField(node) {
@@ -418,7 +434,10 @@ function restoreState(fromStack, toStack) {
   typingElement = null;
   ({ plan, tone, instructions } = JSON.parse(committedState));
   story = JSON.parse(committedState).story ?? [];
+  notes = JSON.parse(committedState).notes ?? "";
   writeStored("story", JSON.stringify(story));
+  writeStored("notes", notes);
+  notesInput.value = notes;
   persistHistory();
   writeStored("plan", JSON.stringify(plan));
   writeStored("tone", tone);
@@ -932,6 +951,7 @@ function renderBeatGraph() {
 }
 
 function renderGraph() {
+  if (graph.hidden) return;
   instructionsItem.classList.toggle("selected", selectedIndex === -1 && !detailPage);
   document.getElementById("zoomControls").hidden = !beatMode();
   document.getElementById("autoArrange").hidden = beatMode(); // beat view lays itself out
@@ -1477,13 +1497,18 @@ function renderDetail() {
   showReview(false);
   variablesPanel.hidden = detailPage !== "variables";
   storyPanel.hidden = detailPage !== "story" && detailPage !== "beat";
+  notesPanel.hidden = detailPage !== "notes";
+  document.getElementById("notesItem").classList.toggle("selected", detailPage === "notes");
   document.getElementById("variablesItem").classList.toggle("selected", detailPage === "variables");
   document.getElementById("storyItem").classList.toggle("selected", detailPage === "story");
+  const graphWasHidden = graph.hidden;
   graph.hidden = detailPage === "story";
+  if (graphWasHidden && !graph.hidden) renderGraph(); // it was laid out at zero size while hidden
   document.getElementById("storyView").hidden = detailPage !== "story";
   if (detailPage) {
     instructionsPanel.hidden = blockPanel.hidden = true;
     if (detailPage === "beat") return renderBeatDetail();
+    if (detailPage === "notes") return;
     return detailPage === "story" ? renderStory() : renderVariables();
   }
   instructionsPanel.hidden = selectedIndex !== -1;
@@ -1779,7 +1804,7 @@ form.addEventListener("submit", (event) => {
 });
 
 instructionsItem.addEventListener("click", () => selectBlock(-1));
-for (const page of ["variables", "story"]) {
+for (const page of ["variables", "story", "notes"]) {
   document.getElementById(page + "Item").addEventListener("click", () => {
     if (detailPage === page) return selectBlock(-1); // second click goes back to the plan
     selectBlock(-1);
@@ -1876,7 +1901,10 @@ fetch("/config").then(async (response) => {
       tone = config.tone ?? DEFAULT_TONE;
       instructions = config.instructions ?? "";
       story = config.story ?? [];
+      notes = config.notes ?? "";
       writeStored("story", JSON.stringify(story));
+      writeStored("notes", notes);
+      notesInput.value = notes;
       writeStored("plan", JSON.stringify(plan));
       writeStored("tone", tone);
       writeStored("instructions", instructions);

@@ -4,7 +4,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import type { Beat, Block } from "./server.ts";
 
-type Config = { plan: Block[]; tone: string; instructions: string; story?: Beat[] };
+type Config = { plan: Block[]; tone: string; instructions: string; story?: Beat[]; notes?: string };
 type Message = { role: "user" | "assistant"; content: string };
 type Collected = Record<string, string>;
 type StoredMessage = Message & { at: string; step?: number | null };

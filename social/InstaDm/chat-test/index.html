@@ -1706,6 +1706,8 @@ function renderDetail() {
     promptInput.addEventListener("input", checkPlaceholders);
     checkPlaceholders();
     promptLabel.append(emojiButton, pauseButton, reviewButton, variableButton);
+    // Keep focus in the prompt: its blur re-renders and swallowed the first click.
+    for (const button of [emojiButton, pauseButton, reviewButton, variableButton]) button.addEventListener("mousedown", (event) => event.preventDefault());
     promptField.append(promptLabel, picker, variableMenu, withPills(promptInput), placeholderWarning);
     queueMicrotask(() => renderReview(block, promptInput));
   } else promptField.append(promptLabel, promptInput);

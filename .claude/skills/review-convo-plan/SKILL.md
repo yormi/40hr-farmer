@@ -15,7 +15,7 @@ description: Review the Instagram DM conversation plan (ManyChat + Claude funnel
     print(f'\n=== {i} [{b[\"type\"]}] {b[\"title\"]} -> {[(ids.get(e[\"target\"]),e[\"condition\"]) for e in b[\"next\"]]}')
     print(b['prompt']); print('INFO:',b['info'],'QR:',b.get('quickReplies'),'LINKS:',b.get('linkButtons'),'TODO:',b.get('todo'))"
   ```
-- Read `brand/docs/brand/voice-and-values.md`, `ideal-farmer.md`.
+- Read `~/.claude/skills/40hr-brand/reference/voice-and-values.md`, `ideal-farmer.md`.
 - Walk the graph from the start block (no incoming link) → write the farmer's path in order.
 
 ## Check, in the farmer's order

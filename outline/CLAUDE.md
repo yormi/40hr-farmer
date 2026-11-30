@@ -19,16 +19,16 @@ For Month 2+ videos, casting (one or two people), per-beat speaker tags, and the
 ## Non-negotiables for outlines
 
 - **Story first.** Open with a real, specific scene (named farmer when possible; Guillaume's own field anecdote when not). Lecture is the failure mode.
-- **Felt stake.** Every number paired with what it means in lived terms. See `brand/docs/brand/voice-and-values.md` and the "numbers need felt translation" rule.
+- **Felt stake.** Every number paired with what it means in lived terms. See `~/.claude/skills/40hr-brand/reference/voice-and-values.md` and the "numbers need felt translation" rule.
 - **Never extrapolate.** Only what the farmer actually said or reported (no inferred feelings or lifestyle), even when thesis-consistent.
 - **One action per video.** Conclude with one concrete thing the viewer does this week, not a list.
-- **Brand voice.** Quiet farm journal, not agronomy lecture. See `brand/docs/brand/voice-and-values.md`.
+- **Brand voice.** Quiet farm journal, not agronomy lecture. See `~/.claude/skills/40hr-brand/reference/voice-and-values.md`.
 - **No dashes** in copy output. Use commas, periods, colons, or rewrite.
 
 ## Sources for hook stories
 
 Pull named-farmer moments from:
 
-- `brand/docs/brand/farmer-voices.md` — verbatim public quotes by theme.
-- `brand/docs/internal/drew-raw-notes.md`, `gordon-raw-notes.md` — raw season notes (internal source, paraphrase carefully and verify before publishing).
-- `brand/docs/internal/drew-video-transcript.md` — Drew's video transcript.
+- `~/.claude/skills/40hr-brand/reference/farmer-voices.md` — verbatim public quotes by theme.
+- `~/.claude/skills/40hr-brand/internal/drew-raw-notes.md`, `gordon-raw-notes.md` — raw season notes (internal source, paraphrase carefully and verify before publishing).
+- `~/.claude/skills/40hr-brand/internal/drew-video-transcript.md` — Drew's video transcript.

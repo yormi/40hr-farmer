@@ -26,7 +26,7 @@ This doc is **method only** — reusable across any fit-determination asset (lan
    Do this every iteration, not just the first. Don't rely on remembering — lay out intent + needs explicitly every time, then evaluate. Keeps drift out.
 5. **Scannable structure + progressive disclosure.** Break each locked draft into a layered shape the eye can walk: headline → one-line hook → optional detail. No text-walls. Nothing load-bearing buried below the fold of the section.
    - 5.1 **Refine the draft** inside the new shape. Words often shrink once structure is clear.
-6. **Render HTML.** Build it in `index.html`. Style-check against `~/.claude/skills/40hr-brand/reference/visual-design.md`.
+6. **Render HTML.** Build it in `index.html`. Style-check against `.claude/skills/40hr-brand/reference/visual-design.md`.
 
 Between steps: if the next step exposes a weakness in the previous one, go back and fix it before moving forward. It's cheaper than fixing it after render.
 

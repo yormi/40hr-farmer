@@ -15,7 +15,7 @@ Everything for the 40hr Farmer landing page rework.
 - When a subsection locks, write the prose into `outline.md` under the matching section **immediately**. Don't let locked work live only in conversation memory.
 - When the outline and locked prose drift on facts (personnel, numbers, cadence), locked prose wins. Update the outline's beat text to match and flag the change with a `**Drift note:**` line.
 - `process.md` describes method only. Don't store page-specific drafts or locked copy there. If `outline.md` ever feels too crowded with method, revisit the split.
-- Brand/story canon (Drew raw notes, Gordon raw notes, Scott Sigurdson, story-and-origin) stays in `~/.claude/skills/40hr-brand/internal/` in the brand submodule. Don't duplicate it here; extract pull-quotes into `sources/` when a quote is being used in landing copy.
+- Brand/story canon (Drew raw notes, Gordon raw notes, Scott Sigurdson, story-and-origin) stays in `.claude/skills/40hr-brand/internal/` in the brand submodule. Don't duplicate it here; extract pull-quotes into `sources/` when a quote is being used in landing copy.
 
 ## Future pages
 

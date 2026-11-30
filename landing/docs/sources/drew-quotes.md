@@ -1,7 +1,7 @@
 # Drew & Allison video, curated quotes
 
 **Source:** `assets/clients/drew/Drew - Ghost House Farm/Ghostfarm-fullvideo.mp4` (8:35)
-**Full transcript:** `~/.claude/skills/40hr-brand/internal/drew-video-transcript.md`
+**Full transcript:** `.claude/skills/40hr-brand/internal/drew-video-transcript.md`
 
 All quotes verbatim from the auto-transcript. Minor transcription artifacts (Orisha misheard as "Arisha/Aresha/reshape", Drew as "Adrian/Joanne", humidity as "community", varietal as "rival") are corrected inline in brackets where the meaning would otherwise be lost. Nothing else is paraphrased.
 

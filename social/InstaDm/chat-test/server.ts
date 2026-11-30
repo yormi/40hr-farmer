@@ -44,7 +44,7 @@ const TurnSchema = z.object({
   step: z.number().int().describe("Number of the plan step this turn's messages belong to, 0 when the plan is complete"),
   collected: z
     .array(z.object({ field: z.string(), value: z.string() }))
-    .describe("Info learned or corrected this turn. field is the variable name exactly, without the format"),
+    .describe("Info learned or corrected this turn. field is the variable name exactly, without the format. value is written in the variable's format when it has one, e.g. \"1st week of May\", never a week number"),
 });
 
 if (existsSync(secretsFile)) process.loadEnvFile(secretsFile);
@@ -133,12 +133,12 @@ async function makeDummyValues(labels: string[]) {
   const response = await client.messages.parse({
     model: TITLE_MODEL,
     max_tokens: 4000,
-    system: "Invent a realistic answer for each field, as a small tomato grower would type it in a chat. A few words at most, like '120k USD' or '30,000'. Use the field names exactly.",
+    system: "Invent a realistic answer for each field, as a small tomato grower would type it in a chat. A few words at most, like '120k USD' or '30,000'. Use the field names exactly. A field written 'name | format' takes an answer in that format, and its field is the name alone.",
     messages: [{ role: "user", content: JSON.stringify(labels) }],
     output_config: { format: zodOutputFormat(DummySchema) },
   });
   const entries = response.parsed_output?.values ?? [];
-  return { values: Object.fromEntries(entries.map((entry) => [entry.field, entry.value])) };
+  return { values: Object.fromEntries(entries.map((entry) => [entry.field.split("|")[0].trim(), entry.value])) };
 }
 
 async function makeTitle(text: string, kind: string) {

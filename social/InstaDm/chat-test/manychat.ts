@@ -184,8 +184,6 @@ export async function receiveInbound(inbound: Inbound, runChat: RunChat) {
   if (inbound.contact_id === undefined) return console.log("ig-inbound: no contact_id");
   const contactId = String(inbound.contact_id);
   const username = (inbound.ig_username ?? "").replace(/^@/, "").toLowerCase();
-  const allowed = (process.env.ALLOWED_USERNAMES ?? "").split(",").map((handle) => handle.trim().replace(/^@/, "").toLowerCase());
-  if (!username || !allowed.includes(username)) return console.log(`ig-inbound: blocked ${contactId} @${username}`);
   const config = readJson<Config | null>(configFile, null);
   if (!config) return console.log("ig-inbound: no plan saved yet, press 'Use for ManyChat' in the app");
 

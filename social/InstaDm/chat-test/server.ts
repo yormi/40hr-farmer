@@ -98,6 +98,7 @@ function buildSystemPrompt(plan: Block[], collected: Record<string, string>, ton
 ${steps}
 
 ${collectedSection}A reply that is exactly [image: name] sends that image.
+A reply that is exactly [pause] adds a dramatic pause before the next message.
 
 When a step is done, continue in the same turn with the next step's messages. No filler like "Let's keep going". When the plan ends, send only the last step's messages and nothing after them.
 

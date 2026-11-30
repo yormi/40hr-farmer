@@ -121,6 +121,10 @@ function delayBefore(previousMessage: string) {
   return Math.min(4000, Math.max(1200, 800 + 40 * previousMessage.length));
 }
 
+// A reply that is exactly "[pause]" sends nothing and holds the next message longer.
+const PAUSE_MS = 5000;
+const isPause = (text: string) => text.trim() === "[pause]";
+
 // A reply like "[image: name]" becomes that image, found by name in the plan.
 function imageUrl(text: string, config: Config) {
   const name = /^\[image:\s*(.+?)\s*\]$/.exec(text.trim())?.[1];
@@ -227,13 +231,19 @@ export async function receiveInbound(inbound: Inbound, runChat: RunChat) {
   let sent = 0;
   let status = "";
   try {
-    for (const [index, reply] of turn.replies.entries()) {
-      if (index > 0) await new Promise((resolve) => setTimeout(resolve, delayBefore(turn.replies[index - 1])));
+    const replies: string[] = [];
+    const pausedBefore = new Set<number>();
+    for (const reply of turn.replies) {
+      if (isPause(reply)) pausedBefore.add(replies.length);
+      else replies.push(reply);
+    }
+    for (const [index, reply] of replies.entries()) {
+      if (index > 0) await new Promise((resolve) => setTimeout(resolve, delayBefore(replies[index - 1]) + (pausedBefore.has(index) ? PAUSE_MS : 0)));
       if (latestRun.get(contactId) !== run) {
         status = `CANCELLED by a newer message, ${sent} sent`;
         break;
       }
-      const isLast = index === turn.replies.length - 1;
+      const isLast = index === replies.length - 1;
       await sendMessage(contactId, reply, isLast ? quickReplies : [], isLast ? turn.linkButtons : [], config);
       sent++;
     }

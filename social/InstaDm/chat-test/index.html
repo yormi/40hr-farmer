@@ -39,13 +39,17 @@
   label { display: block; font-size: 12px; font-weight: 600; letter-spacing: .02em; color: #5b6570; margin: 24px 0 8px; }
   textarea { width: 100%; font: inherit; font-size: 14px; line-height: 1.5; padding: 14px 16px; border: 1px solid #e3e8eb; border-radius: 12px; resize: vertical; }
   textarea.fill { flex: 1; resize: none; }
+  .pill-wrap { position: relative; flex: 1; display: flex; }
+  .pill-wrap textarea { position: relative; background: transparent; }
+  .pill-backdrop { position: absolute; top: 0; left: 0; box-sizing: border-box; overflow: hidden; font-size: 14px; line-height: 1.5; padding: 14px 16px; border: 1px solid transparent; white-space: pre-wrap; overflow-wrap: break-word; color: transparent; pointer-events: none; }
+  .pill { color: transparent; background: #dcefff; border-radius: 6px; box-shadow: 0 0 0 2px #dcefff; }
   textarea:focus, input:focus, select:focus { outline: none; border-color: #21b14b; box-shadow: 0 0 0 4px #e8f8ee; }
   button { padding: 10px 18px; border: 0; border-radius: 999px; background: #21b14b; color: #fff; font: inherit; font-size: 14px; cursor: pointer; }
   button.secondary { background: #fff; color: #167a33; border: 1px solid #cfeedb; }
   button.secondary.selected { background: #e8f8ee; border-color: #21b14b; }
   button:disabled { opacity: .5; }
   .toolbar { display: flex; flex-wrap: wrap; gap: 12px; }
-  .emoji-button { background: none; border: none; padding: 0 6px; cursor: pointer; font-size: 16px; }
+  .emoji-button { background: none; border: none; padding: 0 6px; cursor: pointer; font-size: 16px; color: #5b6570; font-weight: 700; }
   .emoji-popup { position: absolute; z-index: 20; }
   .field-error { color: #c0392b; font-size: 13px; white-space: pre-line; }
   textarea.invalid { border-color: #c0392b; }
@@ -75,6 +79,47 @@
   .node-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
   .node-title { font-weight: 650; font-size: 14px; line-height: 1.35; }
   .node-kind { font-size: 10px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #8a5a00; }
+  .review { flex: 1; display: flex; flex-direction: column; gap: 8px; overflow-y: auto; }
+  .review[hidden], #thread[hidden], #form[hidden], .pane-head[hidden] { display: none; }
+  .review-message { font-size: 13px; padding: 8px 12px; border-radius: 10px; background: #f3f5f6; }
+  .review-message.user { align-self: flex-end; background: #e8f8ee; }
+  .review-change { border: 1px solid #e3e8eb; border-radius: 10px; padding: 8px 12px; font-size: 13px; display: flex; flex-direction: column; gap: 4px; }
+  .review-change del { color: #c0392b; }
+  .review-change ins { color: #167a33; text-decoration: none; }
+  .review-actions { display: flex; gap: 8px; }
+  .review-actions input { flex: 1; font: inherit; font-size: 13px; padding: 6px 10px; border: 1px solid #e3e8eb; border-radius: 8px; }
+  .images { display: flex; flex-direction: column; gap: 8px; }
+  .image-item { display: flex; align-items: center; gap: 8px; font-size: 13px; }
+  .image-item img { width: 48px; height: 48px; object-fit: cover; border-radius: 6px; }
+  .image-item span { flex: 1; }
+  .bubble.image img { max-width: 220px; border-radius: 12px; display: block; }
+  .node-number { flex: none; align-self: flex-start; min-width: 20px; height: 20px; padding: 0 5px; border-radius: 10px; background: #eef1f3; color: #5b6570; font-size: 11px; font-weight: 700; line-height: 20px; text-align: center; margin-right: 6px; }
+  .variable-row { display: flex; flex-direction: column; gap: 2px; margin-top: 10px; }
+  .variable-row input { font: inherit; font-size: 13px; padding: 6px 10px; border: 1px solid #e3e8eb; border-radius: 8px; }
+  .variable-row .muted { font-size: 12px; }
+  #variablesPanel[hidden], #storyPanel[hidden] { display: none; }
+  .graph[hidden], .story-view[hidden] { display: none; }
+  .story-view { flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: 8px; }
+  .beat-row { display: flex; align-items: center; gap: 10px; text-align: left; background: #fff; color: #1a1f24; border: 1px solid #e3e8eb; border-left: 6px solid #c9d0d6; border-radius: 12px; padding: 12px 14px; font-weight: 400; }
+  .beat-row.selected { outline: 3px solid #0077aa; outline-offset: 2px; }
+  .beat-row-title { flex: 1; font-weight: 600; }
+  .beat-head { padding-left: 10px; border-radius: 4px; }
+  .beat-card { border: 1px solid #e3e8eb; border-left: 6px solid #c9d0d6; border-radius: 12px; padding: 12px 14px; margin-top: 14px; }
+  .beat-card label { margin: 10px 0 4px; }
+  .beat-card textarea { padding: 8px 10px; resize: vertical; }
+  .beat-head { display: flex; align-items: center; gap: 6px; }
+  .beat-number { font-weight: 700; color: #5b6570; }
+  .beat-title { flex: 1; font: inherit; font-weight: 600; font-size: 15px; padding: 6px 10px; border: 1px solid #e3e8eb; border-radius: 8px; }
+  .node-beat { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; }
+  #beatList > button { margin-top: 14px; }
+  .variable-menu input { margin: 8px; font: inherit; font-size: 13px; padding: 6px 10px; border: 1px solid #e3e8eb; border-radius: 8px; }
+  .variable-options { display: flex; flex-direction: column; overflow-y: auto; }
+  .variable-menu { position: absolute; z-index: 20; margin-top: 24px; display: flex; flex-direction: column; max-height: 300px; width: 320px; background: #fff; border: 1px solid #e3e8eb; border-radius: 10px; box-shadow: 0 6px 16px rgba(16, 36, 24, .12); }
+  .variable-menu[hidden] { display: none; }
+  .variable-menu button { background: none; color: #1a1f24; border: 0; border-radius: 0; padding: 8px 12px; text-align: left; font-size: 13px; }
+  .variable-menu button:hover, .variable-menu button.highlighted { background: #f3f5f6; }
+  .field-warning { color: #a86a00; font-size: 13px; margin-top: 4px; }
+  .node-todo { font-size: 12px; line-height: 1.4; margin-top: 6px; padding: 4px 6px; border-radius: 6px; background: #fff6d6; color: #7a5b00; white-space: pre-line; }
   .node-info { font-size: 12px; line-height: 1.4; font-weight: 400; color: #5b6570; }
   .node-info.done { color: #167a33; font-weight: 600; }
   .node-info.dummy { font-style: italic; }
@@ -82,7 +127,7 @@
   .node.condition { background: #fffaee; border-color: #f3dca4; }
   .node.condition.done { border-color: #bfe8cd; }
   .node.current { border: 2px solid #00a2e7; padding: 11px 13px; box-shadow: 0 0 0 4px #e6f6fc; }
-  .node.selected { outline: 2px solid #c9d0d6; outline-offset: 3px; }
+  .node.selected { outline: 3px solid #0077aa; outline-offset: 3px; box-shadow: 0 0 0 7px rgba(0, 119, 170, .15), 0 10px 24px rgba(16, 36, 24, .15); z-index: 2; }
   .node.orphan { border-style: dashed; }
   .node.drop-target { outline: 2px solid #21b14b; outline-offset: 3px; }
   .node { user-select: none; touch-action: none; }
@@ -120,9 +165,10 @@
 <div class="app">
   <nav class="pane plan-pane">
     <div class="plan-head">
-      <h2>Conversation plan</h2>
       <div class="toolbar">
         <button class="secondary" id="instructionsItem">Instructions</button>
+        <button class="secondary" id="storyItem">Story</button>
+        <button class="secondary" id="variablesItem">Variables</button>
         <button class="secondary icon" id="addBlock" title="Add block" aria-label="Add block"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
         <button class="secondary" id="autoArrange">Auto-arrange</button>
         <button class="secondary icon" id="undo" title="Undo" aria-label="Undo" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg></button>
@@ -136,6 +182,7 @@
       </div>
     </div>
     <div class="graph" id="graph"></div>
+    <div class="story-view" id="storyView" hidden></div>
   </nav>
   <section class="pane detail-pane">
     <div class="detail-panel" id="blockPanel"></div>
@@ -149,6 +196,14 @@
         <textarea class="fill" id="toneInput"></textarea>
       </div>
     </div>
+    <div class="detail-panel" id="storyPanel" hidden>
+      <div id="beatDetail"></div>
+    </div>
+    <div class="detail-panel" id="variablesPanel" hidden>
+      <h2>Variables</h2>
+      <div class="muted">Info recorded by the blocks. Renaming one renames it across the whole plan.</div>
+      <div id="variablesList"></div>
+    </div>
   </section>
   <section class="pane chat-pane">
     <div class="pane-head">
@@ -156,6 +211,7 @@
       <button class="secondary icon" id="restart" title="Restart chat" aria-label="Restart chat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></button>
     </div>
     <div id="thread"></div>
+    <div class="review" id="reviewPane" hidden></div>
     <form id="form">
       <input id="input" autocomplete="off" placeholder="Type a message">
       <button id="send">Send</button>
@@ -202,9 +258,12 @@ const instructionsItem = document.getElementById("instructionsItem");
 const graph = document.getElementById("graph");
 const blockPanel = document.getElementById("blockPanel");
 const instructionsPanel = document.getElementById("instructionsPanel");
+const variablesPanel = document.getElementById("variablesPanel");
+const storyPanel = document.getElementById("storyPanel");
 const instructionsInput = document.getElementById("instructionsInput");
 const toneInput = document.getElementById("toneInput");
 const thread = document.getElementById("thread");
+const reviewPane = document.getElementById("reviewPane");
 const form = document.getElementById("form");
 const input = document.getElementById("input");
 const sendButton = document.getElementById("send");
@@ -256,6 +315,7 @@ function normalizePlan(blocks) {
     block.id ??= crypto.randomUUID();
     block.quickReplies ??= [];
     block.linkButtons ??= [];
+    block.images ??= [];
   }
   blocks.forEach((block, index) => {
     block.next ??= isLinear && blocks[index + 1] ? [blocks[index + 1].id] : [];
@@ -279,12 +339,14 @@ function savePlan() {
 }
 
 let plan = loadPlan();
+let story = JSON.parse(readStored("story") ?? "[]");
 let tone = readStored("tone") ?? DEFAULT_TONE;
 let instructions = readStored("instructions") ?? "";
 let undoStack = [];
 let redoStack = [];
 let committedState = currentState();
 let typingElement = null;
+let detailPage = null; // "variables" | "story" | null
 let selectedIndex = loadSelectedIndex();
 let collected = {};
 let messages = [{ role: "user", content: START }];
@@ -310,7 +372,7 @@ function scheduleServerSave() {
   setSaveStatus("Saving…");
   serverSaveTimer = setTimeout(async () => {
     try {
-      const { ok } = await post("/config", { plan, tone, instructions });
+      const { ok } = await post("/config", { plan, tone, instructions, story });
       setSaveStatus(ok ? "Saved" : "Save failed", !ok);
     } catch {
       setSaveStatus("Save failed", true);
@@ -319,7 +381,7 @@ function scheduleServerSave() {
 }
 
 function currentState() {
-  return JSON.stringify({ plan, tone, instructions });
+  return JSON.stringify({ plan, tone, instructions, story });
 }
 
 function isTextField(node) {
@@ -349,6 +411,8 @@ function restoreState(fromStack, toStack) {
   committedState = fromStack.pop();
   typingElement = null;
   ({ plan, tone, instructions } = JSON.parse(committedState));
+  story = JSON.parse(committedState).story ?? [];
+  writeStored("story", JSON.stringify(story));
   persistHistory();
   writeStored("plan", JSON.stringify(plan));
   writeStored("tone", tone);
@@ -458,19 +522,27 @@ function buildNode(block, index, startId) {
   node.dataset.id = block.id;
   node.title = isOrphan ? "No arrow leads here" : block.title;
   const head = element("div", "node-head");
-  head.append(element("span", "node-title", block.title || "Untitled block"));
+  head.append(element("span", "node-number", String(index + 1)), element("span", "node-title", block.title || "Untitled block"));
   if (status === "current") head.append(element("span", "badge current", "Now"));
+  const color = beatColor(block.beat);
+  if (color) {
+    node.style.borderLeft = `6px solid ${color}`;
+    const tag = element("div", "node-beat", story.find((beat) => beat.id === block.beat).title);
+    tag.style.color = color;
+    node.append(tag);
+  }
   if (isCondition) node.append(element("div", "node-kind", "Condition"));
   node.append(head);
   if (!isCondition) {
-    for (const label of block.info) {
+    for (const label of block.info.map(variableName)) {
       const value = collected[label];
-      const name = label.replace(/\s*\bEx\.?\s*:.*$/i, "").replace(/[.\s]+$/, ""); // drop the "Ex. : ..." hint
+      const name = label;
       const info = element("div", "node-info" + (value ? " done" : "") + (dummyLabels.has(label) ? " dummy" : ""), value ? `✓ ${name}: ${value}` : `○ ${name}`);
       if (dummyLabels.has(label)) info.title = "Dummy value for testing";
       node.append(info);
     }
   }
+  if (block.todo?.trim()) node.append(element("div", "node-todo", "📝 " + block.todo.trim()));
   node.append(element("span", "port-in"));
   const handle = element("span", "handle");
   handle.title = "Drag to another block to connect";
@@ -586,7 +658,7 @@ function connect(source, target) {
 }
 
 function createBlockAt(source, x, y) {
-  const block = { id: crypto.randomUUID(), type: "step", title: "", prompt: "", info: [], quickReplies: [], next: [], x: Math.max(0, x), y: Math.max(0, y) };
+  const block = { id: crypto.randomUUID(), type: "step", title: "", prompt: "", info: [], quickReplies: [], linkButtons: [], images: [], next: [], x: Math.max(0, x), y: Math.max(0, y) };
   const edge = { target: block.id, condition: "" };
   for (const other of plan) Object.assign(other, shownPositions.get(other.id));
   // A step keeps its old link by passing it on: A → B becomes A → new → B.
@@ -668,7 +740,7 @@ function buildEdgeControl(block, edge, x, y) {
 }
 
 function renderGraph() {
-  instructionsItem.classList.toggle("selected", selectedIndex === -1);
+  instructionsItem.classList.toggle("selected", selectedIndex === -1 && !detailPage);
   const startId = getStartId();
 
   const sequence = [];
@@ -838,7 +910,386 @@ function linkButtonsField(block) {
   return [label, field, error];
 }
 
+// Review chat per block, kept while switching blocks.
+const reviews = new Map();
+
+function startReview(block, promptInput) {
+  reviews.set(block.id, { history: [], changes: [], waiting: false });
+  sendReview(block, promptInput, "Suggest changes.");
+}
+
+async function sendReview(block, promptInput, text) {
+  const review = reviews.get(block.id);
+  review.history.push({ role: "user", content: text });
+  review.waiting = true;
+  renderReview(block, promptInput);
+  const { ok, data } = await post("/review", { prompt: promptInput.value, history: review.history });
+  review.waiting = false;
+  if (ok) {
+    review.history.push({ role: "assistant", content: JSON.stringify(data) });
+    review.changes = data.changes;
+  } else review.history.push({ role: "assistant", content: JSON.stringify({ reply: "Error: " + data.error, changes: [] }) });
+  renderReview(block, promptInput);
+}
+
+// While the selected block has a review open, it takes the chat pane's place.
+function showReview(isOpen) {
+  reviewPane.hidden = !isOpen;
+  for (const node of [thread, form, document.querySelector(".chat-pane .pane-head")]) node.hidden = isOpen;
+}
+
+function renderReview(block, promptInput) {
+  if (plan[selectedIndex] !== block) return;
+  const panel = reviewPane;
+  const review = reviews.get(block.id);
+  panel.replaceChildren();
+  showReview(Boolean(review));
+  if (!review) return;
+  panel.append(element("h2", "", "Simpler English"));
+  for (const message of review.history.slice(1)) {
+    const text = message.role === "user" ? message.content : JSON.parse(message.content).reply;
+    panel.append(element("div", "review-message " + message.role, text));
+  }
+  for (const change of review.changes) {
+    const card = element("div", "review-change");
+    const found = promptInput.value.includes(change.before);
+    card.append(element("del", "", change.before), element("ins", "", change.after), element("div", "muted", change.reason));
+    const accept = iconButton("Accept", () => {
+      promptInput.value = promptInput.value.replace(change.before, change.after);
+      promptInput.dispatchEvent(new Event("change"));
+      review.changes = review.changes.filter((other) => other !== change);
+      renderReview(block, promptInput);
+    });
+    accept.className = "secondary";
+    accept.disabled = !found;
+    if (!found) accept.title = "This text is no longer in the prompt";
+    const reject = iconButton("Reject", () => {
+      review.changes = review.changes.filter((other) => other !== change);
+      renderReview(block, promptInput);
+    });
+    reject.className = "secondary";
+    const actions = element("div", "review-actions");
+    actions.append(accept, reject);
+    card.append(actions);
+    panel.append(card);
+  }
+  if (review.waiting) panel.append(element("div", "muted", "Claude is thinking…"));
+  const spacer = element("div");
+  spacer.style.flex = "1";
+  panel.append(spacer);
+  const input = element("input");
+  input.type = "text";
+  input.placeholder = "Discuss with Claude, Enter to send";
+  input.disabled = review.waiting;
+  input.addEventListener("keydown", (event) => {
+    if (event.key !== "Enter" || !input.value.trim()) return;
+    event.preventDefault();
+    sendReview(block, promptInput, input.value.trim());
+  });
+  const close = iconButton("Close", () => {
+    reviews.delete(block.id);
+    renderReview(block, promptInput);
+  });
+  close.className = "secondary";
+  const footer = element("div", "review-actions");
+  footer.append(input, close);
+  panel.append(footer);
+}
+
+function imagesField(block, promptInput) {
+  const list = element("div", "images");
+  const render = () => {
+    list.replaceChildren();
+    for (const image of block.images) {
+      const item = element("div", "image-item");
+      const thumbnail = element("img");
+      thumbnail.src = image.url;
+      const insert = iconButton("Insert", () => {
+        const token = `"[image: ${image.name}]"`;
+        const { selectionStart, selectionEnd, value } = promptInput;
+        promptInput.value = value.slice(0, selectionStart) + token + value.slice(selectionEnd);
+        promptInput.dispatchEvent(new Event("change"));
+      });
+      insert.className = "secondary";
+      insert.title = "Insert in the prompt where the cursor is";
+      const remove = iconButton("Remove", () => {
+        block.images = block.images.filter((other) => other !== image);
+        savePlan();
+        render();
+      });
+      remove.className = "secondary";
+      item.append(thumbnail, element("span", "", image.name), insert, remove);
+      list.append(item);
+    }
+    const upload = element("input");
+    upload.type = "file";
+    upload.accept = "image/png,image/jpeg,image/gif,image/webp";
+    upload.addEventListener("change", async () => {
+      const file = upload.files[0];
+      if (!file) return;
+      const dataUrl = await new Promise((resolve) => {
+        const reader = new FileReader();
+        reader.onload = () => resolve(reader.result);
+        reader.readAsDataURL(file);
+      });
+      const { ok, data } = await post("/images", { data: dataUrl });
+      if (!ok) return alert(data.error);
+      let name = file.name.replace(/\.\w+$/, "").replace(/[\[\]]/g, "").trim() || "image";
+      while (block.images.some((other) => other.name === name)) name += " 2";
+      block.images.push({ name, url: data.url });
+      savePlan();
+      render();
+    });
+    list.append(upload);
+  };
+  render();
+  return [element("label", "", "Images"), list];
+}
+
+// Variables are the info labels; names must match exactly wherever a prompt uses them.
+// An info line is "variable name | expected format".
+function variableName(line) {
+  return line.split("|")[0].trim();
+}
+
+function allVariables() {
+  const names = [...new Set(plan.flatMap((block) => block.info.map(variableName)))];
+  return names.map((name) => ({
+    name,
+    recordedBy: plan.flatMap((block, index) => (block.info.some((line) => variableName(line) === name) ? [index + 1] : [])),
+    usedBy: plan.flatMap((block, index) => (block.prompt.includes(name) ? [index + 1] : [])),
+  }));
+}
+
+function renameVariable(oldName, newName) {
+  for (const block of plan) {
+    block.info = block.info.map((line) => (variableName(line) === oldName ? line.replace(oldName, newName) : line));
+    block.prompt = block.prompt.replaceAll(oldName, newName);
+  }
+  instructions = instructions.replaceAll(oldName, newName);
+  instructionsInput.value = instructions;
+  writeStored("instructions", instructions);
+  if (oldName in collected) {
+    collected[newName] = collected[oldName];
+    delete collected[oldName];
+  }
+  if (dummyLabels.delete(oldName)) dummyLabels.add(newName);
+  savePlan();
+  renderDetail();
+  updateProgress();
+}
+
+function renderVariables() {
+  const list = document.getElementById("variablesList");
+  list.replaceChildren();
+  for (const variable of allVariables()) {
+    const row = element("div", "variable-row");
+    const input = element("input");
+    input.type = "text";
+    input.value = variable.name;
+    input.addEventListener("change", () => {
+      const newName = input.value.trim();
+      if (!newName || newName === variable.name) return (input.value = variable.name);
+      if (allVariables().some((other) => other.name === newName) && !confirm(`"${newName}" already exists. Merge them?`)) return (input.value = variable.name);
+      renameVariable(variable.name, newName);
+    });
+    const where = `recorded in ${variable.recordedBy.join(", ")}` + (variable.usedBy.length ? ` · used in ${variable.usedBy.join(", ")}` : "");
+    row.append(input, element("span", "muted", where));
+    list.append(row);
+  }
+}
+
+const BEAT_COLORS = ["#2a9d8f", "#e9a23b", "#5b7fde", "#d1495b", "#8e6cc2", "#3c9a4f", "#c86b2b", "#2f8fb5", "#b5487f", "#7a8b2d", "#6d6875"];
+
+function beatColor(id) {
+  const index = story.findIndex((beat) => beat.id === id);
+  return index === -1 ? null : BEAT_COLORS[index % BEAT_COLORS.length];
+}
+
+function saveStory() {
+  writeStored("story", JSON.stringify(story));
+  recordHistory();
+}
+
+let selectedBeatId = null;
+
+// Story mode: the plan pane lists the beats, the detail pane edits the selected one.
+function renderStory() {
+  const view = document.getElementById("storyView");
+  view.replaceChildren(element("h2", "", "Story"), element("div", "muted", "The beats the conversation goes through. Each block serves a beat. Claude sees them too."));
+  if (!story.some((beat) => beat.id === selectedBeatId)) selectedBeatId = story[0]?.id ?? null;
+  story.forEach((beat, index) => {
+    const blocks = plan.flatMap((block, position) => (block.beat === beat.id ? [position + 1] : []));
+    const row = element("button", "beat-row" + (beat.id === selectedBeatId ? " selected" : ""));
+    row.type = "button";
+    row.style.borderLeftColor = beatColor(beat.id);
+    row.append(
+      element("span", "beat-number", String(index + 1)),
+      element("span", "beat-row-title", beat.title || "Untitled beat"),
+      element("span", "muted", blocks.length ? `Blocks ${blocks.join(", ")}` : "No block"),
+    );
+    row.addEventListener("click", () => {
+      selectedBeatId = beat.id;
+      renderStory();
+    });
+    view.append(row);
+  });
+  const add = iconButton("Add beat", () => {
+    const beat = { id: crypto.randomUUID(), title: "", question: "", need: "", show: "", feel: "" };
+    story.push(beat);
+    selectedBeatId = beat.id;
+    saveStory();
+    renderStory();
+  });
+  add.className = "secondary";
+  view.append(add);
+  renderBeatDetail();
+}
+
+function renderBeatDetail() {
+  const detail = document.getElementById("beatDetail");
+  detail.replaceChildren();
+  const index = story.findIndex((beat) => beat.id === selectedBeatId);
+  if (index === -1) return detail.append(element("p", "muted", "Add a beat to start"));
+  const beat = story[index];
+  const head = element("div", "beat-head");
+  const title = element("input", "beat-title");
+  title.value = beat.title;
+  title.placeholder = "Beat name";
+  title.addEventListener("input", () => {
+    beat.title = title.value;
+    saveStory();
+  });
+  title.addEventListener("change", renderStory);
+  const move = (offset) => {
+    story.splice(index, 1);
+    story.splice(index + offset, 0, beat);
+    saveStory();
+    renderStory();
+  };
+  const up = iconButton("↑", () => move(-1));
+  up.title = "Move up";
+  up.disabled = index === 0;
+  const down = iconButton("↓", () => move(1));
+  down.title = "Move down";
+  down.disabled = index === story.length - 1;
+  const remove = iconButton("✕", () => {
+    story.splice(index, 1);
+    for (const block of plan) if (block.beat === beat.id) delete block.beat;
+    saveStory();
+    savePlan();
+    renderStory();
+  });
+  remove.title = "Delete beat";
+  for (const control of [up, down, remove]) control.className = "secondary icon";
+  head.append(element("span", "beat-number", String(index + 1)), title, up, down, remove);
+  head.style.borderLeft = `6px solid ${beatColor(beat.id)}`;
+  detail.append(head);
+  for (const [key, label] of [["question", "Farmer wonders"], ["need", "We need"], ["show", "We show"], ["feel", "They feel"]]) {
+    const field = element("textarea");
+    field.rows = 3;
+    field.value = beat[key] ?? "";
+    field.addEventListener("input", () => {
+      beat[key] = field.value;
+      saveStory();
+    });
+    detail.append(element("label", "", label), field);
+  }
+}
+
+// Lists {{placeholders}} that match no variable.
+function unknownPlaceholders(prompt) {
+  const names = new Set(allVariables().map((variable) => variable.name));
+  return [...prompt.matchAll(/\{\{\s*(.+?)\s*\}\}/g)].map((match) => match[1]).filter((name) => !names.has(name));
+}
+
+// Draws {{variables}} as pills behind the transparent textarea, which stays the editor.
+function withPills(textarea) {
+  const wrap = element("div", "pill-wrap");
+  const backdrop = element("div", "pill-backdrop");
+  const draw = () => {
+    backdrop.replaceChildren();
+    let last = 0;
+    for (const match of textarea.value.matchAll(/\{\{.+?\}\}/g)) {
+      backdrop.append(textarea.value.slice(last, match.index), element("mark", "pill", match[0]));
+      last = match.index + match[0].length;
+    }
+    backdrop.append(textarea.value.slice(last) + "\n");
+    // Match the text area without its scrollbar, so lines wrap at the same spot.
+    backdrop.style.width = textarea.clientWidth + 2 + "px";
+    backdrop.style.height = textarea.clientHeight + 2 + "px";
+    backdrop.scrollTop = textarea.scrollTop;
+  };
+  new ResizeObserver(draw).observe(textarea);
+  textarea.addEventListener("input", draw);
+  textarea.addEventListener("change", draw);
+  textarea.addEventListener("scroll", () => (backdrop.scrollTop = textarea.scrollTop));
+  draw();
+  wrap.append(backdrop, textarea);
+  return wrap;
+}
+
+// A popup that inserts text into the prompt; typing its trigger character opens it in place of that character.
+let openPopup = null;
+
+function promptPopup(popup, button, promptInput, searchField) {
+  const control = { onOpen: () => {} };
+  let triggerAt = null;
+  let cursor = 0;
+  control.open = (triggerIndex = null) => {
+    openPopup?.close(false);
+    triggerAt = triggerIndex;
+    cursor = promptInput.selectionStart;
+    popup.hidden = false;
+    openPopup = control;
+    control.onOpen();
+    requestAnimationFrame(() => searchField()?.focus());
+  };
+  control.close = (refocus = true) => {
+    popup.hidden = true;
+    if (openPopup === control) openPopup = null;
+    if (!refocus) return;
+    promptInput.focus();
+    promptInput.selectionStart = promptInput.selectionEnd = cursor;
+  };
+  // execCommand keeps the textarea's own Ctrl+Z history, which setting .value wipes.
+  control.insert = (text) => {
+    popup.hidden = true;
+    openPopup = null;
+    promptInput.focus();
+    if (triggerAt !== null) promptInput.setSelectionRange(triggerAt, triggerAt + 1);
+    else promptInput.setSelectionRange(cursor, cursor);
+    document.execCommand("insertText", false, text);
+    promptInput.dispatchEvent(new Event("change"));
+  };
+  control.contains = (target) => popup.contains(target) || button.contains(target);
+  button.addEventListener("click", () => (popup.hidden ? control.open() : control.close()));
+  popup.addEventListener("keydown", (event) => {
+    if (event.key !== "Escape") return;
+    event.preventDefault();
+    control.close();
+  });
+  return control;
+}
+
+document.addEventListener("pointerdown", (event) => {
+  if (!openPopup || openPopup.contains(event.target)) return;
+  openPopup.close(!event.target.closest("input, textarea, select, button"));
+});
+
 function renderDetail() {
+  openPopup?.close(false);
+  showReview(false);
+  variablesPanel.hidden = detailPage !== "variables";
+  storyPanel.hidden = detailPage !== "story";
+  document.getElementById("variablesItem").classList.toggle("selected", detailPage === "variables");
+  document.getElementById("storyItem").classList.toggle("selected", detailPage === "story");
+  graph.hidden = detailPage === "story";
+  document.getElementById("storyView").hidden = detailPage !== "story";
+  if (detailPage) {
+    instructionsPanel.hidden = blockPanel.hidden = true;
+    return detailPage === "story" ? renderStory() : renderVariables();
+  }
   instructionsPanel.hidden = selectedIndex !== -1;
   blockPanel.hidden = selectedIndex === -1;
   if (selectedIndex === -1) return;
@@ -860,8 +1311,21 @@ function renderDetail() {
     renderDetail();
     updateProgress();
   });
+  const beatSelect = element("select");
+  for (const [value, label] of [["", "No beat"], ...story.map((beat, position) => [beat.id, `${position + 1}. ${beat.title || "Untitled beat"}`])]) {
+    const option = element("option", "", label);
+    option.value = value;
+    beatSelect.appendChild(option);
+  }
+  beatSelect.value = block.beat ?? "";
+  beatSelect.addEventListener("change", () => {
+    if (beatSelect.value) block.beat = beatSelect.value;
+    else delete block.beat;
+    savePlan();
+    updateProgress();
+  });
   const head = element("div", "detail-head");
-  head.append(title, typeSelect);
+  head.append(title, beatSelect, typeSelect);
 
   const promptField = element("div", "field");
   const promptInput = element("textarea", "fill");
@@ -875,40 +1339,104 @@ function renderDetail() {
   if (!isCondition) {
     const emojiButton = element("button", "emoji-button", "😀");
     emojiButton.type = "button";
-    emojiButton.title = "Insert emoji";
+    emojiButton.title = "Insert emoji (type :)";
     const picker = document.createElement("emoji-picker");
     picker.className = "emoji-popup";
     picker.hidden = true;
-    emojiButton.addEventListener("click", () => (picker.hidden = !picker.hidden));
-    picker.addEventListener("emoji-click", (event) => {
-      const emoji = event.detail.unicode;
-      const { selectionStart, selectionEnd, value } = promptInput;
-      promptInput.value = value.slice(0, selectionStart) + emoji + value.slice(selectionEnd);
-      promptInput.selectionStart = promptInput.selectionEnd = selectionStart + emoji.length;
-      picker.hidden = true;
-      promptInput.focus();
-      promptInput.dispatchEvent(new Event("change"));
+    const emojiPopup = promptPopup(picker, emojiButton, promptInput, () => picker.shadowRoot?.querySelector("input"));
+    picker.addEventListener("emoji-click", (event) => emojiPopup.insert(event.detail.unicode));
+
+    const reviewButton = element("button", "emoji-button", "✨");
+    reviewButton.type = "button";
+    reviewButton.title = "Suggest simpler, more native English";
+    reviewButton.addEventListener("click", () => startReview(block, promptInput));
+
+    const variableButton = element("button", "emoji-button", "{x}");
+    variableButton.type = "button";
+    variableButton.title = "Insert a variable (type {)";
+    const variableMenu = element("div", "variable-menu");
+    variableMenu.hidden = true;
+    const variableSearch = element("input");
+    variableSearch.type = "text";
+    variableSearch.placeholder = "Search variables";
+    const variableOptions = element("div", "variable-options");
+    variableMenu.append(variableSearch, variableOptions);
+    const variablePopup = promptPopup(variableMenu, variableButton, promptInput, () => variableSearch);
+    let highlighted = 0;
+    const highlight = (index) => {
+      const options = [...variableOptions.children];
+      if (!options.length) return;
+      highlighted = (index + options.length) % options.length;
+      options.forEach((option, position) => option.classList.toggle("highlighted", position === highlighted));
+      options[highlighted].scrollIntoView({ block: "nearest" });
+    };
+    const renderVariableOptions = () => {
+      const query = variableSearch.value.trim().toLowerCase();
+      variableOptions.replaceChildren(
+        ...allVariables()
+          .filter((variable) => variable.name.toLowerCase().includes(query))
+          .map((variable) => iconButton(variable.name, () => variablePopup.insert(`{{${variable.name}}}`))),
+      );
+      highlight(0);
+    };
+    variableSearch.addEventListener("input", renderVariableOptions);
+    variableSearch.addEventListener("keydown", (event) => {
+      const moves = { ArrowDown: 1, ArrowUp: -1 };
+      if (event.key in moves) {
+        event.preventDefault();
+        return highlight(highlighted + moves[event.key]);
+      }
+      if (event.key !== "Enter") return;
+      event.preventDefault();
+      variableOptions.children[highlighted]?.click();
     });
-    promptLabel.append(emojiButton);
-    promptField.append(promptLabel, picker, promptInput);
+    variablePopup.onOpen = () => {
+      variableSearch.value = "";
+      renderVariableOptions();
+    };
+
+    promptInput.addEventListener("input", (event) => {
+      if (event.data === ":") emojiPopup.open(promptInput.selectionStart - 1);
+      if (event.data === "{") variablePopup.open(promptInput.selectionStart - 1);
+    });
+    const placeholderWarning = element("div", "field-warning");
+    const checkPlaceholders = () => {
+      const unknown = unknownPlaceholders(promptInput.value);
+      placeholderWarning.textContent = unknown.length ? `Not a variable: ${unknown.map((name) => `{{${name}}}`).join(", ")}` : "";
+    };
+    promptInput.addEventListener("input", checkPlaceholders);
+    checkPlaceholders();
+    promptLabel.append(emojiButton, reviewButton, variableButton);
+    promptField.append(promptLabel, picker, variableMenu, withPills(promptInput), placeholderWarning);
+    queueMicrotask(() => renderReview(block, promptInput));
   } else promptField.append(promptLabel, promptInput);
 
   const sections = [head, promptField];
   if (!isCondition) {
     sections.push(
-      ...textareaField("Info to get from the farmer", block.info.join("\n"), 3, "One item per line", (field) => {
+      ...textareaField("Info to get from the farmer", block.info.join("\n"), 3, "One per line: variable name | format, e.g. first sale week | 1st week of May", (field) => {
         block.info = field.value.split("\n").map((line) => line.trim()).filter(Boolean);
         savePlan();
         updateProgress();
       }),
       ...quickRepliesField(block),
       ...linkButtonsField(block),
+      ...imagesField(block, promptInput),
     );
   }
+  // Notes for us only, never sent to Claude.
+  sections.push(
+    ...textareaField("Todo notes", block.todo ?? "", 2, "Not sent to Claude", (field) => {
+      block.todo = field.value.trim();
+      savePlan();
+      updateProgress();
+    }),
+  );
   blockPanel.replaceChildren(...sections);
 }
 
 function selectBlock(index) {
+  detailPage = null;
   selectedIndex = index;
   writeStored("selected", String(index));
   document.getElementById("testFromHere").disabled = index === -1;
@@ -918,7 +1446,7 @@ function selectBlock(index) {
 }
 
 function addBlock() {
-  const block = { id: crypto.randomUUID(), type: "step", title: "", prompt: "", info: [], quickReplies: [], next: [] };
+  const block = { id: crypto.randomUUID(), type: "step", title: "", prompt: "", info: [], quickReplies: [], linkButtons: [], images: [], next: [] };
   plan.push(block);
   savePlan();
   selectBlock(plan.length - 1);
@@ -950,7 +1478,7 @@ function addBubble(kind, text) {
 async function askClaude() {
   sendButton.disabled = true;
   const typing = addBubble("bot", "…");
-  const { ok, data } = await post("/chat", { plan, tone, instructions, messages, collected, startId: testStartId });
+  const { ok, data } = await post("/chat", { plan, tone, instructions, story, messages, collected, startId: testStartId });
   typing.remove();
   if (!ok) {
     sendButton.disabled = false;
@@ -973,7 +1501,14 @@ async function askClaude() {
       await new Promise((resolve) => setTimeout(resolve, Math.min(2000, 500 + text.length * 25)));
       pause.remove();
     }
-    addBubble("bot", text);
+    const imageName = /^\[image:\s*(.+?)\s*\]$/.exec(text.trim())?.[1];
+    const image = imageName && plan.flatMap((other) => other.images ?? []).find((candidate) => candidate.name === imageName);
+    if (image) {
+      const bubble = addBubble("bot image", "");
+      const picture = element("img");
+      picture.src = image.url;
+      bubble.append(picture);
+    } else addBubble("bot", text);
   }
   showLinkButtons(data.linkButtons ?? []);
   sendButton.disabled = false;
@@ -1029,7 +1564,7 @@ function restart(from) {
 
 async function startTestAt(block) {
   const ancestors = plan.filter((other) => other !== block && reaches(other, block));
-  const labels = ancestors.flatMap((other) => other.info);
+  const labels = ancestors.flatMap((other) => other.info.map(variableName));
   let values = {};
   if (labels.length) {
     const { ok, data } = await post("/dummy", { labels });
@@ -1047,13 +1582,29 @@ form.addEventListener("submit", (event) => {
 });
 
 instructionsItem.addEventListener("click", () => selectBlock(-1));
+for (const page of ["variables", "story"]) {
+  document.getElementById(page + "Item").addEventListener("click", () => {
+    if (detailPage === page) return selectBlock(-1); // second click goes back to the plan
+    selectBlock(-1);
+    detailPage = page;
+    renderDetail();
+    renderGraph();
+  });
+}
 document.getElementById("addBlock").addEventListener("click", addBlock);
 document.getElementById("testFromHere").addEventListener("click", () => startTestAt(plan[selectedIndex]));
-blockPanel.addEventListener("keydown", (event) => {
-  if (!(event.ctrlKey || event.metaKey) || event.key !== "Enter" || selectedIndex === -1) return;
-  event.preventDefault();
-  document.activeElement?.blur(); // saves the field being edited first
-  startTestAt(plan[selectedIndex]);
+document.addEventListener("keydown", (event) => {
+  const focused = document.activeElement;
+  if (selectedIndex === -1 || form.contains(focused) || !(focused === document.body || planView.contains(focused))) return;
+  const isTyping = document.activeElement.matches("input, textarea, select");
+  if ((event.ctrlKey || event.metaKey) && event.key === "Enter") {
+    event.preventDefault();
+    document.activeElement.blur(); // saves the field being edited first
+    startTestAt(plan[selectedIndex]);
+  } else if (event.key === "Delete" && !isTyping) {
+    event.preventDefault();
+    removePlanBlock(selectedIndex);
+  }
 });
 document.getElementById("deleteBlock").addEventListener("click", () => removePlanBlock(selectedIndex));
 
@@ -1120,6 +1671,8 @@ fetch("/config").then(async (response) => {
       plan = normalizePlan(config.plan);
       tone = config.tone ?? DEFAULT_TONE;
       instructions = config.instructions ?? "";
+      story = config.story ?? [];
+      writeStored("story", JSON.stringify(story));
       writeStored("plan", JSON.stringify(plan));
       writeStored("tone", tone);
       writeStored("instructions", instructions);

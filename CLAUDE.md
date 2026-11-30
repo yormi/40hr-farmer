@@ -4,7 +4,7 @@ Landing page, HubSpot funnel, and email automation for the 40hr Farmer coaching 
 
 ## Read before you write copy, design, or pitch anything
 
-Brand foundations live in the `40hr-brand` skill (`~/.claude/skills/40hr-brand/`, source in the `claude-skills` repo). Load it before producing copy, imagery choices, or funnel changes. The `brand/` submodule and https://brand.orisha.io/ are frozen; don't read or edit them.
+Brand foundations live in the `40hr-brand` skill (`.claude/skills/40hr-brand/`). Load it before producing copy, imagery choices, or funnel changes. The `brand/` submodule and https://brand.orisha.io/ are frozen; don't read or edit them.
 
 ## Non-negotiables (inline, because they are easy to forget)
 

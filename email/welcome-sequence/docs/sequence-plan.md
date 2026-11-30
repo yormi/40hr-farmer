@@ -2,7 +2,7 @@
 
 How we plan multi-email sequences for the 40hr Farmer funnel, plus the locked working state for the active welcome sequence.
 
-The voice and conversion logic for these sequences live in [`~/.claude/skills/40hr-brand/reference/email-sequences.md`](~/.claude/skills/40hr-brand/reference/email-sequences.md). That file is "how we write." This file is the project-side companion: process + working state for the sequence currently being built.
+The voice and conversion logic for these sequences live in [`.claude/skills/40hr-brand/reference/email-sequences.md`](.claude/skills/40hr-brand/reference/email-sequences.md). That file is "how we write." This file is the project-side companion: process + working state for the sequence currently being built.
 
 **Intent leads everything.**
 
@@ -15,7 +15,7 @@ The voice and conversion logic for these sequences live in [`~/.claude/skills/40
 5. **Per-email plan.** For each email: protagonist, scene, story arc, takeaway, CTA, open loop into the next, P.S. Outline only, no prose.
 6. **Subject lines.** Lowercase, conversational, like a text from a friend. Each one promises something the email pays off.
 7. **Draft.** Prose that delivers each email's plan. Read aloud. Cut anything that sounds like marketing.
-8. **Render HTML.** In `email/welcome-sequence/NN-name.html`. Style against `~/.claude/skills/40hr-brand/reference/visual-design.md`. Verify the no-dashes rule. Verify links and merge tags (`{{contact.firstname}}`, `{{unsubscribe_link}}`).
+8. **Render HTML.** In `email/welcome-sequence/NN-name.html`. Style against `.claude/skills/40hr-brand/reference/visual-design.md`. Verify the no-dashes rule. Verify links and merge tags (`{{contact.firstname}}`, `{{unsubscribe_link}}`).
 9. **Approval and ship.** Surface to Guillaume. On approval, install in HubSpot's welcome workflow (current sending channel). Migration off HubSpot is paused until an ESP is picked.
 
 Between steps: if a later step exposes a weakness in an earlier one, go back and fix it before moving on. Cheaper than fixing it after render.
@@ -142,7 +142,7 @@ Each requirement is a yes/no question we can apply to a draft. "No" or "unclear"
 
 **Notes:**
 
-- **Email 1 stays brief**: confirms the signup worked, previews what's coming, hooks into Email 2. No empty welcome (per [`~/.claude/skills/40hr-brand/reference/email-sequences.md`](~/.claude/skills/40hr-brand/reference/email-sequences.md)).
+- **Email 1 stays brief**: confirms the signup worked, previews what's coming, hooks into Email 2. No empty welcome (per [`.claude/skills/40hr-brand/reference/email-sequences.md`](.claude/skills/40hr-brand/reference/email-sequences.md)).
 - **Drew lives in Email 2** as the spark of the Playbook's origin, not as a separate hero email. Email 4 references back to Drew's story when answering the "what about market?" objection.
 - **Email 2 will be the densest** (origin + Drew + target). That's fine; the origin email earns the extra weight.
 - **Cliffhangers above are sketches.** They'll be sharpened during the per-email plan + draft steps.

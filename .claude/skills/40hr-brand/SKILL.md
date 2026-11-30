@@ -1,0 +1,25 @@
+---
+name: 40hr-brand
+description: Orisha + 40hr Farmer brand foundations (purpose, positioning, products, ideal farmer, voice, visuals, story). Load before writing any copy, pitch, email, script, social post or design for Orisha or the 40hr Farmer.
+---
+Read only the files the task needs.
+
+## reference/
+- purpose.md: mission, Playbook, strategic path
+- positioning.md: pressure relief through yield, why greenhouse tomatoes
+- products.md: pricing, GFM partnership, Helper, Chief Grower
+- ideal-farmer.md: who it is for and not for
+- voice-and-values.md: voice, style rules, red lines. Read for any copy.
+- farmer-voices.md: verbatim public quotes
+- elevator-pitch.md: canonical short pitch, EN + FR
+- email-sequences.md: multi-email funnel structure
+- visual-design.md: quiet farm journal aesthetic, UX principles
+
+## internal/ (never publish verbatim)
+- story-and-origin.md: canonical 2024/2025 timeline, Drew, Gordon
+- drew-raw-notes.md, drew-video-transcript.md, gordon-raw-notes.md, scott-sigurdson.md: raw farmer sources
+
+## Files
+- examples/: copy Guillaume liked (via /keep)
+- anti-examples/: "never like this"
+- lessons.md: corrections, sorted weekly by the curator

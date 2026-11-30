@@ -18,7 +18,7 @@ const pageSource = readFileSync(path.join(here, "index.html"), "utf8");
 const version = createHash("sha256").update(pageSource).update(String(Date.now())).digest("hex").slice(0, 12);
 const page = pageSource.replace("__APP_VERSION__", version);
 
-export type Beat = { id: string; title: string; question: string; need: string; show: string; feel: string };
+export type Beat = { id: string; title: string; question: string; show: string };
 
 export type Block = {
   id: string;
@@ -89,7 +89,7 @@ function buildSystemPrompt(plan: Block[], collected: Record<string, string>, ton
   const collectedLines = Object.entries(collected).map(([label, value]) => `- ${label}: ${value}`).join("\n");
   const collectedSection = collectedLines ? `Info collected so far, use it in computations:\n${collectedLines}\n\n` : "";
   const storyLines = story
-    .map((beat, index) => `${index + 1}. ${beat.title}. The farmer wonders: ${beat.question}. We show: ${beat.show}. They should feel: ${beat.feel}.`)
+    .map((beat, index) => `${index + 1}. ${beat.title}. The farmer wonders: ${beat.question}. We show: ${beat.show}.`)
     .join("\n");
   const storySection = storyLines ? `The story the conversation tells, beat by beat. Each step serves a beat. Context only: never send a message the steps don't ask for.\n${storyLines}\n\n` : "";
   const instructionsSection = instructions.trim() ? `Instructions:\n${instructions}\n\n` : "";

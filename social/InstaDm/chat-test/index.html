@@ -97,11 +97,14 @@
   .variable-row { display: flex; flex-direction: column; gap: 2px; margin-top: 10px; }
   .variable-row input { font: inherit; font-size: 13px; padding: 6px 10px; border: 1px solid #e3e8eb; border-radius: 8px; }
   .variable-row .muted { font-size: 12px; }
-  #variablesPanel[hidden], #storyPanel[hidden] { display: none; }
+  #variablesPanel[hidden], #storyPanel[hidden], #autoArrange[hidden] { display: none; }
   .graph[hidden], .story-view[hidden] { display: none; }
   .story-view { flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: 8px; }
   .beat-frame-label { position: absolute; z-index: 3; background: #fff; border: 0; padding: 2px 8px; border-radius: 8px; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; cursor: pointer; }
-  .beat-node { cursor: pointer; }
+  .beat-node { cursor: pointer; border: 2px solid; border-radius: 28px; padding: 16px 20px; font-size: 15px; box-shadow: none; }
+  .beat-node .node-title { font-size: 16px; }
+  .zoom-controls { display: inline-flex; gap: 6px; }
+  .zoom-controls[hidden] { display: none; }
   .beat-row { display: flex; align-items: center; gap: 10px; text-align: left; background: #fff; color: #1a1f24; border: 1px solid #e3e8eb; border-left: 6px solid #c9d0d6; border-radius: 12px; padding: 12px 14px; font-weight: 400; }
   .beat-row.selected { outline: 3px solid #0077aa; outline-offset: 2px; }
   .beat-row-title { flex: 1; font-weight: 600; }
@@ -173,7 +176,7 @@
         <button class="secondary" id="variablesItem">Variables</button>
         <button class="secondary icon" id="addBlock" title="Add block" aria-label="Add block"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
         <button class="secondary" id="autoArrange">Auto-arrange</button>
-        <button class="secondary" id="openAll" title="Show every block instead of beats">Open all</button>
+        <span class="zoom-controls" id="zoomControls"><button class="secondary icon" id="zoomOut" title="Zoom out" aria-label="Zoom out">−</button><button class="secondary icon" id="zoomIn" title="Zoom in" aria-label="Zoom in">+</button></span>
         <button class="secondary icon" id="undo" title="Undo" aria-label="Undo" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg></button>
         <button class="secondary icon" id="redo" title="Redo" aria-label="Redo" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 14 5-5-5-5"/><path d="M20 9H9.5a5.5 5.5 0 0 0 0 11H13"/></svg></button>
         <button class="secondary icon" id="testFromHere" title="Test from here" aria-label="Test from here"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3l14 9-14 9z"/></svg></button>
@@ -528,7 +531,7 @@ function buildNode(block, index, startId) {
   head.append(element("span", "node-number", String(index + 1)), element("span", "node-title", block.title || "Untitled block"));
   if (status === "current") head.append(element("span", "badge current", "Now"));
   const color = beatColor(block.beat);
-  if (color) {
+  if (color && !beatMode()) {
     node.style.borderLeft = `6px solid ${color}`;
     const tag = element("div", "node-beat", story.find((beat) => beat.id === block.beat).title);
     tag.style.color = color;
@@ -667,6 +670,7 @@ function createBlockAt(source, x, y) {
   // A step keeps its old link by passing it on: A → B becomes A → new → B.
   if (source.type !== "condition") block.next = source.next;
   source.next = source.type === "condition" ? [...source.next, edge] : [edge];
+  if (beatMode() && lastOpenedBeat && lastOpenedBeat !== "none" && expandedBeats.has(lastOpenedBeat)) block.beat = lastOpenedBeat; // stay visible in the open beat
   plan.push(block);
   savePlan();
   selectBlock(plan.length - 1);
@@ -742,29 +746,50 @@ function buildEdgeControl(block, edge, x, y) {
   return control;
 }
 
-// Beat view: each beat is one box until opened; "Open all" shows every block.
-let expandedBeatId = null;
-let openAll = readStored("openAll") === "true";
+// Beat view: every beat shows; an opened beat shows its blocks in a dotted frame.
+// Links go to the block when its beat is open, else to the beat.
+const expandedBeats = new Set(JSON.parse(readStored("expandedBeats") ?? "[]"));
+let lastOpenedBeat = null;
+let zoom = Number(readStored("zoom")) || 1;
+const BEAT_GAP = 56;
+const FRAME_TOP = 44;
+const FRAME_PADDING = 16;
 
 function beatMode() {
-  return story.length > 0 && !openAll;
+  return story.length > 0;
 }
 
 function beatKey(block) {
   return story.some((beat) => beat.id === block.beat) ? block.beat : "none";
 }
 
+function toggleBeat(key) {
+  if (expandedBeats.has(key)) expandedBeats.delete(key);
+  else {
+    expandedBeats.add(key);
+    lastOpenedBeat = key;
+  }
+  writeStored("expandedBeats", JSON.stringify([...expandedBeats]));
+}
+
+function setZoom(value) {
+  zoom = Math.min(1.5, Math.max(0.3, Math.round(value * 10) / 10));
+  writeStored("zoom", String(zoom));
+  renderGraph();
+}
+
 function buildBeatNode(key, members) {
   const beat = story.find((candidate) => candidate.id === key);
   const index = story.indexOf(beat);
   const node = element("div", "node beat-node" + (detailPage === "beat" && selectedBeatId === key ? " selected" : ""));
-  node.style.borderLeft = `6px solid ${beatColor(key) ?? "#c9d0d6"}`;
+  const color = beatColor(key) ?? "#8a949c";
+  node.style.borderColor = color;
+  node.style.background = color + "1a";
   const head = element("div", "node-head");
   head.append(element("span", "node-number", beat ? String(index + 1) : "?"), element("span", "node-title", beat ? beat.title || "Untitled beat" : "No beat"));
-  node.append(head, element("div", "node-info", `${members.length} block${members.length === 1 ? "" : "s"}`));
-  if (beat?.question) node.append(element("div", "node-info", beat.question));
+  node.append(head, element("div", "node-info", `${members.length} block${members.length === 1 ? "" : "s"} ▾`));
   node.addEventListener("click", () => {
-    expandedBeatId = key;
+    toggleBeat(key);
     if (beat) {
       selectedIndex = -1;
       selectedBeatId = key;
@@ -776,67 +801,166 @@ function buildBeatNode(key, members) {
   return node;
 }
 
-function renderGraph() {
-  instructionsItem.classList.toggle("selected", selectedIndex === -1 && !detailPage);
-  document.getElementById("openAll").classList.toggle("selected", openAll);
+function renderBeatGraph() {
   const startId = getStartId();
-  const grouped = beatMode();
-
-  // Units are the boxes drawn: blocks, or a closed beat standing for its blocks.
-  const unitOf = new Map();
-  const units = [];
   const beatOrder = [...story.map((beat) => beat.id), "none"];
+  const membersOf = new Map(beatOrder.map((key) => [key, plan.filter((block) => beatKey(block) === key)]));
+  const unitOf = (blockId) => {
+    const block = findBlock(blockId);
+    if (!block) return null;
+    return expandedBeats.has(beatKey(block)) ? block.id : "beat:" + beatKey(block);
+  };
+
+  const canvas = element("div", "canvas");
+  graph.replaceChildren(canvas);
+  graph.style.overflow = "auto";
+  const layoutWidth = Math.max(NODE_WIDTH + 2 * MARGIN, graph.clientWidth / zoom);
+  const center = layoutWidth / 2;
+  const positions = new Map();
+  const heights = new Map();
+  const nodes = new Map();
+  const frames = [];
+  const place = (id, node, x, y) => {
+    nodes.set(id, node);
+    node.style.left = x + "px";
+    node.style.top = y + "px";
+    positions.set(id, { x, y });
+    heights.set(id, node.offsetHeight);
+  };
+
+  let y = MARGIN;
+  for (const key of beatOrder) {
+    const members = membersOf.get(key);
+    if (key === "none" && !members.length) continue;
+    if (!expandedBeats.has(key)) {
+      const node = buildBeatNode(key, members);
+      canvas.append(node);
+      place("beat:" + key, node, center - NODE_WIDTH / 2, y);
+      y += node.offsetHeight + BEAT_GAP;
+      continue;
+    }
+    // Open beat: its blocks in path order, wrapped into rows.
+    const ordered = [];
+    const visit = (block) => {
+      if (ordered.includes(block)) return;
+      ordered.push(block);
+      for (const edge of block.next) {
+        const target = members.find((member) => member.id === edge.target);
+        if (target) visit(target);
+      }
+    };
+    for (const block of members.filter((member) => !members.some((other) => other.next.some((edge) => edge.target === member.id)))) visit(block);
+    for (const block of members) visit(block);
+    const columns = Math.max(1, Math.min(ordered.length, Math.floor((layoutWidth - 2 * MARGIN - 2 * FRAME_PADDING + MIN_NODE_GAP) / (NODE_WIDTH + MIN_NODE_GAP))));
+    const rowWidth = columns * NODE_WIDTH + (columns - 1) * MIN_NODE_GAP;
+    const left = center - rowWidth / 2;
+    const top = y;
+    let rowTop = y + FRAME_TOP;
+    for (let start = 0; start < Math.max(ordered.length, 1); start += columns) {
+      const row = ordered.slice(start, start + columns);
+      let rowHeight = 60;
+      row.forEach((block, column) => {
+        const node = buildNode(block, plan.indexOf(block), startId);
+        canvas.append(node);
+        place(block.id, node, left + column * (NODE_WIDTH + MIN_NODE_GAP), rowTop);
+        rowHeight = Math.max(rowHeight, node.offsetHeight);
+      });
+      rowTop += rowHeight + MIN_ROW_GAP;
+    }
+    const bottom = rowTop - MIN_ROW_GAP + FRAME_PADDING;
+    frames.push({ key, left: left - FRAME_PADDING, top, right: left + rowWidth + FRAME_PADDING, bottom });
+    y = bottom + BEAT_GAP;
+  }
+
+  const contentWidth = Math.max(layoutWidth, ...[...positions.values()].map((spot) => spot.x + NODE_WIDTH + MARGIN));
+  const contentHeight = Math.max(graph.clientHeight / zoom, y);
+  canvasScale = zoom;
+  const svg = svgElement("svg", { width: contentWidth, height: contentHeight });
+  const defs = svgElement("defs", {});
+  defs.append(arrowMarker("arrow", "#c9d0d6"), arrowMarker("arrowTaken", "#21b14b"));
+  svg.appendChild(defs);
+
+  for (const frame of frames) {
+    const color = beatColor(frame.key) ?? "#8a949c";
+    svg.appendChild(svgElement("rect", { x: frame.left, y: frame.top, width: frame.right - frame.left, height: frame.bottom - frame.top, rx: 18, fill: color, "fill-opacity": 0.06, stroke: color, "stroke-dasharray": "6 4" }));
+    const beat = story.find((candidate) => candidate.id === frame.key);
+    const label = element("button", "beat-frame-label", `${beat ? `${story.indexOf(beat) + 1}. ${beat.title || "Untitled beat"}` : "No beat"} ▴`);
+    label.type = "button";
+    label.title = "Close this beat";
+    label.style.left = frame.left + 10 + "px";
+    label.style.top = frame.top + 8 + "px";
+    label.style.color = color;
+    label.addEventListener("click", () => {
+      toggleBeat(frame.key);
+      renderGraph();
+    });
+    canvas.append(label);
+  }
+
+  const controls = [];
+  const drawn = new Set();
+  shownEdges = [];
   for (const block of plan) {
-    const key = beatKey(block);
-    if (grouped && key !== expandedBeatId) {
-      const id = "beat:" + key;
-      if (!units.some((unit) => unit.id === id)) units.push({ id, beatKey: key, members: [] });
-      units.find((unit) => unit.id === id).members.push(block);
-      unitOf.set(block.id, id);
-    } else {
-      units.push({ id: block.id, block });
-      unitOf.set(block.id, block.id);
+    for (const edge of block.next) {
+      const fromId = unitOf(block.id);
+      const toId = unitOf(edge.target);
+      if (!fromId || !toId || fromId === toId || drawn.has(fromId + ">" + toId)) continue;
+      drawn.add(fromId + ">" + toId);
+      const from = positions.get(fromId);
+      const to = positions.get(toId);
+      const { points, t } = edgeGeometry(from, heights.get(fromId), to, heights.get(toId), false);
+      const isBlockLink = fromId === block.id && toId === edge.target;
+      const taken = isBlockLink && visited.has(block.id) && (visited.has(edge.target) || edge.target === currentId);
+      const [p0, p1, p2, p3] = points;
+      svg.appendChild(svgElement("path", {
+        d: `M ${p0.x} ${p0.y} C ${p1.x} ${p1.y} ${p2.x} ${p2.y} ${p3.x} ${p3.y}`,
+        class: "edge" + (taken ? " taken" : ""),
+        "marker-end": `url(#${taken ? "arrowTaken" : "arrow"})`,
+      }));
+      if (!isBlockLink) continue;
+      const point = bezierPoint(points, t);
+      shownEdges.push({ block, edge, points });
+      controls.push(buildEdgeControl(block, edge, point.x, point.y));
     }
   }
-  if (grouped) units.sort((first, second) => beatOrder.indexOf(first.beatKey ?? beatKey(first.block)) - beatOrder.indexOf(second.beatKey ?? beatKey(second.block)));
-  const unitById = new Map(units.map((unit) => [unit.id, unit]));
-  const edgesOf = (unit) => {
-    const sources = unit.block ? [unit.block] : unit.members;
-    const seen = new Set();
-    return sources.flatMap((block) =>
-      block.next.flatMap((edge) => {
-        const target = unitOf.get(edge.target);
-        if (!target || target === unit.id || seen.has(target)) return [];
-        seen.add(target);
-        return [{ block, edge, target }];
-      }),
-    );
-  };
+  shownPositions = new Map();
+  canvas.style.width = contentWidth + "px";
+  canvas.style.height = contentHeight + "px";
+  canvas.style.transform = `scale(${zoom})`;
+  canvas.append(...controls);
+  canvas.prepend(svg);
+}
+
+function renderGraph() {
+  instructionsItem.classList.toggle("selected", selectedIndex === -1 && !detailPage);
+  document.getElementById("zoomControls").hidden = !beatMode();
+  document.getElementById("autoArrange").hidden = beatMode(); // beat view lays itself out
+  if (beatMode()) return renderBeatGraph();
+  const startId = getStartId();
 
   const sequence = [];
   const placed = new Set();
-  const hasIncomingUnit = (unit) => units.some((other) => edgesOf(other).some((link) => link.target === unit.id));
-  const visit = (unit) => {
-    if (placed.has(unit.id)) return;
-    placed.add(unit.id);
-    for (const link of [...edgesOf(unit)].reverse()) visit(unitById.get(link.target));
-    sequence.unshift(unit);
+  const visit = (block) => {
+    if (placed.has(block.id)) return;
+    placed.add(block.id);
+    for (const edge of [...block.next].reverse()) {
+      const target = findBlock(edge.target);
+      if (target) visit(target);
+    }
+    sequence.unshift(block);
   };
-  if (grouped) for (const unit of [...units].reverse()) visit(unit);
-  else {
-    for (const unit of units.filter((candidate) => !hasIncomingUnit(candidate)).reverse()) visit(unit);
-    for (const unit of units) visit(unit);
-  }
+  for (const block of plan.filter((candidate) => !hasIncoming(candidate)).reverse()) visit(block);
+  for (const block of plan) visit(block);
 
   const canvas = element("div", "canvas");
-  const nodes = new Map(units.map((unit) => [unit.id, unit.block ? buildNode(unit.block, plan.indexOf(unit.block), startId) : buildBeatNode(unit.beatKey, unit.members)]));
+  const nodes = new Map(plan.map((block, index) => [block.id, buildNode(block, index, startId)]));
   canvas.append(...nodes.values());
   graph.replaceChildren(canvas);
   graph.style.overflow = "hidden";
   const availableWidth = graph.clientWidth;
   const availableHeight = graph.clientHeight;
-  const heights = new Map(units.map((unit) => [unit.id, nodes.get(unit.id).offsetHeight]));
-  const heightOf = (unit) => heights.get(unit.id);
+  const heights = new Map(plan.map((block) => [block.id, nodes.get(block.id).offsetHeight]));
+  const heightOf = (block) => heights.get(block.id);
 
   let scale = SCALES[SCALES.length - 1];
   let layout;
@@ -846,14 +970,12 @@ function renderGraph() {
     if (layout.neededHeight <= availableHeight / candidate) break;
   }
   const positions = layout.positions;
-  shownPositions = grouped ? new Map() : positions;
-  if (!grouped) {
-    for (const block of plan) {
-      if (Number.isFinite(block.x) && Number.isFinite(block.y)) positions.set(block.id, { x: block.x, y: block.y });
-    }
+  shownPositions = positions;
+  for (const block of plan) {
+    if (Number.isFinite(block.x) && Number.isFinite(block.y)) positions.set(block.id, { x: block.x, y: block.y });
   }
-  const contentWidth = Math.max(availableWidth / scale, ...units.map((unit) => positions.get(unit.id).x + NODE_WIDTH + MARGIN));
-  const contentHeight = Math.max(availableHeight / scale, ...units.map((unit) => positions.get(unit.id).y + heightOf(unit) + MARGIN));
+  const contentWidth = Math.max(availableWidth / scale, ...plan.map((block) => positions.get(block.id).x + NODE_WIDTH + MARGIN));
+  const contentHeight = Math.max(availableHeight / scale, ...plan.map((block) => positions.get(block.id).y + heightOf(block) + MARGIN));
   canvasScale = Math.max(SCALES[SCALES.length - 1], Math.min(scale, availableWidth / contentWidth, availableHeight / contentHeight));
   if (canvasScale <= SCALES[SCALES.length - 1] + 0.001) graph.style.overflow = "auto";
 
@@ -861,61 +983,35 @@ function renderGraph() {
   const defs = svgElement("defs", {});
   defs.append(arrowMarker("arrow", "#c9d0d6"), arrowMarker("arrowTaken", "#21b14b"));
   svg.appendChild(defs);
-
-  // Frame around the open beat's blocks; its label closes it.
-  if (grouped && expandedBeatId) {
-    const open = units.filter((unit) => unit.block);
-    if (open.length) {
-      const left = Math.min(...open.map((unit) => positions.get(unit.id).x)) - 14;
-      const top = Math.min(...open.map((unit) => positions.get(unit.id).y)) - 34;
-      const right = Math.max(...open.map((unit) => positions.get(unit.id).x + NODE_WIDTH)) + 14;
-      const bottom = Math.max(...open.map((unit) => positions.get(unit.id).y + heightOf(unit))) + 14;
-      const color = beatColor(expandedBeatId) ?? "#c9d0d6";
-      svg.appendChild(svgElement("rect", { x: left, y: top, width: right - left, height: bottom - top, rx: 18, fill: color, "fill-opacity": 0.06, stroke: color, "stroke-dasharray": "6 4" }));
-      const beat = story.find((candidate) => candidate.id === expandedBeatId);
-      const label = element("button", "beat-frame-label", `${beat ? beat.title || "Untitled beat" : "No beat"} ▴`);
-      label.type = "button";
-      label.title = "Close this beat";
-      label.style.left = left + 10 + "px";
-      label.style.top = top + 6 + "px";
-      label.style.color = color;
-      label.addEventListener("click", () => {
-        expandedBeatId = null;
-        renderGraph();
-      });
-      canvas.append(label);
-    }
-  }
-
   const controls = [];
   shownEdges = [];
-  for (const unit of units) {
-    for (const { block, edge, target: targetId } of edgesOf(unit)) {
-      const target = unitById.get(targetId);
-      const from = positions.get(unit.id);
-      const to = positions.get(targetId);
-      const isBlocked = units.some((other) => {
+  for (const block of plan) {
+    for (const edge of block.next) {
+      const target = findBlock(edge.target);
+      if (!target) continue;
+      const from = positions.get(block.id);
+      const to = positions.get(target.id);
+      const isBlocked = plan.some((other) => {
         const spot = positions.get(other.id);
-        return other !== unit && other !== target && Math.abs(spot.y - from.y) < 4 && spot.x > Math.min(from.x, to.x) && spot.x < Math.max(from.x, to.x);
+        return other !== block && other !== target && Math.abs(spot.y - from.y) < 4 && spot.x > Math.min(from.x, to.x) && spot.x < Math.max(from.x, to.x);
       });
-      const { points, t } = edgeGeometry(from, heightOf(unit), to, heightOf(target), isBlocked);
-      const taken = unit.block && target.block && visited.has(block.id) && (visited.has(edge.target) || edge.target === currentId);
+      const { points, t } = edgeGeometry(from, heightOf(block), to, heightOf(target), isBlocked);
+      const taken = visited.has(block.id) && (visited.has(edge.target) || edge.target === currentId);
       const [p0, p1, p2, p3] = points;
       svg.appendChild(svgElement("path", {
         d: `M ${p0.x} ${p0.y} C ${p1.x} ${p1.y} ${p2.x} ${p2.y} ${p3.x} ${p3.y}`,
         class: "edge" + (taken ? " taken" : ""),
         "marker-end": `url(#${taken ? "arrowTaken" : "arrow"})`,
       }));
-      if (!unit.block || !target.block) continue;
       const point = bezierPoint(points, t);
       shownEdges.push({ block, edge, points });
       controls.push(buildEdgeControl(block, edge, point.x, point.y));
     }
   }
-  for (const unit of units) {
-    const position = positions.get(unit.id);
-    nodes.get(unit.id).style.left = position.x + "px";
-    nodes.get(unit.id).style.top = position.y + "px";
+  for (const block of plan) {
+    const position = positions.get(block.id);
+    nodes.get(block.id).style.left = position.x + "px";
+    nodes.get(block.id).style.top = position.y + "px";
   }
   canvas.style.width = contentWidth + "px";
   canvas.style.height = contentHeight + "px";
@@ -1234,7 +1330,7 @@ function renderStory() {
     view.append(row);
   });
   const add = iconButton("Add beat", () => {
-    const beat = { id: crypto.randomUUID(), title: "", question: "", need: "", show: "", feel: "" };
+    const beat = { id: crypto.randomUUID(), title: "", question: "", show: "" };
     story.push(beat);
     selectedBeatId = beat.id;
     saveStory();
@@ -1284,7 +1380,7 @@ function renderBeatDetail() {
   head.append(element("span", "beat-number", String(index + 1)), title, up, down, remove);
   head.style.borderLeft = `6px solid ${beatColor(beat.id)}`;
   detail.append(head);
-  for (const [key, label] of [["question", "Farmer wonders"], ["need", "We need"], ["show", "We show"], ["feel", "They feel"]]) {
+  for (const [key, label] of [["question", "Farmer wonders"], ["show", "We show"]]) {
     const field = element("textarea");
     field.rows = 3;
     field.value = beat[key] ?? "";
@@ -1547,6 +1643,7 @@ function selectBlock(index) {
 
 function addBlock() {
   const block = { id: crypto.randomUUID(), type: "step", title: "", prompt: "", info: [], quickReplies: [], linkButtons: [], images: [], next: [] };
+  if (beatMode() && lastOpenedBeat && lastOpenedBeat !== "none" && expandedBeats.has(lastOpenedBeat)) block.beat = lastOpenedBeat; // stay visible in the open beat
   plan.push(block);
   savePlan();
   selectBlock(plan.length - 1);
@@ -1708,11 +1805,13 @@ document.addEventListener("keydown", (event) => {
 });
 document.getElementById("deleteBlock").addEventListener("click", () => removePlanBlock(selectedIndex));
 
-document.getElementById("openAll").addEventListener("click", () => {
-  openAll = !openAll;
-  writeStored("openAll", String(openAll));
-  renderGraph();
-});
+document.getElementById("zoomOut").addEventListener("click", () => setZoom(zoom - 0.1));
+document.getElementById("zoomIn").addEventListener("click", () => setZoom(zoom + 0.1));
+graph.addEventListener("wheel", (event) => {
+  if (!beatMode() || !(event.ctrlKey || event.metaKey)) return;
+  event.preventDefault();
+  setZoom(zoom - Math.sign(event.deltaY) * 0.1);
+}, { passive: false });
 document.getElementById("autoArrange").addEventListener("click", () => {
   for (const block of plan) {
     delete block.x;

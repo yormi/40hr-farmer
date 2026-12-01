@@ -47,45 +47,29 @@
   <tr><td><span class="title">PROFIT flow - Quick Replies - DON'T DELETE EVEN IF STOPPED</span></td><td>Someone taps a quick reply button</td></tr>
 </table>
 
-<h2>Step 1. Create the API key</h2>
-<ol>
-  <li>Open Settings → API.</li>
-  <li>Click Generate token. Copy it.</li>
-  <li>Open <code>.secrets/manychat.env</code> in the repo.</li>
-  <li>Set the account's API key name (see table) <code>=</code> the token.</li>
-</ol>
-
-<h2>Step 2. Create the request secret</h2>
-<ol>
-  <li>Make up a long random string.</li>
-  <li>In <code>.secrets/manychat.env</code>, set <code>MANYCHAT_REQUEST_SECRET=</code> that string. Both accounts share it, so skip this for GFM.</li>
-  <li>Also set:
-    <ol>
-      <li><code>ALLOWED_USERNAMES=</code> your Instagram handle (gets "Test on IG").</li>
-      <li><code>TEST_CONTACT_ID=</code> your ManyChat contact id.</li>
-    </ol>
-  </li>
-  <li>Run <code>social/InstaDm/chat-test/deploy.sh</code>.</li>
-</ol>
-
-<h2>Step 3. Learn the External Request settings</h2>
+<h2>Step 1. Learn the External Request settings</h2>
 <p>Every automation below uses an External Request. Fill it the same way each time:</p>
 <table>
   <tr><th>Field</th><th>Value</th></tr>
   <tr><td>Request type</td><td>POST</td></tr>
   <tr><td>URL</td><td><code>https://172-105-6-173.ip.linodeusercontent.com/ig-inbound</code></td></tr>
-  <tr><td>Header 1</td><td><code>x-orisha-secret</code> = the request secret from step 2</td></tr>
-  <tr><td>Header 2</td><td><code>Content-Type</code> = <code>application/json</code></td></tr>
+  <tr><td>Header</td><td><code>x-orisha-secret</code> = <code>f22825fdcbb83fdb4abdbe27658962c29eb81cc238118a44</code></td></tr>
   <tr><td>Body</td><td>Given in each step below</td></tr>
 </table>
 <div class="note">Insert <code>{{contact_id}}</code>, <code>{{ig_username}}</code> and <code>{{last_input_text}}</code> with ManyChat's field picker: Contact Id, Username (not Page Name), Last Text Input. Don't type them.</div>
 
-<h2>Step 4. Build <span class="title">PROFIT flow - Quick Replies - DON'T DELETE EVEN IF STOPPED</span></h2>
+<h2>Step 2. Build <span class="title">PROFIT flow - Quick Replies - DON'T DELETE EVEN IF STOPPED</span></h2>
 <ol>
   <li>Automations → New Automation. Give it the title above.</li>
   <li>Don't add a trigger.</li>
-  <li>Add Actions → External Request. Body:
+  <li>Add Actions → External Request:
+    <ol>
+      <li>Request type: POST.</li>
+      <li>URL: <code>https://172-105-6-173.ip.linodeusercontent.com/ig-inbound</code></li>
+      <li>Header: <code>x-orisha-secret</code> = <code>f22825fdcbb83fdb4abdbe27658962c29eb81cc238118a44</code></li>
+      <li>Body:
 <pre>{"account": "ACCOUNT", "contact_id": "{{contact_id}}", "ig_username": "{{ig_username}}", "text": "{{last_input_text}}"}</pre></li>
+    </ol></li>
   <li>Save and publish.</li>
   <li>Copy its id from the browser address bar. It starts with <code>content</code>.</li>
   <li>Orisha: check it matches <code>content20261125165345_480225</code> in <code>social/InstaDm/chat-test/manychat.ts</code>.</li>
@@ -93,16 +77,22 @@
 </ol>
 <div class="note">ManyChat shows it as Stopped because it has no trigger. That's normal. Quick reply buttons start it directly. Deleting it breaks every quick reply.</div>
 
-<h2>Step 5. Build <span class="title">Instagram Default Reply</span></h2>
+<h2>Step 3. Build <span class="title">Instagram Default Reply</span></h2>
 <ol>
   <li>Automations → open Instagram Default Reply (trigger: User sends a Direct Message).</li>
-  <li>Add Actions → External Request. Body:
+  <li>Add Actions → External Request:
+    <ol>
+      <li>Request type: POST.</li>
+      <li>URL: <code>https://172-105-6-173.ip.linodeusercontent.com/ig-inbound</code></li>
+      <li>Header: <code>x-orisha-secret</code> = <code>f22825fdcbb83fdb4abdbe27658962c29eb81cc238118a44</code></li>
+      <li>Body:
 <pre>{"account": "ACCOUNT", "contact_id": "{{contact_id}}", "ig_username": "{{ig_username}}"}</pre></li>
+    </ol></li>
   <li>Don't add a <code>text</code> field. A DM with a line break would break it. The server reads the message itself.</li>
   <li>Save and set it Live.</li>
 </ol>
 
-<h2>Step 6. Build <span class="title">PROFIT flow - Comment</span></h2>
+<h2>Step 4. Build <span class="title">PROFIT flow - Comment</span></h2>
 <ol>
   <li>Automations → New Automation. Give it the title above.</li>
   <li>Add trigger: User comments on your Post or Reel.
@@ -116,14 +106,20 @@
 
 It takes about 5 minutes.</pre></li>
   <li>Add a button "Let's do it" to that message.</li>
-  <li>From the button, add Actions → External Request. Body:
+  <li>From the button, add Actions → External Request:
+    <ol>
+      <li>Request type: POST.</li>
+      <li>URL: <code>https://172-105-6-173.ip.linodeusercontent.com/ig-inbound</code></li>
+      <li>Header: <code>x-orisha-secret</code> = <code>f22825fdcbb83fdb4abdbe27658962c29eb81cc238118a44</code></li>
+      <li>Body:
 <pre>{"account": "ACCOUNT", "contact_id": "{{contact_id}}", "ig_username": "{{ig_username}}", "trigger": "profit_comment"}</pre></li>
+    </ol></li>
   <li>After the request, add Send Message "Great !".</li>
   <li>Save and set it Live.</li>
 </ol>
 <div class="note">The button tap opens the DM window. Only then can the server send. The server then starts at the plan's first block, so that block must not repeat the intro.</div>
 
-<h2>Step 7. Test</h2>
+<h2>Step 5. Test</h2>
 <ol>
   <li>From another Instagram account, comment PROFIT on a chosen post.</li>
   <li>Tap "Let's do it". Check the first block's messages arrive.</li>

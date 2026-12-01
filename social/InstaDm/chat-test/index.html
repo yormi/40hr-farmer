@@ -2070,7 +2070,7 @@ function renderGrowers() {
     row.type = "button";
     const name = element("div");
     const fullName = [grower.firstName, grower.lastName].filter(Boolean).join(" ");
-    const handle = grower.username ? "@" + grower.username : "Contact " + grower.contactId;
+    const handle = `${grower.username ? "@" + grower.username : "Contact " + grower.contactId} · ${grower.account === "gfm" ? "GFM" : "Orisha"}`;
     name.append(element("div", "grower-name", fullName || handle));
     if (fullName) name.append(element("div", "muted", handle));
     name.append(element("div", "muted", formatTime(grower.lastActivity)));

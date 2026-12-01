@@ -9,14 +9,23 @@ type Message = { role: "user" | "assistant"; content: string };
 type Collected = Record<string, string>;
 type StoredMessage = Message & { at: string; step?: number | null };
 type Conversation = { startedAt: string; completedAt?: string; messages: StoredMessage[]; collected: Collected };
-type Grower = { username: string; firstName?: string; lastName?: string; conversations: Conversation[] };
+type Grower = { account?: string; username: string; firstName?: string; lastName?: string; conversations: Conversation[] };
 type LegacyConversation = { messages: Message[]; collected: Collected };
 type LinkButton = { caption: string; url: string };
 type Turn = { replies: string[]; quickReplies: string[]; linkButtons: LinkButton[]; step: number | null; collected: Collected };
 export type RunChat = (config: Config, messages: Message[], collected: Collected) => Promise<Turn>;
-type Inbound = { contact_id?: string | number; ig_username?: string; name?: string; text?: string; trigger?: string };
+type Inbound = { account?: string; contact_id?: string | number; ig_username?: string; name?: string; text?: string; trigger?: string };
 
-const QUICK_REPLY_FLOW = "content20261125165345_480225";
+// One entry per ManyChat account. The External Request body names it in "account"; none means orisha.
+const ACCOUNTS: Record<string, { apiKey?: string; quickReplyFlow?: string }> = {
+  orisha: { apiKey: process.env.MANYCHAT_API_KEY, quickReplyFlow: "content20261125165345_480225" },
+  gfm: { apiKey: process.env.MANYCHAT_API_KEY_GFM, quickReplyFlow: process.env.MANYCHAT_QUICK_REPLY_FLOW_GFM },
+};
+// Orisha contacts keep their bare id as key, so older stored conversations still match.
+const growerKey = (account: string, contactId: string) => (account === "orisha" ? contactId : `${account}:${contactId}`);
+const accountOf = (key: string) => (key.includes(":") ? key.split(":")[0] : "orisha");
+const contactOf = (key: string) => key.split(":").at(-1)!;
+
 const OPENING = "(The farmer just commented PROFIT.)";
 const LEGACY_OPENING = "(The farmer just commented PROFIT. Start at the first step and send only that step's messages.)";
 const FOLLOW_UP_WINDOW = 24 * 60 * 60 * 1000;
@@ -55,10 +64,10 @@ function loadGrowers() {
   ) as Record<string, Grower>;
 }
 
-async function fetchProfile(contactId: string) {
+async function fetchProfile(key: string) {
   const baseUrl = process.env.MANYCHAT_API_URL ?? "https://api.manychat.com";
-  const response = await fetch(`${baseUrl}/fb/subscriber/getInfo?subscriber_id=${contactId}`, {
-    headers: { Authorization: `Bearer ${process.env.MANYCHAT_API_KEY}` },
+  const response = await fetch(`${baseUrl}/fb/subscriber/getInfo?subscriber_id=${contactOf(key)}`, {
+    headers: { Authorization: `Bearer ${ACCOUNTS[accountOf(key)].apiKey}` },
   });
   if (!response.ok) throw new Error(`HTTP ${response.status}`);
   const { data } = await response.json();
@@ -107,7 +116,7 @@ export async function listConversations() {
         })
         .reverse();
       const lastActivity = conversations.flatMap((conversation) => conversation.messages.map((message) => message.at)).sort().at(-1) ?? "";
-      return { contactId, username: grower.username, firstName: grower.firstName ?? "", lastName: grower.lastName ?? "", lastActivity, conversations };
+      return { contactId, account: accountOf(contactId), username: grower.username, firstName: grower.firstName ?? "", lastName: grower.lastName ?? "", lastActivity, conversations };
     })
     .sort((first, second) => second.lastActivity.localeCompare(first.lastActivity));
 }
@@ -132,7 +141,7 @@ function imageUrl(text: string, config: Config) {
   return image ? `${process.env.PUBLIC_URL ?? "https://172-105-6-173.ip.linodeusercontent.com"}${image.url}` : null;
 }
 
-function buildContent(texts: string[], quickReplies: string[], linkButtons: LinkButton[], config: Config) {
+function buildContent(texts: string[], quickReplies: string[], linkButtons: LinkButton[], config: Config, quickReplyFlow: string) {
   return {
     messages: texts.map((text) => {
       const url = imageUrl(text, config);
@@ -140,17 +149,18 @@ function buildContent(texts: string[], quickReplies: string[], linkButtons: Link
     }),
     actions: [],
     // The flow's External Request forwards the tapped caption to /ig-inbound.
-    quick_replies: quickReplies.map((caption) => ({ type: "flow", caption, target: QUICK_REPLY_FLOW })),
+    quick_replies: quickReplies.map((caption) => ({ type: "flow", caption, target: quickReplyFlow })),
   };
 }
 
-async function sendMessage(contactId: string, text: string, quickReplies: string[], linkButtons: LinkButton[], config: Config) {
+async function sendMessage(key: string, text: string, quickReplies: string[], linkButtons: LinkButton[], config: Config) {
   const baseUrl = process.env.MANYCHAT_API_URL ?? "https://api.manychat.com";
-  const content = { type: "instagram", ...buildContent([text], quickReplies, linkButtons, config) };
+  const account = ACCOUNTS[accountOf(key)];
+  const content = { type: "instagram", ...buildContent([text], quickReplies, linkButtons, config, account.quickReplyFlow ?? "") };
   const response = await fetch(`${baseUrl}/fb/sending/sendContent`, {
     method: "POST",
-    headers: { "Content-Type": "application/json", Authorization: `Bearer ${process.env.MANYCHAT_API_KEY}` },
-    body: JSON.stringify({ subscriber_id: Number(contactId), data: { version: "v2", content } }),
+    headers: { "Content-Type": "application/json", Authorization: `Bearer ${account.apiKey}` },
+    body: JSON.stringify({ subscriber_id: Number(contactOf(key)), data: { version: "v2", content } }),
   });
   if (response.ok) return;
   const body = await response.text();
@@ -182,7 +192,9 @@ function logTurn(username: string, text: string, before: Collected, turn: Turn, 
 // profit_comment arrives after the farmer taps the comment reply's button, so the DM window is open.
 export async function receiveInbound(inbound: Inbound, runChat: RunChat) {
   if (inbound.contact_id === undefined) return console.log("ig-inbound: no contact_id");
-  const contactId = String(inbound.contact_id);
+  const account = inbound.account ?? "orisha";
+  if (!ACCOUNTS[account]?.apiKey) return console.log(`ig-inbound: unknown or unconfigured account ${account}`);
+  const contactId = growerKey(account, String(inbound.contact_id));
   const username = (inbound.ig_username ?? "").replace(/^@/, "").toLowerCase();
   const config = readJson<Config | null>(configFile, null);
   if (!config) return console.log("ig-inbound: no plan saved yet, press 'Use for ManyChat' in the app");
@@ -196,7 +208,7 @@ export async function receiveInbound(inbound: Inbound, runChat: RunChat) {
   if (!text) return;
   if (!opening && !growers[contactId]) return console.log(`ig-inbound: ignored ${contactId}, no conversation`);
   const now = new Date().toISOString();
-  const grower = growers[contactId] ?? { username, conversations: [] };
+  const grower = growers[contactId] ?? { account, username, conversations: [] };
   grower.username = username;
   if (opening) grower.conversations.push({ startedAt: now, messages: [], collected: {} });
   const conversation = grower.conversations[grower.conversations.length - 1];
@@ -222,7 +234,7 @@ export async function receiveInbound(inbound: Inbound, runChat: RunChat) {
     messages: [...conversation.messages, { role: "assistant", content: turn.replies.join("\n\n"), at: answeredAt, step: turn.step }],
     collected: turn.collected,
   };
-  latest[contactId] = { username, conversations: latestConversations };
+  latest[contactId] = { account, username, conversations: latestConversations };
   writeJson(conversationsFile, latest);
 
   const quickReplies = turn.quickReplies;

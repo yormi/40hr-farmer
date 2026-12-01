@@ -31,7 +31,15 @@
 <h1>ManyChat setup, step by step</h1>
 <div class="subtitle">Connects Instagram to our Claude server. Updated December 1, 2026.</div>
 
-<p>You will create three automations in ManyChat:</p>
+<p>Do every step once per ManyChat account: Orisha, then GFM. The server answers both. Where a step says <b>ACCOUNT</b>, use the value from this table:</p>
+<table>
+  <tr><th></th><th>Orisha</th><th>GFM</th></tr>
+  <tr><td><b>ACCOUNT</b> in bodies</td><td><code>orisha</code></td><td><code>gfm</code></td></tr>
+  <tr><td>API key name</td><td><code>MANYCHAT_API_KEY</code></td><td><code>MANYCHAT_API_KEY_GFM</code></td></tr>
+  <tr><td>Quick reply flow id</td><td>In the code already</td><td><code>MANYCHAT_QUICK_REPLY_FLOW_GFM</code></td></tr>
+  <tr><td>Status</td><td>Done</td><td>To do</td></tr>
+</table>
+<p>In each account, you will create three automations:</p>
 <table>
   <tr><th>Automation title</th><th>What starts it</th></tr>
   <tr><td><span class="title">PROFIT flow - Comment</span></td><td>Someone comments PROFIT</td></tr>
@@ -44,13 +52,13 @@
   <li>Open Settings → API.</li>
   <li>Click Generate token. Copy it.</li>
   <li>Open <code>.secrets/manychat.env</code> in the repo.</li>
-  <li>Set <code>MANYCHAT_API_KEY=</code> the token.</li>
+  <li>Set the account's API key name (see table) <code>=</code> the token.</li>
 </ol>
 
 <h2>Step 2. Create the request secret</h2>
 <ol>
   <li>Make up a long random string.</li>
-  <li>In <code>.secrets/manychat.env</code>, set <code>MANYCHAT_REQUEST_SECRET=</code> that string.</li>
+  <li>In <code>.secrets/manychat.env</code>, set <code>MANYCHAT_REQUEST_SECRET=</code> that string. Both accounts share it, so skip this for GFM.</li>
   <li>Also set:
     <ol>
       <li><code>ALLOWED_USERNAMES=</code> your Instagram handle (gets "Test on IG").</li>
@@ -77,10 +85,11 @@
   <li>Automations → New Automation. Give it the title above.</li>
   <li>Don't add a trigger.</li>
   <li>Add Actions → External Request. Body:
-<pre>{"contact_id": "{{contact_id}}", "ig_username": "{{ig_username}}", "text": "{{last_input_text}}"}</pre></li>
+<pre>{"account": "ACCOUNT", "contact_id": "{{contact_id}}", "ig_username": "{{ig_username}}", "text": "{{last_input_text}}"}</pre></li>
   <li>Save and publish.</li>
   <li>Copy its id from the browser address bar. It starts with <code>content</code>.</li>
-  <li>Check it matches <code>QUICK_REPLY_FLOW</code> in <code>social/InstaDm/chat-test/manychat.ts</code>, today <code>content20261125165345_480225</code>. If not, update the code and deploy.</li>
+  <li>Orisha: check it matches <code>content20261125165345_480225</code> in <code>social/InstaDm/chat-test/manychat.ts</code>.</li>
+  <li>GFM: in <code>.secrets/manychat.env</code>, set <code>MANYCHAT_QUICK_REPLY_FLOW_GFM=</code> the id. Run <code>deploy.sh</code>.</li>
 </ol>
 <div class="note">ManyChat shows it as Stopped because it has no trigger. That's normal. Quick reply buttons start it directly. Deleting it breaks every quick reply.</div>
 
@@ -88,7 +97,7 @@
 <ol>
   <li>Automations → open Instagram Default Reply (trigger: User sends a Direct Message).</li>
   <li>Add Actions → External Request. Body:
-<pre>{"contact_id": "{{contact_id}}", "ig_username": "{{ig_username}}"}</pre></li>
+<pre>{"account": "ACCOUNT", "contact_id": "{{contact_id}}", "ig_username": "{{ig_username}}"}</pre></li>
   <li>Don't add a <code>text</code> field. A DM with a line break would break it. The server reads the message itself.</li>
   <li>Save and set it Live.</li>
 </ol>
@@ -108,7 +117,7 @@
 It takes about 5 minutes.</pre></li>
   <li>Add a button "Let's do it" to that message.</li>
   <li>From the button, add Actions → External Request. Body:
-<pre>{"contact_id": "{{contact_id}}", "ig_username": "{{ig_username}}", "trigger": "profit_comment"}</pre></li>
+<pre>{"account": "ACCOUNT", "contact_id": "{{contact_id}}", "ig_username": "{{ig_username}}", "trigger": "profit_comment"}</pre></li>
   <li>After the request, add Send Message "Great !".</li>
   <li>Save and set it Live.</li>
 </ol>

@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ManyChat setup</title>
+<style>
+  @page { size: Letter; margin: 18mm 16mm; }
+  body { font: 11pt/1.5 -apple-system, "Segoe UI", Roboto, sans-serif; color: #1d2a33; }
+  h1 { font-size: 22pt; margin: 0 0 4px; color: #145c2a; }
+  .subtitle { color: #5b6770; margin-bottom: 14px; }
+  h2 { font-size: 14pt; margin: 20px 0 6px; color: #145c2a; border-bottom: 2px solid #e8f8ee; padding-bottom: 3px; page-break-after: avoid; }
+  .title { display: inline-block; background: #e6f6fc; color: #0a5a7a; font-weight: 700; padding: 2px 8px; border-radius: 6px; }
+  code, pre { font-family: "JetBrains Mono", Consolas, monospace; font-size: 9.5pt; }
+  code { background: #f1f4f6; padding: 1px 5px; border-radius: 4px; }
+  pre { background: #f1f4f6; padding: 8px 10px; border-radius: 6px; white-space: pre-wrap; word-break: break-all; margin: 4px 0; }
+  table { border-collapse: collapse; width: 100%; margin: 6px 0; font-size: 10pt; }
+  th, td { text-align: left; border: 1px solid #dde2e6; padding: 5px 8px; vertical-align: top; }
+  th { background: #f7f9f8; }
+  .note { background: #fff6e0; border-left: 4px solid #e7a108; padding: 6px 10px; margin: 8px 0; font-size: 10pt; }
+  ol { margin: 4px 0; padding-left: 24px; }
+  ol li { margin: 3px 0; }
+  ol ol { list-style: lower-alpha; }
+  figure { margin: 10px 0 16px; page-break-inside: avoid; }
+  figure img { width: 100%; border: 1px solid #dde2e6; border-radius: 6px; }
+  figcaption { font-size: 9.5pt; color: #5b6770; margin-top: 3px; }
+  .break { page-break-before: always; }
+</style>
+</head>
+<body>
+
+<h1>ManyChat setup, step by step</h1>
+<div class="subtitle">Connects Instagram to our Claude server. Updated December 1, 2026.</div>
+
+<p>You will create three automations in ManyChat:</p>
+<table>
+  <tr><th>Automation title</th><th>What starts it</th></tr>
+  <tr><td><span class="title">PROFIT flow - Comment</span></td><td>Someone comments PROFIT</td></tr>
+  <tr><td><span class="title">Instagram Default Reply</span></td><td>Someone sends a DM</td></tr>
+  <tr><td><span class="title">PROFIT flow - Quick Replies - DON'T DELETE EVEN IF STOPPED</span></td><td>Someone taps a quick reply button</td></tr>
+</table>
+
+<h2>Step 1. Create the API key</h2>
+<ol>
+  <li>Open Settings → API.</li>
+  <li>Click Generate token. Copy it.</li>
+  <li>Open <code>.secrets/manychat.env</code> in the repo.</li>
+  <li>Set <code>MANYCHAT_API_KEY=</code> the token.</li>
+</ol>
+
+<h2>Step 2. Create the request secret</h2>
+<ol>
+  <li>Make up a long random string.</li>
+  <li>In <code>.secrets/manychat.env</code>, set <code>MANYCHAT_REQUEST_SECRET=</code> that string.</li>
+  <li>Also set:
+    <ol>
+      <li><code>ALLOWED_USERNAMES=</code> your Instagram handle (gets "Test on IG").</li>
+      <li><code>TEST_CONTACT_ID=</code> your ManyChat contact id.</li>
+    </ol>
+  </li>
+  <li>Run <code>social/InstaDm/chat-test/deploy.sh</code>.</li>
+</ol>
+
+<h2>Step 3. Learn the External Request settings</h2>
+<p>Every automation below uses an External Request. Fill it the same way each time:</p>
+<table>
+  <tr><th>Field</th><th>Value</th></tr>
+  <tr><td>Request type</td><td>POST</td></tr>
+  <tr><td>URL</td><td><code>https://172-105-6-173.ip.linodeusercontent.com/ig-inbound</code></td></tr>
+  <tr><td>Header 1</td><td><code>x-orisha-secret</code> = the request secret from step 2</td></tr>
+  <tr><td>Header 2</td><td><code>Content-Type</code> = <code>application/json</code></td></tr>
+  <tr><td>Body</td><td>Given in each step below</td></tr>
+</table>
+<div class="note">Insert <code>{{contact_id}}</code>, <code>{{ig_username}}</code> and <code>{{last_input_text}}</code> with ManyChat's field picker: Contact Id, Username (not Page Name), Last Text Input. Don't type them.</div>
+
+<h2>Step 4. Build <span class="title">PROFIT flow - Quick Replies - DON'T DELETE EVEN IF STOPPED</span></h2>
+<ol>
+  <li>Automations → New Automation. Give it the title above.</li>
+  <li>Don't add a trigger.</li>
+  <li>Add Actions → External Request. Body:
+<pre>{"contact_id": "{{contact_id}}", "ig_username": "{{ig_username}}", "text": "{{last_input_text}}"}</pre></li>
+  <li>Save and publish.</li>
+  <li>Copy its id from the browser address bar. It starts with <code>content</code>.</li>
+  <li>Check it matches <code>QUICK_REPLY_FLOW</code> in <code>social/InstaDm/chat-test/manychat.ts</code>, today <code>content20261125165345_480225</code>. If not, update the code and deploy.</li>
+</ol>
+<div class="note">ManyChat shows it as Stopped because it has no trigger. That's normal. Quick reply buttons start it directly. Deleting it breaks every quick reply.</div>
+
+<h2>Step 5. Build <span class="title">Instagram Default Reply</span></h2>
+<ol>
+  <li>Automations → open Instagram Default Reply (trigger: User sends a Direct Message).</li>
+  <li>Add Actions → External Request. Body:
+<pre>{"contact_id": "{{contact_id}}", "ig_username": "{{ig_username}}"}</pre></li>
+  <li>Don't add a <code>text</code> field. A DM with a line break would break it. The server reads the message itself.</li>
+  <li>Save and set it Live.</li>
+</ol>
+
+<h2>Step 6. Build <span class="title">PROFIT flow - Comment</span></h2>
+<ol>
+  <li>Automations → New Automation. Give it the title above.</li>
+  <li>Add trigger: User comments on your Post or Reel.
+    <ol>
+      <li>Keyword: PROFIT.</li>
+      <li>Pick the posts or reels.</li>
+    </ol>
+  </li>
+  <li>Add Send Message:
+<pre>Let's see if working on your tomato yields is worth your time.
+
+It takes about 5 minutes.</pre></li>
+  <li>Add a button "Let's do it" to that message.</li>
+  <li>From the button, add Actions → External Request. Body:
+<pre>{"contact_id": "{{contact_id}}", "ig_username": "{{ig_username}}", "trigger": "profit_comment"}</pre></li>
+  <li>After the request, add Send Message "Great !".</li>
+  <li>Save and set it Live.</li>
+</ol>
+<div class="note">The button tap opens the DM window. Only then can the server send. The server then starts at the plan's first block, so that block must not repeat the intro.</div>
+
+<h2>Step 7. Test</h2>
+<ol>
+  <li>From another Instagram account, comment PROFIT on a chosen post.</li>
+  <li>Tap "Let's do it". Check the first block's messages arrive.</li>
+  <li>Answer with a typed DM. Check the next message arrives.</li>
+  <li>Tap a quick reply. Check the next message arrives.</li>
+  <li>Open the editor → Conversations. Check the chat is listed.</li>
+</ol>
+
+<div class="break"></div>
+<h2>What it looks like when done</h2>
+<figure><img src="quick-reply-flow.png"><figcaption>PROFIT flow - Quick Replies - DON'T DELETE EVEN IF STOPPED: no trigger → External Request</figcaption></figure>
+<figure><img src="comment-flow.png"><figcaption>PROFIT flow - Comment: comment trigger → intro with "Let's do it" → External Request → "Great !"</figcaption></figure>
+<figure><img src="default-reply.png"><figcaption>Instagram Default Reply: DM → External Request</figcaption></figure>
+
+</body>
+</html>

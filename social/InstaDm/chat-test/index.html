@@ -125,6 +125,9 @@
   .variable-options { display: flex; flex-direction: column; overflow-y: auto; }
   .variable-menu { position: absolute; z-index: 20; margin-top: 24px; display: flex; flex-direction: column; max-height: 300px; width: 320px; background: #fff; border: 1px solid #e3e8eb; border-radius: 10px; box-shadow: 0 6px 16px rgba(16, 36, 24, .12); }
   .variable-menu[hidden] { display: none; }
+  .case-row { position: relative; margin-top: 10px; }
+  .case-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .case-row textarea { width: 100%; box-sizing: border-box; margin-top: 4px; font: inherit; font-size: 13px; padding: 8px 10px; border: 1px solid #e3e8eb; border-radius: 8px; resize: vertical; }
   .variable-menu button { background: none; color: #1a1f24; border: 0; border-radius: 0; padding: 8px 12px; text-align: left; font-size: 13px; }
   .variable-menu button:hover, .variable-menu button.highlighted { background: #f3f5f6; }
   .prompt-field { min-height: 50vh; }
@@ -1650,66 +1653,10 @@ function renderDetail() {
     reviewButton.title = "Suggest simpler, more native English";
     reviewButton.addEventListener("click", () => startReview(block, promptInput));
 
-    const variableButton = element("button", "emoji-button", "{x}");
-    variableButton.type = "button";
-    variableButton.title = "Insert a variable (type {)";
-    const variableMenu = element("div", "variable-menu");
-    variableMenu.hidden = true;
-    const variableSearch = element("input");
-    variableSearch.type = "text";
-    variableSearch.placeholder = "Search variables";
-    const variableOptions = element("div", "variable-options");
-    variableMenu.append(variableSearch, variableOptions);
-    const variablePopup = promptPopup(variableMenu, variableButton, promptInput, () => variableSearch);
-    let highlighted = 0;
-    const highlight = (index) => {
-      const options = [...variableOptions.children];
-      if (!options.length) return;
-      highlighted = (index + options.length) % options.length;
-      options.forEach((option, position) => option.classList.toggle("highlighted", position === highlighted));
-      options[highlighted].scrollIntoView({ block: "nearest" });
-    };
-    const renderVariableOptions = () => {
-      const query = variableSearch.value.trim().toLowerCase();
-      variableOptions.replaceChildren(
-        ...allVariables()
-          .filter((variable) => variable.name.toLowerCase().includes(query))
-          .map((variable) => iconButton(variable.name, () => variablePopup.insert(`{{${variable.name}}}`))),
-      );
-      const name = variableSearch.value.trim();
-      if (name && !allVariables().some((variable) => variable.name === name)) {
-        // A new variable is recorded by this block: it joins its info.
-        variableOptions.append(iconButton(`+ Add "${name}"`, () => {
-          block.info.push(name);
-          variablePopup.insert(`{{${name}}}`);
-          const caret = promptInput.selectionStart;
-          renderDetail();
-          const newPrompt = document.querySelector(".prompt-field textarea");
-          newPrompt.focus();
-          newPrompt.setSelectionRange(caret, caret);
-        }));
-      }
-      highlight(0);
-    };
-    variableSearch.addEventListener("input", renderVariableOptions);
-    variableSearch.addEventListener("keydown", (event) => {
-      const moves = { ArrowDown: 1, ArrowUp: -1 };
-      if (event.key in moves) {
-        event.preventDefault();
-        return highlight(highlighted + moves[event.key]);
-      }
-      if (event.key !== "Enter") return;
-      event.preventDefault();
-      variableOptions.children[highlighted]?.click();
-    });
-    variablePopup.onOpen = () => {
-      variableSearch.value = "";
-      renderVariableOptions();
-    };
+    const { button: variableButton, menu: variableMenu, popup: variablePopup } = variablePicker(block, promptInput, true);
 
     promptInput.addEventListener("input", (event) => {
       if (event.data === ":") emojiPopup.open(promptInput.selectionStart - 1);
-      if (event.data === "{") variablePopup.open(promptInput.selectionStart - 1);
     });
     const placeholderWarning = element("div", "field-warning");
     const checkPlaceholders = () => {
@@ -1726,6 +1673,7 @@ function renderDetail() {
   } else promptField.append(promptLabel, promptInput);
 
   const sections = [head, promptField];
+  if (isCondition) sections.push(casesField(block));
   if (!isCondition) {
     sections.push(
       onDemand("info", block.info.length, textareaField("Info to get from the farmer", block.info.join("\n"), 3, "One per line: variable name | format, e.g. first sale week | 1st week of May", (field) => {
@@ -1763,6 +1711,98 @@ function renderDetail() {
   }
   if (extraButtons.children.length) sections.push(extraButtons);
   blockPanel.replaceChildren(...sections);
+}
+
+// The {x} button and its searchable list; typing { in the text opens it too.
+function variablePicker(block, textInput, canAdd) {
+  const variableButton = element("button", "emoji-button", "{x}");
+  variableButton.type = "button";
+  variableButton.title = "Insert a variable (type {)";
+  const variableMenu = element("div", "variable-menu");
+  variableMenu.hidden = true;
+  const variableSearch = element("input");
+  variableSearch.type = "text";
+  variableSearch.placeholder = "Search variables";
+  const variableOptions = element("div", "variable-options");
+  variableMenu.append(variableSearch, variableOptions);
+  const popup = promptPopup(variableMenu, variableButton, textInput, () => variableSearch);
+  let highlighted = 0;
+  const highlight = (index) => {
+    const options = [...variableOptions.children];
+    if (!options.length) return;
+    highlighted = (index + options.length) % options.length;
+    options.forEach((option, position) => option.classList.toggle("highlighted", position === highlighted));
+    options[highlighted].scrollIntoView({ block: "nearest" });
+  };
+  const renderVariableOptions = () => {
+    const query = variableSearch.value.trim().toLowerCase();
+    variableOptions.replaceChildren(
+      ...allVariables()
+        .filter((variable) => variable.name.toLowerCase().includes(query))
+        .map((variable) => iconButton(variable.name, () => popup.insert(`{{${variable.name}}}`))),
+    );
+    const name = variableSearch.value.trim();
+    if (canAdd && name && !allVariables().some((variable) => variable.name === name)) {
+      // A new variable is recorded by this block: it joins its info.
+      variableOptions.append(iconButton(`+ Add "${name}"`, () => {
+        block.info.push(name);
+        popup.insert(`{{${name}}}`);
+        const caret = textInput.selectionStart;
+        renderDetail();
+        const newPrompt = document.querySelector(".prompt-field textarea");
+        newPrompt.focus();
+        newPrompt.setSelectionRange(caret, caret);
+      }));
+    }
+    highlight(0);
+  };
+  variableSearch.addEventListener("input", renderVariableOptions);
+  variableSearch.addEventListener("keydown", (event) => {
+    const moves = { ArrowDown: 1, ArrowUp: -1 };
+    if (event.key in moves) {
+      event.preventDefault();
+      return highlight(highlighted + moves[event.key]);
+    }
+    if (event.key !== "Enter") return;
+    event.preventDefault();
+    variableOptions.children[highlighted]?.click();
+  });
+  popup.onOpen = () => {
+    variableSearch.value = "";
+    renderVariableOptions();
+  };
+  textInput.addEventListener("input", (event) => {
+    if (event.data === "{") popup.open(textInput.selectionStart - 1);
+  });
+  return { button: variableButton, menu: variableMenu, popup };
+}
+
+// One row per outgoing link: the condition to take it, then the block it leads to.
+function casesField(block) {
+  const field = element("div", "field");
+  field.append(element("label", "", "Cases"));
+  if (!block.next.length) field.append(element("div", "muted", "Link this block to others on the plan to add cases."));
+  for (const edge of block.next) {
+    const targetIndex = plan.findIndex((other) => other.id === edge.target);
+    const row = element("div", "case-row");
+    const condition = element("textarea");
+    condition.rows = 2;
+    condition.placeholder = "condition";
+    condition.value = edge.condition;
+    condition.addEventListener("change", () => {
+      edge.condition = condition.value.trim();
+      savePlan();
+      updateProgress();
+      refreshConditionTitle(block);
+    });
+    const { button, menu } = variablePicker(block, condition, false);
+    button.addEventListener("mousedown", (event) => event.preventDefault());
+    const head = element("div", "case-head");
+    head.append(element("span", "muted", `→ ${targetIndex + 1}. ${plan[targetIndex]?.title || "Untitled"}`), button);
+    row.append(head, menu, condition);
+    field.append(row);
+  }
+  return field;
 }
 
 // A foldable section of the block detail, open when it has content; its label becomes the toggle.

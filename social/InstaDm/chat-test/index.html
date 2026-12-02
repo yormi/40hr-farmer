@@ -1676,6 +1676,19 @@ function renderDetail() {
           .filter((variable) => variable.name.toLowerCase().includes(query))
           .map((variable) => iconButton(variable.name, () => variablePopup.insert(`{{${variable.name}}}`))),
       );
+      const name = variableSearch.value.trim();
+      if (name && !allVariables().some((variable) => variable.name === name)) {
+        // A new variable is recorded by this block: it joins its info.
+        variableOptions.append(iconButton(`+ Add "${name}"`, () => {
+          block.info.push(name);
+          variablePopup.insert(`{{${name}}}`);
+          const caret = promptInput.selectionStart;
+          renderDetail();
+          const newPrompt = document.querySelector(".prompt-field textarea");
+          newPrompt.focus();
+          newPrompt.setSelectionRange(caret, caret);
+        }));
+      }
       highlight(0);
     };
     variableSearch.addEventListener("input", renderVariableOptions);

@@ -13,8 +13,13 @@
     - We plan to increase yields by 50% more.
         - When we do, we expect profit to jump from 30k to 80k with the same crop
     - CTA:
-        - With the 40-Hour Farmers team, we're building a playbook to help others replicate that kind of profit reliably.
+    - With the 40-Hour Farmers team, we're building a playbook to help others replicate that kind of profit reliably.
         - Want to learn the profit you could make with your tomatoes ? Comment profit.
+
+
+
+
+
 
 - Next year
     - Last post: 40k profit on our year round tomatoes
@@ -27,6 +32,14 @@
     - That's an exciting project for the 40-Hour Farmer team because we use the learnings to build adaptable step-by-step instructions to help other replicate that kind of profit reliably.
     - CTA:
         - Want to learn the profit you could make with your tomatoes ? Comment profit.
+
+
+
+
+
+
+
+
 
 - Want to drop your off-farm job
     - How much more farm profit would you need to make to do that ?

@@ -53,3 +53,6 @@ Ask only what's missing:
 
 ## 8. Save
 - Write case to `partnership/in-progress/heating-<farm>.md`
+
+## Lessons
+Read `lessons.md` before sizing.

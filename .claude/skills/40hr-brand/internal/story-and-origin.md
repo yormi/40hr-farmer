@@ -108,3 +108,40 @@ LB hosts the forum between calls. Orisha is the backing company; the rest of the
 - **"Not doing it alone" as core pitch.** The landing page's Analytical Sub 4 (the Committer-before-the-form trust beat) lands on the collaborative frame: we pool what we know, work on your obstacles, build tools for every farmer who comes after. Not "our expertise will save you."
 - **Anti-"gap" / "translation" vocabulary.** Both were tried in landing copy and rejected as too abstract. The concrete frame that landed: "the calls you have to make on the farm, week after week" — which move to prioritize, how to adapt a principle to your varieties/tunnel/weather, whether you're pruning enough or too much, *am I doing it right?*
 - **Orisha's *6 Steps to $15,000* is free.** Confirmed canonical. Used in copy as evidence that content-only distribution isn't enough; the weekly calls are where the specifics get worked out.
+
+
+## Drew & Allison flip — canonical facts and quote [from memory.md]
+
+The flip moment is the single most load-bearing story asset on the landing page and across the funnel. Keep these facts straight.
+
+## Canonical facts
+
+- **Who:** Drew, of Ghost House Farm. His wife is **Allison**.
+- **Yield context:** 2024 season. Roughly 2,000 lbs of tomatoes, about 250% of 2023. Doubled year over year.
+- **Life event:** After the 2024 season closed, Allison quit her prior job to join Drew full-time on the farm.
+- **When Drew told the team:** Late 2024, after the season. Not during, not mid-season. He mentioned it in a post-season conversation.
+
+Source: `internal/story-and-origin.md:15`, `docs/brand/positioning.md:25`, `docs/reframe-drafts.md:25`.
+
+## The quote (use this, not paraphrases)
+
+> "My wife was able to quit her job and join me full-time on the farm."
+
+Currently pulled on the live landing page at `index.html:240`, attributed to "Drew, Ghost House Farm."
+
+## Phrasing notes that matter
+
+- **"Was able to"** is the load-bearing phrase. Not "decided to," not "wanted to." The farm finally made it possible. That two-word phrase is the whole pressure-relief thesis in miniature.
+- **"Join me full-time"** frames Allison as joining work already in motion, not pivoting into a new career. Different emotional register than "quit her job to start farming." Preserve.
+- **"Day job"** is team shorthand (appears in outlines and hero). Drew's actual phrasing is just "job." Fine to use "day job" for rhythm but know it's ours, not his.
+
+## What we don't have
+
+- Drew's emotional register when he said it (pride, relief, quiet acknowledgment, etc.). Worth asking him directly if we want to deepen the moment in email or long-form.
+- Allison's own words about the decision. Not captured.
+
+## How to apply
+
+- When the flip is the beat, use Drew's actual quote, not a paraphrase. It outperforms.
+- Keep "was able to" intact if you quote or adapt.
+- Don't mention the yield number inside the testimonial itself (per `docs/project-state.md:60`). The lifestyle angle (Allison quitting) is the chosen hook; the yield number is proof that sits nearby, not inside the quote.

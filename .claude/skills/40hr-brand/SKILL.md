@@ -10,8 +10,9 @@ Read only the files the task needs.
 - products.md: pricing, GFM partnership, Helper, Chief Grower
 - ideal-farmer.md: who it is for and not for
 - voice-and-values.md: voice, style rules, red lines. Read for any copy.
-- farmer-voices.md: verbatim public quotes
+- farmer-voices.md: verbatim public quotes + who is cleared to name publicly
 - elevator-pitch.md: canonical short pitch, EN + FR
+- external-links.md: Mefferd book, Orisha course, Drew journal URLs
 - email-sequences.md: multi-email funnel structure
 - visual-design.md: quiet farm journal aesthetic, UX principles
 

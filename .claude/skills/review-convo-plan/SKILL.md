@@ -18,6 +18,10 @@ description: Review the Instagram DM conversation plan (ManyChat + Claude funnel
 - Read `.claude/skills/40hr-brand/reference/voice-and-values.md`, `ideal-farmer.md`.
 - Walk the graph from the start block (no incoming link) → write the farmer's path in order.
 
+## Success
+- Ranked recommendations in chat, each tied to a block/beat + missing farmer context.
+- Live plan unchanged until Guillaume picks.
+
 ## Check, in the farmer's order
 1. **Graph**
    - unreachable blocks

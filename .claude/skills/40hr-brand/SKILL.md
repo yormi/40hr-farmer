@@ -24,3 +24,8 @@ Read only the files the task needs.
 - examples/: copy Guillaume liked (via /keep)
 - anti-examples/: "never like this"
 - lessons.md: corrections, sorted weekly by the curator
+
+## Success
+- Draft passes voice-and-values.md red lines (no salesy, preachy, hype).
+- Every claim about a named person traces to their raw notes/quotes.
+- Guillaume edits facts, not voice.

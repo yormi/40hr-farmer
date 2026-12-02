@@ -122,3 +122,11 @@ Brunson-Mefferd is the voice + fit-determination logic (let reader decide at own
 **Scope:** landing pages, sales pages, long-form emails, upstream promotion pieces, any fit-determination asset for this audience.
 
 Confirmed 2026-04-20 during the landing-page rework. Guillaume first rejected topic-first section refactoring in favor of explicitly serving sub-personas; later reframed intents from "what conclusion the reader will arrive at" to "what fit decision the reader can make" — each section helps the farmer decide whether the program is for them, not sell them.
+
+
+## Report what people said, never their inner state [from memory.md] [scope: public copy about a third party]
+Write "X said / asked / told us", never "X wanted / needed / felt / would love". Guillaume's own derivation → attribute to Guillaume. Anchor: "Andrew didn't want more tomatoes" when he said he couldn't sell more.
+
+
+## Carousel brief → ask first [from memory.md] [scope: Instagram carousel]
+Raw notes for a carousel → ask 4–6 grouped questions (named person, stake, physical detail, uncertainty) before drafting slides.

@@ -97,3 +97,21 @@ Verbatim public quotes from farmers using Orisha, organized by theme. Every quot
 - [`positioning.md`](positioning.md) for the thesis these quotes are evidence for.
 - [`voice-and-values.md`](voice-and-values.md) for how to weave quotes into copy without overclaiming.
 - [`ideal-farmer.md`](ideal-farmer.md) for the persona whose before and after these quotes map to.
+
+
+## Public naming + pricing consent [from memory.md]
+
+Confirmed public-safe by Guillaume:
+
+- **Drew** (Ghost House Farm) — name, farm name, 2024 and 2025 yields. Drew posts his own numbers on Instagram. Cleared 2026-04-18.
+- **Gordon** (Ten Mothers Farm) — first name and farm name safe to mention in public-facing copy and brand docs. His raw weekly check-in notes (`internal/gordon-raw-notes.md`) still stay internal because they're unedited correspondence, but the lesson-derived summaries (heat + bacterial spot, late pruning for fall vigor) can be cited publicly. Cleared 2026-04-18.
+- **Dan** (Broadfork Farm, Richmond VA) — cleared by Guillaume 2026-04-21. Quotes come from a public presentation on automation and yield.
+- **Scott Sigurdson** (Indian Creek Orchard Gardens) — cleared by Guillaume 2026-04-21, then confirmed directly with Scott 2026-04-22. Source file: `internal/scott-sigurdson.md`. No caveats remaining; cleared on landing, brand site, emails, social.
+- **Pricing** (GFM partnership terms, Helper, Chief Grower tiers in `reference/products.md`) — public-safe. Can appear on landing page, public brand site, emails. Cleared 2026-04-18.
+
+## How to apply
+
+- No need to redact "Drew," "Gordon," "Dan," "Scott," "Scott Sigurdson," "Ghost House Farm," "Ten Mothers Farm," "Broadfork Farm," or "Indian Creek Orchard Gardens" in landing copy, emails, or public brand docs.
+- Raw-notes, full transcripts, and internal-email files still default to internal. The quotes above are the canonical public-safe source.
+- Pricing in `products.md` can be published as-is.
+- If a new client is named in future copy, confirm their consent separately.

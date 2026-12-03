@@ -19,6 +19,7 @@
 
 - From 250k debt to a profitable farm in 1 min
     - **15 words** How to use tomatoes to start a 1 person profitable farm
+
     - I was on a call helping a farmer get numbers for her business plan for a new farm.
     - She has no cash down and is personnally paying 250k in mortgage for the land.
     - The goal
@@ -27,18 +28,19 @@
     - I believe simple business model are the most successful --> tomato only, wholesale.
     - With a 30x100ft greenhouse of tomatoes, 
         - She can get roughly 90k $ on the 1st year
-        - Focussing on tomatoes yields, that scale up to 140k$
+        - That scale up to 140k$ if she focusses on her yields
     - We need a 400k loan to get the project going.
-        - 270k - land
-        - 80k - loan greenhouse
+        - Land
+        - Greenhouse
         - 50k to start with a comfortable bank account
     - Can the farm service that debt ?
-        - Loan 40k/year
-        - Tomato profit k/year
-    - Simple: no wash pack, no bcs, no jang
-    - 25h/week for production
-        - rest -> wholesale
-        - little hours, no market days
+        - After paying for loan, inputs, and propane
+        - Income left:
+            - 20k on year one, up to 70k after
+    - Simple:
+        - Little investment: no wash pack, no bcs, no jang
+        - Little sales: No market days, no csa management
+        - 25h/week for production
     - If you'd like to check what greenhouse tomatoes can do in your situation, comment
       profit, and we'll go over it in DMs.
 
@@ -47,10 +49,10 @@
 - Next year
     - Last post: 40k profit on our year round tomatoes
     - Because of that success, we decided to commit 2.5x more greenhouse space to tomatoes
-    - 4000 to 10 000 ft² high tunnel of tomatoes
+    - 4 to 10k ft²
+    - Expect to reach 350k in tomato sales over the next 2 years
     - 100k Propane and inputs
     - 65k$ labor
-    - Expect to reach 350k in tomato sales over the next 2 years
     - Profit -> 180k $
     - That's an exciting project for the 40-Hour Farmer team because we use the learnings to build adaptable step-by-step instructions to help other replicate that kind of profit reliably.
     - CTA:

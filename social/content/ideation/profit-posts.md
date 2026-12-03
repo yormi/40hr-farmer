@@ -3,6 +3,23 @@
 - Reuse the Sisyphus image: farmers as the modern Sisyphus. Show the way out with the same strategy idea (focus your energy where it has the biggest impact instead of spreading it), then bring people toward tomatoes.
 - Reuse the juggler with 27 balls: ask farmers if they feel like that. If they do, show the way out: stop spreading your energy across 27 things to improve on the farm, find the one place with the most leverage, and put all your energy there until you're excellent at it.
 
+- From 250k debt to a profitable farm in 1 min
+ - I was on a call helping a farmer get numbers for her business plan for a new farm. No money and over 250k in mortgage.
+  - they plan is to het the farm to pay for the loan AND get her an income
+  - tomato only
+  - 400k - loan - 21k/year
+    - 270k - land
+    - 80k - loan greenhouse
+    - 50k in the bank account
+  - 25h/week
+    - rest -> wholesale
+  - simple, no wash pack, no bcs, no jang
+  - little hours, no market days
+  - April to December 
+  - start at X$, scale up to Y$
+
+- Healthy power is measured by how much you help others
+
 - Hook with profitability
 - ouverture partnership
     - "Want help to adapt numbers to your farm ? It's free!"

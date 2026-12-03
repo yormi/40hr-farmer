@@ -18,19 +18,29 @@
 
 
 - From 250k debt to a profitable farm in 1 min
-    - I was on a call helping a farmer get numbers for her business plan for a new farm. No money and over 250k in mortgage.
-    - The plan is to get the farm to pay for the loan AND get her an income
-    - tomato only
-    - 400k - loan - 21k/year
-    - 270k - land
-    - 80k - loan greenhouse
-    - 50k in the bank account
-    - April to December 
-    - start at X$, scale up to Y$
-    - 25h/week
-    - rest -> wholesale
-    - simple, no wash pack, no bcs, no jang
-    - little hours, no market days
+    - **15 words** How to use tomatoes to start a 1 person profitable farm
+    - I was on a call helping a farmer get numbers for her business plan for a new farm.
+        - She has no cash down and is personnally paying 250k in mortgage for the land.
+    - The goal
+        - Get the farm to pay for the loan
+        - Get her an income
+    - I believe simple business model are the most successful --> tomato only, wholesale.
+    - With a 30x100ft greenhouse of tomatoes, 
+        - She can get roughly 90k $ on the 1st year
+        - Focussing on tomatoes yields, that scale up to 140k$
+    - We need a 400k loan to get the project going.
+        - 270k - land
+        - 80k - loan greenhouse
+        - 50k to start with a comfortable bank account
+    - Can the farm service that debt ?
+        - Loan 21k/year
+        - Tomato profit 21k/year
+    - Simple: no wash pack, no bcs, no jang
+    - 25h/week for production
+        - rest -> wholesale
+        - little hours, no market days
+    - If you'd like to check what greenhouse tomatoes can do in your situation, comment
+      profit, and we'll go over it in DMs.
 
 
 

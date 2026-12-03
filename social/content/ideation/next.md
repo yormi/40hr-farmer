@@ -20,7 +20,7 @@
 - From 250k debt to a profitable farm in 1 min
     - **15 words** How to use tomatoes to start a 1 person profitable farm
     - I was on a call helping a farmer get numbers for her business plan for a new farm.
-        - She has no cash down and is personnally paying 250k in mortgage for the land.
+    - She has no cash down and is personnally paying 250k in mortgage for the land.
     - The goal
         - Get the farm to pay for the loan
         - Get her an income
@@ -33,8 +33,8 @@
         - 80k - loan greenhouse
         - 50k to start with a comfortable bank account
     - Can the farm service that debt ?
-        - Loan 21k/year
-        - Tomato profit 21k/year
+        - Loan 40k/year
+        - Tomato profit k/year
     - Simple: no wash pack, no bcs, no jang
     - 25h/week for production
         - rest -> wholesale

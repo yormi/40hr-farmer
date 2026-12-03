@@ -47,7 +47,7 @@
 
 
 - Next year
-    - Last post: 40k profit on our year round tomatoes
+    - This year: 40k profit on our year round tomatoes, Next year: we're doubling down on it
     - Because of that success, we decided to commit 2.5x more greenhouse space to tomatoes
     - 4 to 10k ft²
     - Expect to reach 350k in tomato sales over the next 2 years

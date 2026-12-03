@@ -17,7 +17,20 @@
         - Want to learn the profit you could make with your tomatoes ? Comment profit.
 
 
-
+- From 250k debt to a profitable farm in 1 min
+    - I was on a call helping a farmer get numbers for her business plan for a new farm. No money and over 250k in mortgage.
+    - The plan is to get the farm to pay for the loan AND get her an income
+    - tomato only
+    - 400k - loan - 21k/year
+    - 270k - land
+    - 80k - loan greenhouse
+    - 50k in the bank account
+    - April to December 
+    - start at X$, scale up to Y$
+    - 25h/week
+    - rest -> wholesale
+    - simple, no wash pack, no bcs, no jang
+    - little hours, no market days
 
 
 

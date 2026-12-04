@@ -27,7 +27,7 @@ tar czf - server.ts manychat.ts index.html package.json package-lock.json \
 source "$SECRETS/editor.env"
 EDITOR_HASH=$(printf '%s\n' "$EDITOR_PASSWORD" | ssh "$HOST" caddy hash-password)
 
-cat "$SECRETS/anthropic.env" "$SECRETS/manychat.env" | ssh "$HOST" "install -m 600 -o root -g root /dev/stdin /etc/ig-dm.env"
+cat "$SECRETS/anthropic.env" "$SECRETS/manychat.env" "$SECRETS/slack.env" | ssh "$HOST" "install -m 600 -o root -g root /dev/stdin /etc/ig-dm.env"
 
 ssh "$HOST" bash -s <<REMOTE
 set -euo pipefail

@@ -190,6 +190,42 @@ function logTurn(username: string, text: string, before: Collected, turn: Turn, 
 }
 
 // profit_comment arrives after the farmer taps the comment reply's button, so the DM window is open.
+// Posts each farmer chat to Slack once: when the plan ends, or after an hour of silence.
+const SLACK_IDLE = 60 * 60 * 1000;
+const reportsFile = path.join(dataDirectory, "slack-reports.json");
+
+async function reportConversations() {
+  const ownUsernames = (process.env.ALLOWED_USERNAMES ?? "").split(",").map((name) => name.trim().toLowerCase());
+  const reported = readJson<string[]>(reportsFile, []);
+  for (const [key, grower] of Object.entries(loadGrowers())) {
+    if (ownUsernames.includes(grower.username)) continue;
+    for (const conversation of grower.conversations) {
+      const id = `${key}|${conversation.startedAt}`;
+      const lastAt = conversation.messages.at(-1)?.at ?? conversation.startedAt;
+      if (reported.includes(id) || (!conversation.completedAt && Date.now() - Date.parse(lastAt) < SLACK_IDLE)) continue;
+      const profile = await fetchProfile(key).catch(() => null);
+      const name = [profile?.firstName, profile?.lastName].filter(Boolean).join(" ") || "No name";
+      const minutes = Math.max(1, Math.round((Date.parse(conversation.completedAt ?? lastAt) - Date.parse(conversation.startedAt)) / 60000));
+      const text = [
+        `💬 New DM chat · ${accountOf(key) === "gfm" ? "GFM" : "Orisha"}`,
+        `Who: ${name} (@${grower.username})`,
+        `End of plan: ${conversation.completedAt ? "✅ reached" : "❌ not reached"}`,
+        `Duration: ${minutes} min`,
+      ].join("\n");
+      const response = await fetch(process.env.SLACK_WEBHOOK_URL!, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ text }) });
+      if (!response.ok) return console.error(`slack report failed: ${response.status}`);
+      reported.push(id);
+      writeJson(reportsFile, reported);
+    }
+  }
+}
+
+if (process.env.SLACK_WEBHOOK_URL) {
+  // Chats from before this feature count as already reported.
+  if (!existsSync(reportsFile)) writeJson(reportsFile, Object.entries(loadGrowers()).flatMap(([key, grower]) => grower.conversations.map((conversation) => `${key}|${conversation.startedAt}`)));
+  setInterval(() => reportConversations().catch((error) => console.error("slack report failed:", error)), 60 * 1000);
+}
+
 export async function receiveInbound(inbound: Inbound, runChat: RunChat) {
   if (inbound.contact_id === undefined) return console.log("ig-inbound: no contact_id");
   const account = inbound.account ?? "orisha";

@@ -2,6 +2,10 @@
 name: greenhouse-heating
 description: Guide a partner farmer from "no heat" to a priced heating plan for their tomato greenhouse — peak heat load, electric vs fuel feasibility, fuel running cost, equipment type, capex range, who to call. Use when a farmer needs to install or size greenhouse heat, compare propane / natural gas / electric / heat pump, or estimate heating cost to work with Orisha.
 ---
+## Success
+- `partnership/heating/<farm>.md` holds peak load (kW + BTU/h), chosen fuel/electric option with season cost, equipment list, capex range, contacts.
+- Farmer knows the next call to make without follow-up questions.
+
 
 # Greenhouse heating
 
@@ -52,7 +56,7 @@ Ask only what's missing:
 - Electrician (or contractor with both trades)
 
 ## 8. Save
-- Write case to `partnership/in-progress/heating-<farm>.md`
+- Write case to `partnership/heating/<farm>.md`
 
 ## Lessons
 Read `lessons.md` before sizing.

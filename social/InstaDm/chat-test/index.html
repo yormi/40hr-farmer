@@ -2130,6 +2130,7 @@ function renderGrowers() {
     row.append(name, element("span", "badge", String(grower.conversations.length)));
     row.addEventListener("click", () => {
       selectedGrowerId = grower.contactId;
+      location.hash = "conversations/" + selectedGrowerId;
       renderGrowers();
       renderConversations();
     });
@@ -2163,10 +2164,14 @@ function renderConversations() {
         transcript.append(element("span", "badge current marker", "PROFIT comment" + (message.at ? " · " + formatTime(message.at) : "")));
         continue;
       }
-      const bubble = element("div", "bubble " + (message.role === "user" ? "lead" : "bot"));
-      bubble.append(element("span", "", message.content));
-      if (message.at) bubble.append(element("span", "muted", formatTime(message.at)));
-      transcript.append(bubble);
+      // Bot turns are stored joined by blank lines: split them back into the messages Instagram showed.
+      const parts = message.role === "user" ? [message.content] : message.content.split("\n\n").filter((part) => part.trim() && part.trim() !== "[pause]");
+      parts.forEach((part, index) => {
+        const bubble = element("div", "bubble " + (message.role === "user" ? "lead" : "bot"));
+        bubble.append(element("span", "", part));
+        if (message.at && index === parts.length - 1) bubble.append(element("span", "muted", formatTime(message.at)));
+        transcript.append(bubble);
+      });
     }
     card.append(transcript);
     container.append(card);
@@ -2182,14 +2187,21 @@ document.getElementById("showConversations").addEventListener("click", async () 
     growers = [];
   }
   if (!growers.some((grower) => grower.contactId === selectedGrowerId)) selectedGrowerId = growers[0]?.contactId ?? null;
+  location.hash = "conversations/" + (selectedGrowerId ?? "");
   renderGrowers();
   renderConversations();
 });
 document.getElementById("showPlan").addEventListener("click", () => {
   conversationsView.hidden = true;
   planView.hidden = false;
+  history.replaceState(null, "", location.pathname);
   renderGraph();
 });
+// A refresh reopens the conversation that was shown.
+if (location.hash.startsWith("#conversations/")) {
+  selectedGrowerId = decodeURIComponent(location.hash.slice("#conversations/".length)) || null;
+  document.getElementById("showConversations").click();
+}
 
 const loadedVersion = "__APP_VERSION__";
 setInterval(async () => {

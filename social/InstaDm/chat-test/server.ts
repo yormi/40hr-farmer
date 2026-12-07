@@ -197,6 +197,41 @@ ${prompt}`,
   return response.parsed_output;
 }
 
+const FindingsSchema = z.object({
+  findings: z
+    .array(
+      z.object({
+        conversation: z.number().int().describe("Number of the conversation it comes from"),
+        quote: z.string().describe("A bot message copied exactly from that conversation, the one the finding is about. Empty when it is about the conversation as a whole"),
+        kind: z.enum(["bug", "improvement"]),
+        note: z.string().describe("The problem, then the fix to make in the plan, naming the block number. 2 sentences max"),
+      }),
+    )
+    .describe("Most valuable first. Only findings worth acting on"),
+});
+
+// Reviews real conversations against the plan to find bugs and improvements.
+async function findProblems(plan: Block[], conversations: string[]) {
+  const planText = plan.map((block, index) => `### Block ${index + 1}: ${block.title}\n${block.prompt}`).join("\n\n");
+  const response = await client.beta.messages.parse({
+    model: CHAT_MODEL,
+    max_tokens: 16000,
+    system: `You review Instagram DM conversations between a chatbot and small tomato growers, run from the plan below.
+Goals, in order: give the farmer real value (numbers that make sense, help that fits their farm), qualify them (right fit for paid coaching or not), then convert the good fits into a booked call.
+Find bugs (wrong or impossible numbers, misunderstood answers, broken flow, wrong branch) and improvements (where farmers got confused, slowed down or dropped, and what would help).
+For each, point to the bot message and propose a concrete fix in the plan. Skip anything minor.
+
+Plan:
+${planText}`,
+    messages: [{ role: "user", content: conversations.map((text, index) => `## Conversation ${index + 1}\n${text}`).join("\n\n") }],
+    output_config: { effort: "high", format: zodOutputFormat(FindingsSchema) },
+    betas: ["server-side-fallback-2026-07-01"],
+    fallbacks: "default",
+  });
+  if (!response.parsed_output) throw new Error("Could not read Claude's answer");
+  return response.parsed_output;
+}
+
 createServer(async (request, response) => {
   const sendJson = (status: number, payload: object) => {
     response.writeHead(status, { "Content-Type": "application/json" });
@@ -254,6 +289,7 @@ createServer(async (request, response) => {
     for await (const chunk of request) body += chunk;
     const data = JSON.parse(body);
     if (request.url === "/config") return sendJson(200, saveConfig(data) ?? { saved: true });
+    if (request.url === "/find-problems") return sendJson(200, await findProblems(data.plan, data.conversations));
     if (request.url === "/feedback") return sendJson(200, saveFeedback(data) ?? { saved: true });
     if (request.url === "/images") return sendJson(200, saveImage(data.data));
     if (request.url === "/review") return sendJson(200, await reviewPrompt(data.prompt, data.history));

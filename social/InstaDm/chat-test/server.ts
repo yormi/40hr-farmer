@@ -260,6 +260,57 @@ async function askForJson<T>(system: string, content: string, schema: z.ZodType<
   return schema.parse(JSON.parse(message.content.flatMap((block) => (block.type === "text" ? [block.text] : [])).join("")));
 }
 
+// The chat bubbles around the flagged message: 4 before, 1 after.
+function excerptAround(messages: { role: string; content: string }[], quote: string) {
+  const parts = messages
+    .filter((message) => message.role !== "profit")
+    .flatMap((message) => (message.role === "user" ? [{ role: "user", text: message.content }] : message.content.split("\n\n").filter((part) => part.trim() && part.trim() !== "[pause]").map((text) => ({ role: "assistant", text }))));
+  const index = quote ? parts.findIndex((part) => part.text === quote) : parts.length - 1;
+  return parts.slice(Math.max(0, index - 4), index + 2);
+}
+
+const PlanChangeSchema = z.object({ edits: z.array(z.object({ block: z.number().int(), find: z.string(), replace: z.string() })) });
+
+// The exact prompt edits that would apply a problem's fix; cached on the problem.
+async function writePlanChange(problemId: string) {
+  const config = loadConfig();
+  const problem = loadFeedback().problems.find((candidate: { id: string }) => candidate.id === problemId);
+  if (!config || !problem) throw new Error("No problem");
+  const { edits } = await askForJson(
+    `You turn a proposed fix into exact edits of the chatbot plan below. Smallest edits that do the job.
+For each edit: block number, find (text copied exactly from that block's prompt; empty to add at the end) and replace (the new text).
+
+${reviewContext(config)}`,
+    `Problem: ${problem.problem ?? problem.note}\nFix: ${problem.fix ?? ""}`,
+    PlanChangeSchema,
+  );
+  const planChange = edits.filter((edit) => edit.block >= 1 && edit.block <= config.plan.length);
+  const updated = { ...loadFeedback().problems.find((candidate: { id: string }) => candidate.id === problemId), planChange };
+  saveFeedback({ reviewed: {}, problems: [updated] });
+  return updated;
+}
+
+const AfterSchema = z.object({ after: z.array(z.object({ role: z.enum(["farmer", "bot"]), text: z.string() })) });
+
+// Rewrites the flagged excerpt as the farmer would live it once the fix is in; cached on the problem.
+async function writeAfter(problemId: string, before: { role: string; text: string }[]) {
+  const config = loadConfig();
+  const problem = loadFeedback().problems.find((candidate: { id: string }) => candidate.id === problemId);
+  if (!config || !problem) throw new Error("No problem");
+  const { after } = await askForJson(
+    `You show how a chatbot conversation with a small tomato grower would go once a proposed fix is applied to the plan below.
+Rewrite the excerpt: same farmer, same facts, the bot follows the fixed plan. Keep the farmer's replies as close to the original as the change allows.
+One item per chat bubble. Same length as the excerpt, give or take a few bubbles. No [pause] lines.
+
+${reviewContext(config)}`,
+    `Excerpt:\n${before.map((part) => `${part.role === "user" ? "Farmer" : "Bot"}: ${part.text}`).join("\n")}\n\nProblem: ${problem.problem ?? problem.note}\nFix: ${problem.fix ?? ""}`,
+    AfterSchema,
+  );
+  const updated = { ...loadFeedback().problems.find((candidate: { id: string }) => candidate.id === problemId), after };
+  saveFeedback({ reviewed: {}, problems: [updated] });
+  return updated;
+}
+
 // Claude reviews each conversation not reviewed yet, one at a time: flags what's suboptimal, then marks it reviewed.
 // At the end, it reads this run's flags for patterns across conversations.
 async function runReview(everything: boolean) {
@@ -295,14 +346,20 @@ ${alreadyFlagged || "(nothing)"}`,
         const parts = conversation.messages.flatMap((message) => (message.role === "assistant" ? message.content.split("\n\n") : []));
         const feedback = loadFeedback();
         const now = new Date().toISOString();
+        const added: { id: string; quote: string }[] = [];
         for (const finding of findings) {
           const note = `✨ ${finding.goal} · ${finding.level}: ${finding.problem}`;
           notes.push(`${note} Fix: ${finding.fix}`);
           const quote = parts.find((part) => finding.quote.trim() && part.includes(finding.quote.trim())) ?? "";
-          feedback.problems.push({ id: randomUUID(), key, contactId: grower.contactId, quote, note, problem: finding.problem, fix: finding.fix, value: finding.value, goal: finding.goal, level: finding.level, createdAt: now });
+          const id = randomUUID();
+          added.push({ id, quote });
+          feedback.problems.push({ id, key, contactId: grower.contactId, quote, note, problem: finding.problem, fix: finding.fix, value: finding.value, goal: finding.goal, level: finding.level, createdAt: now });
         }
         feedback.reviewed[key] = now;
         saveFeedback(feedback);
+        for (const { id, quote } of added) {
+          await writeAfter(id, excerptAround(conversation.messages, quote)).catch((error) => console.error(`after ${id} failed: ${error instanceof Error ? error.message : error}`));
+        }
       } catch (error) {
         console.error(`review ${key} failed: ${error instanceof Error ? error.message : error}`);
       }
@@ -386,6 +443,8 @@ createServer(async (request, response) => {
       void runReview(Boolean(data.everything));
       return sendJson(200, { started: true });
     }
+    if (request.url === "/problem-plan-change") return sendJson(200, await writePlanChange(data.id));
+    if (request.url === "/problem-after") return sendJson(200, await writeAfter(data.id, data.before));
     if (request.url === "/feedback") return sendJson(200, saveFeedback(data) ?? { saved: true });
     if (request.url === "/images") return sendJson(200, saveImage(data.data));
     if (request.url === "/review") return sendJson(200, await reviewPrompt(data.prompt, data.history));

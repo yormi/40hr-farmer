@@ -407,7 +407,9 @@ function scheduleServerSave() {
   setSaveStatus("Saving…");
   serverSaveTimer = setTimeout(async () => {
     try {
-      const { ok } = await post("/config", { plan, tone, instructions, story, notes });
+      const config = { plan, tone, instructions, story, notes };
+      const { ok } = await post("/config", config);
+      if (ok) lastServerConfig = JSON.stringify(config);
       setSaveStatus(ok ? "Saved" : "Save failed", !ok);
     } catch {
       setSaveStatus("Save failed", true);
@@ -2074,25 +2076,29 @@ toneInput.addEventListener("input", () => {
 });
 
 selectBlock(selectedIndex);
+// The server copy as last loaded or saved by this tab; a different one was changed elsewhere.
+let lastServerConfig = null;
+
+function applyServerConfig(config) {
+  lastServerConfig = JSON.stringify(config);
+  if (!Array.isArray(config.plan)) return;
+  plan = normalizePlan(config.plan);
+  tone = config.tone ?? DEFAULT_TONE;
+  instructions = config.instructions ?? "";
+  story = config.story ?? [];
+  notes = config.notes ?? "";
+  writeStored("story", JSON.stringify(story));
+  writeStored("notes", notes);
+  notesInput.value = notes;
+  writeStored("plan", JSON.stringify(plan));
+  writeStored("tone", tone);
+  writeStored("instructions", instructions);
+  toneInput.value = tone;
+  instructionsInput.value = instructions;
+}
+
 fetch("/config").then(async (response) => {
-  if (response.ok) {
-    const config = await response.json();
-    if (Array.isArray(config.plan)) {
-      plan = normalizePlan(config.plan);
-      tone = config.tone ?? DEFAULT_TONE;
-      instructions = config.instructions ?? "";
-      story = config.story ?? [];
-      notes = config.notes ?? "";
-      writeStored("story", JSON.stringify(story));
-      writeStored("notes", notes);
-      notesInput.value = notes;
-      writeStored("plan", JSON.stringify(plan));
-      writeStored("tone", tone);
-      writeStored("instructions", instructions);
-      toneInput.value = tone;
-      instructionsInput.value = instructions;
-    }
-  }
+  if (response.ok) applyServerConfig(await response.json());
   if (response.ok || response.status === 404) {
     serverPlanLoaded = true;
     setSaveStatus("Saved");
@@ -2209,6 +2215,13 @@ setInterval(async () => {
   try {
     const { version } = await (await fetch("/version", { cache: "no-store" })).json();
     if (version !== loadedVersion) location.reload();
+    // Pull plan changes made elsewhere, unless this tab has unsaved edits or a field is being typed in.
+    if (!serverPlanLoaded || isTextField(document.activeElement)) return;
+    const config = await (await fetch("/config", { cache: "no-store" })).json();
+    if (JSON.stringify(config) === lastServerConfig || saveStatus.textContent === "Saving…") return;
+    applyServerConfig(config);
+    committedState = currentState();
+    selectBlock(Math.min(selectedIndex, plan.length - 1));
   } catch {}
 }, 3000);
 </script>

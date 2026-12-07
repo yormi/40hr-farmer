@@ -128,7 +128,7 @@ export async function listConversations() {
             messages: visible.map((message) =>
               message.role === "user" && (message.content === OPENING || message.content === LEGACY_OPENING)
                 ? { role: "profit", content: "", at: message.at }
-                : { role: message.role, content: message.content, at: message.at },
+                : { role: message.role, content: message.content, at: message.at, step: message.step },
             ),
           };
         })

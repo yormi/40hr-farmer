@@ -55,12 +55,19 @@ export function saveConfig(config: Config) {
 // Conversation review: when each conversation was last reviewed, and the problems flagged in them.
 const feedbackFile = path.join(dataDirectory, "feedback.json");
 
-export function loadFeedback() {
-  return readJson(feedbackFile, { reviewed: {}, problems: [] });
+export function loadFeedback(): Feedback {
+  return readJson<Feedback>(feedbackFile, { reviewed: {}, problems: [] });
 }
 
-export function saveFeedback(feedback: unknown) {
-  writeJson(feedbackFile, feedback);
+type Feedback = { reviewed: Record<string, string>; problems: { id: string }[] };
+
+// Merges with the stored copy: a tab saving an older copy keeps flags the review added meanwhile.
+export function saveFeedback(feedback: Feedback) {
+  const stored: Feedback = loadFeedback();
+  const sent = new Set(feedback.problems.map((problem) => problem.id));
+  const reviewed = { ...stored.reviewed };
+  for (const [key, at] of Object.entries(feedback.reviewed)) if (at > (reviewed[key] ?? "")) reviewed[key] = at;
+  writeJson(feedbackFile, { reviewed, problems: [...stored.problems.filter((problem) => !sent.has(problem.id)), ...feedback.problems] });
 }
 
 function loadGrowers() {

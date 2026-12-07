@@ -172,6 +172,18 @@
   .transcript .bubble { display: flex; flex-direction: column; gap: 4px; }
   .transcript .lead .muted { color: #dff5e6; }
   .badge.new { background: #fde8e8; color: #b42318; }
+  .conversations-app.problems-mode { grid-template-columns: 1fr; }
+  .conversations-app.problems-mode .plan-pane { display: none; }
+  .problems-mode #conversationList { max-width: 760px; width: 100%; margin: 0 auto; box-sizing: border-box; }
+  .problems-mode .pane-head { gap: 12px; }
+  .problems-mode .pane-head h2 { flex: 1; }
+  .problem-card { display: flex; flex-direction: column; gap: 10px; }
+  .problem-label { margin-top: 18px; font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: #5b6570; }
+  .problem-text { margin: 0; font-size: 17px; line-height: 1.5; }
+  .bubble.flagged { outline: 3px solid #e7a108; }
+  .variables-panel { margin-top: 18px; border: 1px solid #e3e8eb; border-radius: 12px; padding: 10px 16px; }
+  .variables-panel summary { cursor: pointer; font-weight: 650; }
+  .problem-actions { display: flex; justify-content: space-between; margin-top: 28px; }
   .transcript .bubble.bot { position: relative; }
   .transcript .bubble.bot::after { content: ""; position: absolute; left: 100%; top: 0; bottom: 0; width: 14px; } /* keeps hover while moving to the flag */
   .transcript .lead .message-time { display: none; }
@@ -2177,60 +2189,125 @@ function flagForm(grower, conversation, quote, afterBubble) {
   note.focus();
 }
 
+let problemIndex = 0;
+
+// The messages around the flagged one, as the farmer saw them.
+function problemContext(problem) {
+  const box = element("div", "transcript");
+  const grower = growers.find((candidate) => candidate.contactId === problem.contactId);
+  const conversation = grower?.conversations.find((candidate) => conversationKey(grower, candidate) === problem.key);
+  if (!conversation) return box;
+  const parts = conversation.messages
+    .filter((message) => message.role !== "profit")
+    .flatMap((message) => (message.role === "user" ? [{ role: "user", text: message.content }] : message.content.split("\n\n").filter((part) => part.trim() && part.trim() !== "[pause]").map((text) => ({ role: "assistant", text }))));
+  const index = problem.quote ? parts.findIndex((part) => part.text === problem.quote) : parts.length - 1;
+  for (const [position, part] of parts.slice(Math.max(0, index - 4), index + 2).entries()) {
+    const bubble = element("div", "bubble " + (part.role === "user" ? "lead" : "bot") + (part.text === problem.quote ? " flagged" : ""));
+    bubble.append(element("span", "", part.text));
+    box.append(bubble);
+  }
+  return box;
+}
+
+// Variables of the conversation: computed ones are those a block sets with "{{name}} =".
+function conversationVariablesPanel(collected) {
+  const squeeze = (text) => text.replace(/\s/g, "");
+  const isComputed = (name) => plan.some((block) => squeeze(block.prompt).includes(`{{${squeeze(name)}}}=`));
+  const panel = element("details", "variables-panel");
+  panel.append(element("summary", "", `Variables (${Object.keys(collected).length})`));
+  for (const [title, computed] of [["Collected from the farmer", false], ["Computed", true]]) {
+    const entries = Object.entries(collected).filter(([name]) => isComputed(name) === computed);
+    if (!entries.length) continue;
+    const table = element("dl", "collected");
+    for (const [name, value] of entries) table.append(element("dt", "", name), element("dd", "", value));
+    panel.append(element("div", "problem-label", title), table);
+  }
+  return panel;
+}
+
+// One problem at a time: context, problem, proposal, value.
 function renderProblems() {
+  conversationsView.classList.add("problems-mode");
   const container = document.getElementById("conversationList");
-  const sorted = [...feedback.problems].sort((first, second) => Boolean(first.fixedAt) - Boolean(second.fixedAt) || second.createdAt.localeCompare(first.createdAt));
-  const findButton = iconButton("✨ Find problems in new conversations", () => findProblems(findButton));
+  const open = feedback.problems.filter((problem) => !problem.fixedAt).sort((first, second) => first.createdAt.localeCompare(second.createdAt));
+  problemIndex = Math.min(Math.max(problemIndex, 0), Math.max(open.length - 1, 0));
+  const findButton = iconButton(reviewLabel(), findProblems);
   findButton.className = "secondary";
-  container.replaceChildren(element("h2", "", "Problems"), findButton);
-  if (!sorted.length) container.append(element("p", "muted", "No problem flagged yet. Hover a message in a conversation and click ⚑."));
-  for (const problem of sorted) {
-    const grower = growers.find((candidate) => candidate.contactId === problem.contactId);
-    const open = iconButton("Open", () => {
-      showingProblems = false;
-      selectedGrowerId = problem.contactId;
-      location.hash = "conversations/" + selectedGrowerId;
-      renderGrowers();
-      renderConversations();
-    });
-    open.className = "secondary";
-    const who = grower ? "@" + grower.username : problem.contactId;
-    container.append(problemRow(problem, [element("span", "problem-quote", problem.quote ? `${who}: "${problem.quote}"` : who), open]));
+  findButton.disabled = Boolean(feedback.status?.running);
+  const back = iconButton("← Conversations", () => {
+    showingProblems = false;
+    renderConversations();
+  });
+  back.className = "secondary";
+  const head = element("div", "pane-head");
+  head.append(element("h2", "", open.length ? `Problem ${problemIndex + 1} of ${open.length}` : "No open problem"), findButton, back);
+  container.replaceChildren(head);
+  const problem = open[problemIndex];
+  if (!problem) return;
+  const grower = growers.find((candidate) => candidate.contactId === problem.contactId);
+  const [label, ...rest] = problem.note.split(": ");
+  const text = rest.length ? rest.join(": ") : label;
+  const card = element("article", "problem-card");
+  card.append(
+    element("div", "problem-label", "Context · " + (grower ? [grower.firstName, grower.lastName].filter(Boolean).join(" ") || "@" + grower.username : "All conversations")),
+    problemContext(problem),
+    element("div", "problem-label", "Problem" + (problem.goal ? ` · ${problem.goal} · ${problem.level}` : rest.length ? " · " + label.replace("✨ ", "").replace("💡 ", "") : "")),
+    element("p", "problem-text", problem.problem ?? text),
+  );
+  if (problem.fix) card.append(element("div", "problem-label", "Proposal"), element("p", "problem-text", problem.fix));
+  if (problem.value) card.append(element("div", "problem-label", "Value it adds"), element("p", "problem-text", problem.value));
+  const conversation = grower?.conversations.find((candidate) => conversationKey(grower, candidate) === problem.key);
+  if (conversation && Object.keys(conversation.collected).length) card.append(conversationVariablesPanel(conversation.collected));
+  const actions = element("div", "problem-actions");
+  const previous = iconButton("← Previous", () => {
+    problemIndex--;
+    renderProblems();
+  });
+  const next = iconButton("Next →", () => {
+    problemIndex++;
+    renderProblems();
+  });
+  const fixed = iconButton("Mark fixed ✓", () => {
+    problem.fixedAt = new Date().toISOString();
+    saveFeedback();
+  });
+  previous.className = next.className = "secondary";
+  previous.disabled = problemIndex === 0;
+  next.disabled = problemIndex >= open.length - 1;
+  actions.append(previous, fixed, next);
+  card.append(actions);
+  container.append(card);
+}
+
+// Claude reviews new conversations one by one on the server; flags show up here as they come.
+let reviewPolling = null;
+
+function reviewLabel() {
+  const status = feedback.status;
+  return status?.running ? `✨ Reviewing ${status.done + 1} of ${status.total}…` : "✨ Review new conversations";
+}
+
+async function pollReview() {
+  feedback = await (await fetch("/feedback", { cache: "no-store" })).json();
+  renderGrowers();
+  if (showingProblems) renderProblems();
+  if (!feedback.status?.running) {
+    clearInterval(reviewPolling);
+    reviewPolling = null;
   }
 }
 
-// Claude reads the conversations not reviewed yet and flags bugs and improvements on them.
-async function findProblems(button) {
-  const pending = growers.flatMap((grower) => grower.conversations.filter((conversation) => isUnreviewed(grower, conversation)).map((conversation) => ({ grower, conversation })));
-  if (!pending.length) return (button.textContent = "Nothing new to review");
-  button.disabled = true;
-  button.textContent = `Reviewing ${pending.length} conversations…`;
-  const texts = pending.map(({ grower, conversation }) =>
-    conversation.messages
-      .filter((message) => message.role !== "profit")
-      .map((message) => `${message.role === "user" ? "Farmer" : "Bot"} (${message.at}): ${message.content}`)
-      .join("\n"),
-  );
-  try {
-    const { ok, data } = await post("/find-problems", { plan, conversations: texts });
-    if (!ok) throw new Error(data.error);
-    for (const finding of data.findings) {
-      const target = pending[finding.conversation - 1];
-      if (!target) continue;
-      const parts = target.conversation.messages.flatMap((message) => (message.role === "assistant" ? message.content.split("\n\n") : []));
-      const quote = parts.find((part) => finding.quote && part.includes(finding.quote.trim())) ?? "";
-      feedback.problems.push({ id: crypto.randomUUID(), key: conversationKey(target.grower, target.conversation), contactId: target.grower.contactId, quote, note: `✨ ${finding.kind === "bug" ? "Bug" : "Improvement"}: ${finding.note}`, createdAt: new Date().toISOString() });
-    }
-    saveFeedback();
-  } catch (error) {
-    button.disabled = false;
-    button.textContent = "Review failed, try again";
-  }
+async function findProblems() {
+  await post("/find-problems", {});
+  feedback.status = { running: true, done: 0, total: 0 };
+  renderProblems();
+  reviewPolling ??= setInterval(pollReview, 3000);
 }
 
 document.getElementById("showProblems").addEventListener("click", () => {
   showingProblems = true;
   renderProblems();
+  if (feedback.status?.running) reviewPolling ??= setInterval(pollReview, 3000);
 });
 
 // Like chat apps: time today, "Yesterday", weekday this week, else the date.
@@ -2291,6 +2368,7 @@ function renderGrowers() {
 }
 
 function renderConversations() {
+  conversationsView.classList.remove("problems-mode");
   const container = document.getElementById("conversationList");
   container.replaceChildren();
   const grower = growers.find((candidate) => candidate.contactId === selectedGrowerId);

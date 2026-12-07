@@ -201,35 +201,128 @@ const FindingsSchema = z.object({
   findings: z
     .array(
       z.object({
-        conversation: z.number().int().describe("Number of the conversation it comes from"),
-        quote: z.string().describe("A bot message copied exactly from that conversation, the one the finding is about. Empty when it is about the conversation as a whole"),
-        kind: z.enum(["bug", "improvement"]),
-        note: z.string().describe("The problem, then the fix to make in the plan, naming the block number. 2 sentences max"),
+        conversation: z.number().int().describe("Number of the conversation it comes from, 0 when it spans several"),
+        quote: z.string().describe("A bot message copied exactly from that conversation, the one the finding is about. Empty when it is about the conversation or the strategy as a whole"),
+        level: z.enum(["strategy", "beat", "block", "message"]),
+        goal: z.enum(["value", "conversion", "qualification"]),
+        problem: z.string().describe("What is suboptimal, 15 words max"),
+        fix: z.string().describe("The change to make, naming the beat or block number, 20 words max"),
+        value: z.string().describe("What the fix improves for the farmer or for us, 15 words max"),
       }),
     )
-    .describe("Most valuable first. Only findings worth acting on"),
+    .describe("At most 3, the biggest impact only. Value findings first, then conversion, then qualification"),
 });
 
-// Reviews real conversations against the plan to find bugs and improvements.
-async function findProblems(plan: Block[], conversations: string[]) {
-  const planText = plan.map((block, index) => `### Block ${index + 1}: ${block.title}\n${block.prompt}`).join("\n\n");
-  const response = await client.beta.messages.parse({
-    model: CHAT_MODEL,
-    max_tokens: 16000,
-    system: `You review Instagram DM conversations between a chatbot and small tomato growers, run from the plan below.
-Goals, in order: give the farmer real value (numbers that make sense, help that fits their farm), qualify them (right fit for paid coaching or not), then convert the good fits into a booked call.
-Find bugs (wrong or impossible numbers, misunderstood answers, broken flow, wrong branch) and improvements (where farmers got confused, slowed down or dropped, and what would help).
-For each, point to the bot message and propose a concrete fix in the plan. Skip anything minor.
+const InsightsSchema = z.object({
+  insights: z
+    .array(
+      z.object({
+        goal: z.enum(["value", "conversion", "qualification"]),
+        problem: z.string().describe("A pattern across conversations, 15 words max"),
+        fix: z.string().describe("The change to make, naming the beat or block, 20 words max"),
+        value: z.string().describe("What the fix improves for the farmer or for us, 15 words max"),
+      }),
+    )
+    .describe("At most 3. Value first, then conversion, then qualification. Only patterns that repeat or matter most"),
+});
+
+const reviewStatus = { running: false, done: 0, total: 0 };
+
+function reviewContext(config: NonNullable<ReturnType<typeof loadConfig>>) {
+  const beatTitle = (id?: string) => config.story?.find((beat) => beat.id === id)?.title;
+  const storyText = (config.story ?? []).map((beat, index) => `${index + 1}. ${beat.title}. The farmer wonders: ${beat.question}. We show: ${beat.show}.`).join("\n");
+  const planText = config.plan.map((block, index) => `### Block ${index + 1}: ${block.title}${beatTitle(block.beat) ? ` (beat: ${beatTitle(block.beat)})` : ""}\n${block.prompt}`).join("\n\n");
+  return `Goals, in this order:
+1. Value: the farmer gets real value. Numbers make sense, help fits their farm, nothing confusing or wrong.
+2. Conversion: good fits book a call.
+3. Qualification: we tell good fits from poor fits.
+
+Story:
+${storyText || "(none yet)"}
 
 Plan:
-${planText}`,
-    messages: [{ role: "user", content: conversations.map((text, index) => `## Conversation ${index + 1}\n${text}`).join("\n\n") }],
-    output_config: { effort: "high", format: zodOutputFormat(FindingsSchema) },
+${planText}`;
+}
+
+// Streamed: high effort thinking can outgrow a plain request.
+async function askForJson<T>(system: string, content: string, schema: z.ZodType<T>) {
+  const stream = client.beta.messages.stream({
+    model: CHAT_MODEL,
+    max_tokens: 64000,
+    system,
+    messages: [{ role: "user", content }],
+    output_config: { effort: "high", format: zodOutputFormat(schema) },
     betas: ["server-side-fallback-2026-07-01"],
     fallbacks: "default",
   });
-  if (!response.parsed_output) throw new Error("Could not read Claude's answer");
-  return response.parsed_output;
+  const message = await stream.finalMessage();
+  if (message.stop_reason !== "end_turn") throw new Error(`Review stopped: ${message.stop_reason}`);
+  return schema.parse(JSON.parse(message.content.flatMap((block) => (block.type === "text" ? [block.text] : [])).join("")));
+}
+
+// Claude reviews each conversation not reviewed yet, one at a time: flags what's suboptimal, then marks it reviewed.
+// At the end, it reads this run's flags for patterns across conversations.
+async function runReview(everything: boolean) {
+  const config = loadConfig();
+  if (!config || reviewStatus.running) return;
+  const ownUsernames = (process.env.ALLOWED_USERNAMES ?? "").split(",").map((name) => name.trim().toLowerCase());
+  const reviewed = loadFeedback().reviewed;
+  const pending = (await listConversations())
+    .filter((grower) => !ownUsernames.includes(grower.username))
+    .flatMap((grower) => grower.conversations.map((conversation) => ({ grower, conversation, key: `${grower.contactId}|${conversation.startedAt}` })))
+    .filter(({ conversation, key }) => everything || (conversation.messages.at(-1)?.at ?? "") > (reviewed[key] ?? ""));
+  Object.assign(reviewStatus, { running: true, done: 0, total: pending.length });
+  const context = reviewContext(config);
+  const notes: string[] = [];
+  try {
+    for (const { grower, conversation, key } of pending) {
+      try {
+        const alreadyFlagged = loadFeedback().problems.map((problem: { note: string }) => `- ${problem.note}`).join("\n");
+        const transcript = conversation.messages.filter((message) => message.role !== "profit").map((message) => `${message.role === "user" ? "Farmer" : "Bot"}: ${message.content}`).join("\n");
+        const { findings } = await askForJson(
+          `You review an Instagram DM conversation between a chatbot and a small tomato grower, run from the plan below.
+Flag the 3 most suboptimal things at most, at any level: strategy (the overall approach), beat (a part of the story), block (one step of the plan) or message (one sent message).
+For each, point to the bot message when there is one and propose a concrete fix. [pause] lines are never sent to the farmer: ignore them.
+Don't repeat what is already flagged.
+
+${context}
+
+Already flagged:
+${alreadyFlagged || "(nothing)"}`,
+          transcript,
+          FindingsSchema,
+        );
+        const parts = conversation.messages.flatMap((message) => (message.role === "assistant" ? message.content.split("\n\n") : []));
+        const feedback = loadFeedback();
+        const now = new Date().toISOString();
+        for (const finding of findings) {
+          const note = `✨ ${finding.goal} · ${finding.level}: ${finding.problem}`;
+          notes.push(`${note} Fix: ${finding.fix}`);
+          const quote = parts.find((part) => finding.quote.trim() && part.includes(finding.quote.trim())) ?? "";
+          feedback.problems.push({ id: randomUUID(), key, contactId: grower.contactId, quote, note, problem: finding.problem, fix: finding.fix, value: finding.value, goal: finding.goal, level: finding.level, createdAt: now });
+        }
+        feedback.reviewed[key] = now;
+        saveFeedback(feedback);
+      } catch (error) {
+        console.error(`review ${key} failed: ${error instanceof Error ? error.message : error}`);
+      }
+      reviewStatus.done++;
+    }
+    if (notes.length > 1) {
+      const { insights } = await askForJson(
+        `You read the flags just raised on several Instagram DM conversations with tomato growers. Find the patterns that repeat across conversations and what to change first.\n\n${context}`,
+        notes.join("\n"),
+        InsightsSchema,
+      );
+      const feedback = loadFeedback();
+      for (const insight of insights) feedback.problems.push({ id: randomUUID(), key: "", contactId: "", quote: "", note: `💡 ${insight.goal} · insight: ${insight.problem}`, problem: insight.problem, fix: insight.fix, value: insight.value, goal: insight.goal, level: "insight", createdAt: new Date().toISOString() });
+      saveFeedback(feedback);
+    }
+  } catch (error) {
+    console.error(`review insights failed: ${error instanceof Error ? error.message : error}`);
+  } finally {
+    reviewStatus.running = false;
+  }
 }
 
 createServer(async (request, response) => {
@@ -274,7 +367,7 @@ createServer(async (request, response) => {
   }
   if (request.method === "GET" && request.url === "/version") return sendJson(200, { version });
   if (request.method === "GET" && request.url === "/conversations") return sendJson(200, await listConversations());
-  if (request.method === "GET" && request.url === "/feedback") return sendJson(200, loadFeedback());
+  if (request.method === "GET" && request.url === "/feedback") return sendJson(200, { ...loadFeedback(), status: reviewStatus });
   if (request.method === "GET" && request.url === "/config") {
     const config = loadConfig();
     return config ? sendJson(200, config) : sendJson(404, { error: "No config" });
@@ -289,7 +382,10 @@ createServer(async (request, response) => {
     for await (const chunk of request) body += chunk;
     const data = JSON.parse(body);
     if (request.url === "/config") return sendJson(200, saveConfig(data) ?? { saved: true });
-    if (request.url === "/find-problems") return sendJson(200, await findProblems(data.plan, data.conversations));
+    if (request.url === "/find-problems") {
+      void runReview(Boolean(data.everything));
+      return sendJson(200, { started: true });
+    }
     if (request.url === "/feedback") return sendJson(200, saveFeedback(data) ?? { saved: true });
     if (request.url === "/images") return sendJson(200, saveImage(data.data));
     if (request.url === "/review") return sendJson(200, await reviewPrompt(data.prompt, data.history));

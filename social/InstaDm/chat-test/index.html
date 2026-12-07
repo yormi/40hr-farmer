@@ -2180,7 +2180,9 @@ function flagForm(grower, conversation, quote, afterBubble) {
 function renderProblems() {
   const container = document.getElementById("conversationList");
   const sorted = [...feedback.problems].sort((first, second) => Boolean(first.fixedAt) - Boolean(second.fixedAt) || second.createdAt.localeCompare(first.createdAt));
-  container.replaceChildren(element("h2", "", "Problems"));
+  const findButton = iconButton("✨ Find problems in new conversations", () => findProblems(findButton));
+  findButton.className = "secondary";
+  container.replaceChildren(element("h2", "", "Problems"), findButton);
   if (!sorted.length) container.append(element("p", "muted", "No problem flagged yet. Hover a message in a conversation and click ⚑."));
   for (const problem of sorted) {
     const grower = growers.find((candidate) => candidate.contactId === problem.contactId);
@@ -2193,7 +2195,36 @@ function renderProblems() {
     });
     open.className = "secondary";
     const who = grower ? "@" + grower.username : problem.contactId;
-    container.append(problemRow(problem, [element("span", "problem-quote", `${who}: "${problem.quote}"`), open]));
+    container.append(problemRow(problem, [element("span", "problem-quote", problem.quote ? `${who}: "${problem.quote}"` : who), open]));
+  }
+}
+
+// Claude reads the conversations not reviewed yet and flags bugs and improvements on them.
+async function findProblems(button) {
+  const pending = growers.flatMap((grower) => grower.conversations.filter((conversation) => isUnreviewed(grower, conversation)).map((conversation) => ({ grower, conversation })));
+  if (!pending.length) return (button.textContent = "Nothing new to review");
+  button.disabled = true;
+  button.textContent = `Reviewing ${pending.length} conversations…`;
+  const texts = pending.map(({ grower, conversation }) =>
+    conversation.messages
+      .filter((message) => message.role !== "profit")
+      .map((message) => `${message.role === "user" ? "Farmer" : "Bot"} (${message.at}): ${message.content}`)
+      .join("\n"),
+  );
+  try {
+    const { ok, data } = await post("/find-problems", { plan, conversations: texts });
+    if (!ok) throw new Error(data.error);
+    for (const finding of data.findings) {
+      const target = pending[finding.conversation - 1];
+      if (!target) continue;
+      const parts = target.conversation.messages.flatMap((message) => (message.role === "assistant" ? message.content.split("\n\n") : []));
+      const quote = parts.find((part) => finding.quote && part.includes(finding.quote.trim())) ?? "";
+      feedback.problems.push({ id: crypto.randomUUID(), key: conversationKey(target.grower, target.conversation), contactId: target.grower.contactId, quote, note: `✨ ${finding.kind === "bug" ? "Bug" : "Improvement"}: ${finding.note}`, createdAt: new Date().toISOString() });
+    }
+    saveFeedback();
+  } catch (error) {
+    button.disabled = false;
+    button.textContent = "Review failed, try again";
   }
 }
 
@@ -2281,6 +2312,7 @@ function renderConversations() {
       head.append(element("span", "badge new", "New"), reviewed);
     } else head.append(element("span", "muted", "Reviewed"));
     card.append(head);
+    for (const problem of feedback.problems.filter((candidate) => candidate.key === conversationKey(grower, conversation) && !candidate.quote)) card.append(problemRow(problem));
     const entries = Object.entries(conversation.collected);
     if (entries.length) {
       const table = element("dl", "collected");

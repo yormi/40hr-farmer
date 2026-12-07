@@ -58,3 +58,6 @@ description: Review the Instagram DM conversation plan (ManyChat + Claude funnel
 - Edit `config.json` on the server with python, keyed by block id.
 - Tell Guillaume to reload open editor tabs before editing.
 - Replay changed blocks via `POST localhost:8791/chat` with `startId` → check outputs.
+
+## Files
+- lessons.md: read before starting

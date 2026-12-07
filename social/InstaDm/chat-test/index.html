@@ -170,6 +170,14 @@
   .transcript { display: flex; flex-direction: column; gap: 10px; }
   .transcript .bubble { display: flex; flex-direction: column; gap: 4px; }
   .transcript .lead .muted { color: #dff5e6; }
+  .badge.new { background: #fde8e8; color: #b42318; }
+  .flag-button { align-self: flex-end; background: none; border: 0; padding: 0 4px; font-size: 13px; opacity: 0; cursor: pointer; }
+  .bubble:hover .flag-button { opacity: .7; }
+  .problem { align-self: stretch; display: flex; align-items: center; gap: 10px; padding: 8px 12px; border-left: 4px solid #e7a108; background: #fff6e0; border-radius: 8px; font-size: 13px; }
+  .problem.fixed { border-color: #21b14b; background: #e8f8ee; }
+  .problem > span { flex: 1; white-space: pre-wrap; }
+  .problem textarea { flex: 1; font: inherit; padding: 6px 8px; border: 1px solid #e3e8eb; border-radius: 6px; }
+  .problem-quote { color: #5b6570; font-style: italic; }
   .marker { align-self: center; }
   @media (max-width: 1000px) {
     .app { grid-template-columns: 1fr; height: auto; }
@@ -248,6 +256,7 @@
   <nav class="pane plan-pane">
     <div class="pane-head">
       <h2>Growers</h2>
+      <button class="secondary" id="showProblems">Problems</button>
       <button class="secondary" id="showPlan">Plan</button>
     </div>
     <div class="grower-list" id="growerList"></div>
@@ -2115,6 +2124,71 @@ const conversationsView = document.getElementById("conversationsView");
 const planView = document.querySelector(".app");
 let growers = [];
 let selectedGrowerId = null;
+let feedback = { reviewed: {}, problems: [] };
+let showingProblems = false;
+
+const conversationKey = (grower, conversation) => `${grower.contactId}|${conversation.startedAt}`;
+// New since the last review: a message arrived after it was marked reviewed.
+const isUnreviewed = (grower, conversation) => (conversation.messages.at(-1)?.at ?? "") > (feedback.reviewed[conversationKey(grower, conversation)] ?? "");
+
+function saveFeedback() {
+  post("/feedback", feedback);
+  renderGrowers();
+  if (showingProblems) renderProblems();
+  else renderConversations();
+}
+
+// One flagged problem: the note, and a button to mark it fixed or reopen it.
+function problemRow(problem, extra = []) {
+  const row = element("div", "problem" + (problem.fixedAt ? " fixed" : ""));
+  const toggle = iconButton(problem.fixedAt ? "Reopen" : "Mark fixed", () => {
+    problem.fixedAt = problem.fixedAt ? undefined : new Date().toISOString();
+    saveFeedback();
+  });
+  toggle.className = "secondary";
+  row.append(element("span", "", (problem.fixedAt ? "✅ " : "⚑ ") + problem.note), ...extra, toggle);
+  return row;
+}
+
+function flagForm(grower, conversation, quote, afterBubble) {
+  const form = element("div", "problem");
+  const note = element("textarea");
+  note.rows = 2;
+  note.placeholder = "What's wrong here?";
+  const save = iconButton("Flag", () => {
+    if (!note.value.trim()) return;
+    feedback.problems.push({ id: crypto.randomUUID(), key: conversationKey(grower, conversation), contactId: grower.contactId, quote, note: note.value.trim(), createdAt: new Date().toISOString() });
+    saveFeedback();
+  });
+  form.append(note, save, iconButton("Cancel", () => form.remove()));
+  afterBubble.after(form);
+  note.focus();
+}
+
+function renderProblems() {
+  const container = document.getElementById("conversationList");
+  const sorted = [...feedback.problems].sort((first, second) => Boolean(first.fixedAt) - Boolean(second.fixedAt) || second.createdAt.localeCompare(first.createdAt));
+  container.replaceChildren(element("h2", "", "Problems"));
+  if (!sorted.length) container.append(element("p", "muted", "No problem flagged yet. Hover a message in a conversation and click ⚑."));
+  for (const problem of sorted) {
+    const grower = growers.find((candidate) => candidate.contactId === problem.contactId);
+    const open = iconButton("Open", () => {
+      showingProblems = false;
+      selectedGrowerId = problem.contactId;
+      location.hash = "conversations/" + selectedGrowerId;
+      renderGrowers();
+      renderConversations();
+    });
+    open.className = "secondary";
+    const who = grower ? "@" + grower.username : problem.contactId;
+    container.append(problemRow(problem, [element("span", "problem-quote", `${who}: "${problem.quote}"`), open]));
+  }
+}
+
+document.getElementById("showProblems").addEventListener("click", () => {
+  showingProblems = true;
+  renderProblems();
+});
 
 function formatTime(at) {
   return at ? new Date(at).toLocaleString([], { dateStyle: "medium", timeStyle: "short" }) : "Unknown time";
@@ -2133,8 +2207,12 @@ function renderGrowers() {
     name.append(element("div", "grower-name", fullName || handle));
     if (fullName) name.append(element("div", "muted", handle));
     name.append(element("div", "muted", formatTime(grower.lastActivity)));
-    row.append(name, element("span", "badge", String(grower.conversations.length)));
+    const badges = element("div");
+    if (grower.conversations.some((conversation) => isUnreviewed(grower, conversation))) badges.append(element("span", "badge new", "New"));
+    badges.append(element("span", "badge", String(grower.conversations.length)));
+    row.append(name, badges);
     row.addEventListener("click", () => {
+      showingProblems = false;
       selectedGrowerId = grower.contactId;
       location.hash = "conversations/" + selectedGrowerId;
       renderGrowers();
@@ -2157,6 +2235,14 @@ function renderConversations() {
     const head = element("div", "conversation-head");
     const completed = conversation.status === "completed";
     head.append(element("h2", "", formatTime(conversation.startedAt)), element("span", "badge " + (completed ? "completed" : "progress"), completed ? "Completed" : "In progress"));
+    if (isUnreviewed(grower, conversation)) {
+      const reviewed = iconButton("Mark reviewed", () => {
+        feedback.reviewed[conversationKey(grower, conversation)] = new Date().toISOString();
+        saveFeedback();
+      });
+      reviewed.className = "secondary";
+      head.append(element("span", "badge new", "New"), reviewed);
+    } else head.append(element("span", "muted", "Reviewed"));
     card.append(head);
     const entries = Object.entries(conversation.collected);
     if (entries.length) {
@@ -2176,7 +2262,12 @@ function renderConversations() {
         const bubble = element("div", "bubble " + (message.role === "user" ? "lead" : "bot"));
         bubble.append(element("span", "", part));
         if (message.at && index === parts.length - 1) bubble.append(element("span", "muted", formatTime(message.at)));
+        const flag = iconButton("⚑", () => flagForm(grower, conversation, part, bubble));
+        flag.className = "flag-button";
+        flag.title = "Flag a problem";
+        bubble.append(flag);
         transcript.append(bubble);
+        for (const problem of feedback.problems.filter((candidate) => candidate.key === conversationKey(grower, conversation) && candidate.quote === part)) transcript.append(problemRow(problem));
       });
     }
     card.append(transcript);
@@ -2188,7 +2279,7 @@ document.getElementById("showConversations").addEventListener("click", async () 
   planView.hidden = true;
   conversationsView.hidden = false;
   try {
-    growers = await (await fetch("/conversations", { cache: "no-store" })).json();
+    [growers, feedback] = await Promise.all(["/conversations", "/feedback"].map(async (url) => (await fetch(url, { cache: "no-store" })).json()));
   } catch {
     growers = [];
   }

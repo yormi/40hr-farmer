@@ -52,6 +52,17 @@ export function saveConfig(config: Config) {
   writeJson(configFile, config);
 }
 
+// Conversation review: when each conversation was last reviewed, and the problems flagged in them.
+const feedbackFile = path.join(dataDirectory, "feedback.json");
+
+export function loadFeedback() {
+  return readJson(feedbackFile, { reviewed: {}, problems: [] });
+}
+
+export function saveFeedback(feedback: unknown) {
+  writeJson(feedbackFile, feedback);
+}
+
 function loadGrowers() {
   const stored = readJson<Record<string, Grower | LegacyConversation>>(conversationsFile, {});
   return Object.fromEntries(

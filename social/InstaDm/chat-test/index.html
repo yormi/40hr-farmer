@@ -47,7 +47,8 @@
   .pill { color: transparent; background: #dcefff; border-radius: 6px; box-shadow: 0 0 0 2px #dcefff; }
   textarea:focus, input:focus, select:focus { outline: none; border-color: #21b14b; box-shadow: 0 0 0 4px #e8f8ee; }
   button { padding: 10px 18px; border: 0; border-radius: 999px; background: #21b14b; color: #fff; font: inherit; font-size: 14px; cursor: pointer; }
-  button.secondary { background: #fff; color: #167a33; border: 1px solid #cfeedb; }
+  button.secondary, .button-link { background: #fff; color: #167a33; border: 1px solid #cfeedb; }
+  .button-link { padding: 10px 18px; border-radius: 999px; font-size: 14px; text-decoration: none; }
   button.secondary.selected { background: #e8f8ee; border-color: #21b14b; }
   button:disabled { opacity: .5; }
   .toolbar { display: flex; flex-wrap: wrap; gap: 12px; }
@@ -174,38 +175,6 @@
   .transcript .bubble { display: flex; flex-direction: column; gap: 4px; }
   .transcript .lead .muted { color: #dff5e6; }
   .badge.new { background: #fde8e8; color: #b42318; }
-  .conversations-app.problems-mode { grid-template-columns: 1fr; }
-  .conversations-app.problems-mode .plan-pane { display: none; }
-  .problems-mode #conversationList { max-width: 1600px; width: 100%; margin: 0 auto; box-sizing: border-box; }
-  .problem-layout { display: grid; grid-template-columns: minmax(0, 3fr) minmax(360px, 2fr); gap: 40px; align-items: start; }
-  .variables-side { border-left: 1px solid #eef1f3; padding-left: 24px; }
-  .variables-side h3 { margin: 0 0 10px; }
-  .variables-side input { width: 100%; box-sizing: border-box; font: inherit; padding: 8px 12px; border: 1px solid #e3e8eb; border-radius: 8px; }
-  .variables-side .search-hit { background: #fff1a8; }
-  .problems-mode .pane-head { gap: 12px; }
-  .problems-mode .pane-head h2 { flex: 1; }
-  .problem-card { display: grid; grid-template-columns: minmax(340px, 1fr) auto; gap: 24px; align-items: start; }
-  .problem-chats .transcript { gap: 6px; }
-  .problem-chats .bubble { font-size: 14px; }
-  .problem-label { margin-top: 18px; font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: #5b6570; }
-  .problem-text { margin: 0; font-size: 17px; line-height: 1.5; }
-  .problem-text a { color: #167a33; font-weight: 600; }
-  .problem-chats { display: flex; gap: 16px; }
-  .chat-frame { flex: 0 0 340px; box-sizing: border-box; border: 1px solid #e3e8eb; border-radius: 24px; padding: 0 16px 16px; }
-  .problem-details { display: flex; flex-direction: column; gap: 20px; }
-  .problem-section { padding: 20px 28px 24px; border: 1px solid #eef1f3; border-left: 3px solid; border-radius: 12px; background: #fff; }
-  .problem-section .problem-label { margin: 0 0 12px; display: flex; align-items: center; gap: 12px; }
-  .problem-section .problem-text { font-size: 17px; line-height: 1.6; font-weight: 500; color: #1a1f24; }
-  .problem-section.is-problem { border-left-color: #e8a29f; }
-  .problem-section.is-proposal { border-left-color: #8fd4a5; }
-  .problem-section.is-value { border-left-color: #f0cf85; }
-  .plan-change { display: flex; flex-direction: column; gap: 8px; margin-top: 14px; font-size: 14px; }
-  .problem-section .plan-change .problem-text { font-size: 14px; }
-  .plan-change del, .plan-change ins { display: block; white-space: pre-wrap; padding: 8px 12px; border-radius: 8px; text-decoration: none; }
-  .plan-change del { background: #fde8e8; color: #8a1c14; }
-  .plan-change ins { background: #e8f8ee; color: #167a33; }
-  .bubble.flagged { outline: 3px solid #e7a108; }
-  .problem-actions { display: flex; gap: 8px; }
   .transcript .bubble.bot { position: relative; }
   .transcript .bubble.bot::after { content: ""; position: absolute; left: 100%; top: 0; bottom: 0; width: 14px; } /* keeps hover while moving to the flag */
   .transcript .lead .message-time { display: none; }
@@ -298,7 +267,7 @@
   <nav class="pane plan-pane">
     <div class="pane-head">
       <h2>Growers</h2>
-      <button class="secondary" id="showProblems">Problems</button>
+      <a class="secondary button-link" id="showProblems" href="http://skills.localhost/dm" target="dm-review">Problems</a>
       <button class="secondary" id="showPlan">Plan</button>
     </div>
     <div class="grower-list" id="growerList"></div>
@@ -2171,7 +2140,6 @@ const ACCOUNT_LOGOS = {
   gfm: "data:image/png;base64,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",
 };
 let feedback = { reviewed: {}, problems: [] };
-let showingProblems = false;
 
 const conversationKey = (grower, conversation) => `${grower.contactId}|${conversation.startedAt}`;
 // New since the last review: a message arrived after it was marked reviewed.
@@ -2180,8 +2148,7 @@ const isUnreviewed = (grower, conversation) => (conversation.messages.at(-1)?.at
 function saveFeedback() {
   post("/feedback", feedback);
   renderGrowers();
-  if (showingProblems) renderProblems();
-  else renderConversations();
+  renderConversations();
 }
 
 // One flagged problem: the note, and a button to mark it fixed or reopen it.
@@ -2210,260 +2177,6 @@ function flagForm(grower, conversation, quote, afterBubble) {
   afterBubble.after(form);
   note.focus();
 }
-
-let problemIndex = 0;
-
-// The messages around the flagged one, as the farmer saw them.
-// The chat excerpt around the flagged message: 4 bubbles before, 1 after.
-function problemExcerpt(problem) {
-  const grower = growers.find((candidate) => candidate.contactId === problem.contactId);
-  const conversation = grower?.conversations.find((candidate) => conversationKey(grower, candidate) === problem.key);
-  if (!conversation) return [];
-  const parts = conversation.messages
-    .filter((message) => message.role !== "profit")
-    .flatMap((message) => (message.role === "user" ? [{ role: "user", text: message.content }] : message.content.split("\n\n").filter((part) => part.trim() && part.trim() !== "[pause]").map((text) => ({ role: "assistant", text, step: message.step }))));
-  const index = problem.quote ? parts.findIndex((part) => part.text === problem.quote) : parts.length - 1;
-  return parts.slice(Math.max(0, index - 4), index + 2);
-}
-
-function chatFrame(title, parts, quote) {
-  const frame = element("div", "chat-frame");
-  const box = element("div", "transcript");
-  for (const part of parts) {
-    const bubble = element("div", "bubble " + (part.role === "assistant" || part.role === "bot" ? "bot" : "lead") + (quote && part.text === quote ? " flagged" : ""));
-    bubble.append(element("span", "", part.text));
-    box.append(bubble);
-  }
-  frame.append(element("div", "problem-label", title), box);
-  return frame;
-}
-
-// Edits Claude would make to the plan for a problem's fix, shown as a diff.
-let showPlanChange = false;
-const planChangeRequests = new Set();
-function planChangeView(problem) {
-  const box = element("div", "plan-change");
-  if (!problem.planChange) {
-    box.append(element("span", "muted", "Writing the plan change…"));
-    if (!planChangeRequests.has(problem.id)) {
-      planChangeRequests.add(problem.id);
-      fetch("/problem-plan-change", { method: "POST", body: JSON.stringify({ id: problem.id }) })
-        .then((response) => response.json())
-        .then((updated) => {
-          if (!updated.planChange) throw new Error();
-          problem.planChange = updated.planChange;
-          if (showingProblems) renderProblems();
-        })
-        .catch(() => planChangeRequests.delete(problem.id));
-    }
-    return box;
-  }
-  for (const edit of problem.planChange) {
-    box.append(withBlockLinks(`Block ${edit.block} · ${plan[edit.block - 1]?.title ?? ""}`));
-    if (edit.find) box.append(element("del", "", "− " + edit.find));
-    box.append(element("ins", "", "+ " + edit.replace));
-  }
-  return box;
-}
-
-// Claude writes the "after" chat once per problem; the server keeps it.
-const afterRequests = new Set();
-function requestAfter(problem, before) {
-  if (afterRequests.has(problem.id)) return;
-  afterRequests.add(problem.id);
-  fetch("/problem-after", { method: "POST", body: JSON.stringify({ id: problem.id, before }) })
-    .then((response) => response.json())
-    .then((updated) => {
-      if (!updated.after) return;
-      problem.after = updated.after;
-      if (showingProblems) renderProblems();
-    })
-    .catch(() => afterRequests.delete(problem.id));
-}
-
-// Variables of the conversation: computed ones are those a block sets with "{{name}} =".
-let variableSearch = "";
-let showVariables = false;
-
-// Side pane listing every variable; the search highlights matches, like Ctrl+F.
-function conversationVariablesPanel(collected) {
-  const squeeze = (text) => text.replace(/\s/g, "");
-  const isComputed = (name) => plan.some((block) => squeeze(block.prompt).includes(`{{${squeeze(name)}}}=`));
-  const panel = element("aside", "variables-side");
-  const search = element("input");
-  search.type = "search";
-  search.placeholder = "Search variables";
-  search.value = variableSearch;
-  panel.append(element("h3", "", "Variables"), search);
-  const rows = [];
-  for (const [title, computed] of [["Collected from the farmer", false], ["Computed", true]]) {
-    const entries = Object.entries(collected).filter(([name]) => isComputed(name) === computed);
-    if (!entries.length) continue;
-    const table = element("dl", "collected");
-    for (const [name, value] of entries) {
-      const term = element("dt", "", name);
-      const detail = element("dd", "", value);
-      rows.push({ text: `${name} ${value}`.toLowerCase(), cells: [term, detail] });
-      table.append(term, detail);
-    }
-    panel.append(element("div", "problem-label", title), table);
-  }
-  const highlight = () => {
-    variableSearch = search.value;
-    const query = search.value.trim().toLowerCase();
-    let first = null;
-    for (const row of rows) {
-      const match = Boolean(query) && row.text.includes(query);
-      for (const cell of row.cells) cell.classList.toggle("search-hit", match);
-      if (match && !first) first = row.cells[0];
-    }
-    first?.scrollIntoView({ block: "nearest" });
-  };
-  search.addEventListener("input", highlight);
-  queueMicrotask(highlight);
-  return panel;
-}
-
-// Blocks the problem is about: the one that sent the flagged message, plus any the text names ("Block 5", "Blocks 22-23").
-// Text where each "Block N" links to that block in the plan.
-function withBlockLinks(text) {
-  const paragraph = element("p", "problem-text");
-  let last = 0;
-  for (const match of text.matchAll(/Blocks? (\d+)/g)) {
-    const number = Number(match[1]);
-    if (number < 1 || number > plan.length) continue;
-    const link = element("a", "", match[0]);
-    link.href = "#";
-    link.title = plan[number - 1].title;
-    link.addEventListener("click", (event) => {
-      event.preventDefault();
-      conversationsView.hidden = true;
-      planView.hidden = false;
-      setRoute("");
-      selectBlock(number - 1);
-      renderGraph();
-    });
-    paragraph.append(text.slice(last, match.index), link);
-    last = match.index + match[0].length;
-  }
-  paragraph.append(text.slice(last));
-  return paragraph;
-}
-
-// One problem at a time: context, problem, proposal, value.
-function renderProblems() {
-  conversationsView.classList.add("problems-mode");
-  const container = document.getElementById("conversationList");
-  const open = feedback.problems.filter((problem) => !problem.fixedAt).sort((first, second) => first.createdAt.localeCompare(second.createdAt));
-  problemIndex = Math.min(Math.max(problemIndex, 0), Math.max(open.length - 1, 0));
-  const findButton = iconButton(reviewLabel(), findProblems);
-  findButton.className = "secondary";
-  findButton.disabled = Boolean(feedback.status?.running);
-  const back = iconButton("← Conversations", () => {
-    showingProblems = false;
-    setRoute("#conversations/" + (selectedGrowerId ?? ""));
-    renderConversations();
-  });
-  back.className = "secondary";
-  const variablesToggle = iconButton(showVariables ? "Hide variables" : "Variables", () => {
-    showVariables = !showVariables;
-    renderProblems();
-  });
-  variablesToggle.className = "secondary";
-  const head = element("div", "pane-head");
-  head.append(element("h2", "", open.length ? `Problem ${problemIndex + 1} of ${open.length}` : "No open problem"), variablesToggle, findButton, back);
-  container.replaceChildren(head);
-  const problem = open[problemIndex];
-  const actions = element("div", "problem-actions");
-  head.children[0].after(actions);
-  setRoute("#problems/" + (problem?.id ?? ""));
-  if (!problem) return;
-  const grower = growers.find((candidate) => candidate.contactId === problem.contactId);
-  const [label, ...rest] = problem.note.split(": ");
-  const text = rest.length ? rest.join(": ") : label;
-  const card = element("article", "problem-card");
-  const before = problemExcerpt(problem);
-  if (before.length) {
-    const name = [grower.firstName, grower.lastName].filter(Boolean).join(" ") || "@" + grower.username;
-    if (!problem.after) requestAfter(problem, before);
-    const after = problem.after ? chatFrame("After", problem.after) : chatFrame("After", [{ role: "bot", text: "Writing how it would go…" }]);
-    const chats = element("div", "problem-chats");
-    chats.append(chatFrame("Before · " + name, before, problem.quote), after);
-    card.append(chats);
-  }
-  const details = element("section", "problem-details");
-  card.prepend(details);
-  const section = (kind, title, body) => {
-    const box = element("div", "problem-section " + kind);
-    box.append(element("div", "problem-label", title), body);
-    details.append(box);
-    return box;
-  };
-  section("is-problem", "⚠️ Problem", element("p", "problem-text", problem.problem ?? text));
-  if (problem.fix) {
-    const box = section("is-proposal", "🛠️ Proposal", withBlockLinks(problem.fix));
-    const toggle = iconButton(showPlanChange ? "Hide plan change" : "See plan change", () => {
-      showPlanChange = !showPlanChange;
-      renderProblems();
-    });
-    toggle.className = "secondary";
-    box.firstChild.append(toggle);
-    if (showPlanChange) box.append(planChangeView(problem));
-  }
-  if (problem.value) section("is-value", "🌱 Value it adds", element("p", "problem-text", problem.value));
-  const conversation = grower?.conversations.find((candidate) => conversationKey(grower, candidate) === problem.key);
-  const layout = element("div", showVariables ? "problem-layout" : "");
-  layout.append(card);
-  if (showVariables && conversation && Object.keys(conversation.collected).length) layout.append(conversationVariablesPanel(conversation.collected));
-  const previous = iconButton("← Previous", () => {
-    problemIndex--;
-    renderProblems();
-  });
-  const next = iconButton("Next →", () => {
-    problemIndex++;
-    renderProblems();
-  });
-  const fixed = iconButton("Mark fixed ✓", () => {
-    problem.fixedAt = new Date().toISOString();
-    saveFeedback();
-  });
-  previous.className = next.className = "secondary";
-  previous.disabled = problemIndex === 0;
-  next.disabled = problemIndex >= open.length - 1;
-  actions.append(previous, fixed, next);
-  container.append(layout);
-}
-
-// Claude reviews new conversations one by one on the server; flags show up here as they come.
-let reviewPolling = null;
-
-function reviewLabel() {
-  const status = feedback.status;
-  return status?.running ? `✨ Reviewing ${status.done + 1} of ${status.total}…` : "✨ Review new conversations";
-}
-
-async function pollReview() {
-  feedback = await (await fetch("/feedback", { cache: "no-store" })).json();
-  renderGrowers();
-  if (showingProblems) renderProblems();
-  if (!feedback.status?.running) {
-    clearInterval(reviewPolling);
-    reviewPolling = null;
-  }
-}
-
-async function findProblems() {
-  await post("/find-problems", {});
-  feedback.status = { running: true, done: 0, total: 0 };
-  renderProblems();
-  reviewPolling ??= setInterval(pollReview, 3000);
-}
-
-document.getElementById("showProblems").addEventListener("click", () => {
-  showingProblems = true;
-  renderProblems();
-  if (feedback.status?.running) reviewPolling ??= setInterval(pollReview, 3000);
-});
 
 // Like chat apps: time today, "Yesterday", weekday this week, else the date.
 function chatListDate(at) {
@@ -2512,7 +2225,6 @@ function renderGrowers() {
     badges.append(element("span", "muted", chatListDate(grower.lastActivity)));
     row.append(name, badges);
     row.addEventListener("click", () => {
-      showingProblems = false;
       selectedGrowerId = grower.contactId;
       setRoute("#conversations/" + selectedGrowerId);
       renderGrowers();
@@ -2523,7 +2235,6 @@ function renderGrowers() {
 }
 
 function renderConversations() {
-  conversationsView.classList.remove("problems-mode");
   const container = document.getElementById("conversationList");
   container.replaceChildren();
   const grower = growers.find((candidate) => candidate.contactId === selectedGrowerId);
@@ -2598,7 +2309,6 @@ async function openConversations() {
   }
   if (!growers.some((grower) => grower.contactId === selectedGrowerId)) selectedGrowerId = growers[0]?.contactId ?? null;
   renderGrowers();
-  if (showingProblems) return renderProblems();
   setRoute("#conversations/" + (selectedGrowerId ?? ""));
   renderConversations();
 }
@@ -2615,23 +2325,18 @@ function setRoute(hash) {
 }
 // Show the view named in the URL, on load, refresh and Back/Forward.
 async function route() {
-  if (location.hash.startsWith("#problems/")) {
-    const problemId = location.hash.slice("#problems/".length);
-    if (!showingProblems || conversationsView.hidden) {
-      showingProblems = true;
-      await openConversations();
-    }
-    const open = feedback.problems.filter((problem) => !problem.fixedAt).sort((first, second) => first.createdAt.localeCompare(second.createdAt));
-    problemIndex = Math.max(0, open.findIndex((problem) => problem.id === problemId));
-    renderProblems();
-  } else if (location.hash.startsWith("#conversations/")) {
-    showingProblems = false;
-    conversationsView.classList.remove("problems-mode");
+  if (location.hash.startsWith("#conversations/")) {
     selectedGrowerId = decodeURIComponent(location.hash.slice("#conversations/".length)) || null;
     await openConversations();
   } else {
     conversationsView.hidden = true;
     planView.hidden = false;
+    // #block/N opens that block, e.g. from the DM review app.
+    const blockMatch = /^#block\/(\d+)$/.exec(location.hash);
+    if (blockMatch) {
+      selectedIndex = Number(blockMatch[1]) - 1;
+      if (serverPlanLoaded) selectBlock(Math.min(selectedIndex, plan.length - 1));
+    }
     renderGraph();
   }
 }

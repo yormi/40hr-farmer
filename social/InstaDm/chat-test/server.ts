@@ -45,6 +45,7 @@ const TurnSchema = z.object({
   collected: z
     .array(z.object({ field: z.string(), value: z.string() }))
     .describe("Info learned or corrected this turn. field is the variable name exactly, without the format. value is written in the variable's format when it has one, e.g. \"1st week of May\", never a week number"),
+  humanStepped: z.boolean().describe("True only when the farmer's last message clearly answers something you never said: a person on our team wrote to them directly"),
 });
 
 if (existsSync(secretsFile)) process.loadEnvFile(secretsFile);
@@ -117,7 +118,7 @@ async function chat(plan: Block[], messages: Anthropic.MessageParam[], collected
     fallbacks: "default",
   });
   if (response.stop_reason === "refusal") {
-    return { replies: ["Sorry, I can't help with that one."], quickReplies: [], linkButtons: [], step: null, collected };
+    return { replies: ["Sorry, I can't help with that one."], quickReplies: [], linkButtons: [], step: null, collected, humanStepped: false };
   }
   if (!response.parsed_output) throw new Error("Could not read Claude's answer");
   const learned = Object.fromEntries(response.parsed_output.collected.map((entry) => [entry.field, entry.value]));
@@ -125,7 +126,7 @@ async function chat(plan: Block[], messages: Anthropic.MessageParam[], collected
   const linkButtons = response.parsed_output.linkButtons
     .filter((button) => button.caption.trim() && button.caption.trim().length <= 20 && /^https?:\/\//.test(button.url))
     .slice(0, 3);
-  return { replies: response.parsed_output.replies, quickReplies, linkButtons, step: response.parsed_output.step, collected: { ...collected, ...learned } };
+  return { replies: response.parsed_output.replies, quickReplies, linkButtons, step: response.parsed_output.step, collected: { ...collected, ...learned }, humanStepped: response.parsed_output.humanStepped };
 }
 
 const DummySchema = z.object({ values: z.array(z.object({ field: z.string(), value: z.string() })) });

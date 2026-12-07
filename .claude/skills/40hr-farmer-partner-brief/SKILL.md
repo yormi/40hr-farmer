@@ -2,6 +2,10 @@
 name: 40hr-farmer-partner-brief
 description: Use when building or updating an executive brief Page for a grower partner in the 40hr Farmer project.
 ---
+## Success
+- One Page per partner, kernel order (goal → crux → policy → actions), visible text ≤ 250 words.
+- Every fact sourced; nothing invented; no source names outside the banner.
+
 
 # 40hr Farmer partner brief
 

@@ -8,11 +8,11 @@ type Config = { plan: Block[]; tone: string; instructions: string; story?: Beat[
 type Message = { role: "user" | "assistant"; content: string };
 type Collected = Record<string, string>;
 type StoredMessage = Message & { at: string; step?: number | null };
-type Conversation = { startedAt: string; completedAt?: string; messages: StoredMessage[]; collected: Collected };
+type Conversation = { startedAt: string; completedAt?: string; humanSteppedAt?: string; messages: StoredMessage[]; collected: Collected };
 type Grower = { account?: string; username: string; firstName?: string; lastName?: string; conversations: Conversation[] };
 type LegacyConversation = { messages: Message[]; collected: Collected };
 type LinkButton = { caption: string; url: string };
-type Turn = { replies: string[]; quickReplies: string[]; linkButtons: LinkButton[]; step: number | null; collected: Collected };
+type Turn = { replies: string[]; quickReplies: string[]; linkButtons: LinkButton[]; step: number | null; collected: Collected; humanStepped?: boolean };
 export type RunChat = (config: Config, messages: Message[], collected: Collected) => Promise<Turn>;
 type Inbound = { account?: string; contact_id?: string | number; ig_username?: string; name?: string; text?: string; trigger?: string };
 
@@ -71,7 +71,7 @@ async function fetchProfile(key: string) {
   });
   if (!response.ok) throw new Error(`HTTP ${response.status}`);
   const { data } = await response.json();
-  return { firstName: data.first_name ?? "", lastName: data.last_name ?? "", username: data.ig_username ?? "", lastText: (data.last_input_text ?? "") as string };
+  return { firstName: data.first_name ?? "", lastName: data.last_name ?? "", username: data.ig_username ?? "", lastText: (data.last_input_text ?? "") as string, liveChatUrl: (data.live_chat_url ?? "") as string };
 }
 
 // Visible part: from the PROFIT comment until 24 hours after the turn that completed the plan.
@@ -226,6 +226,25 @@ if (process.env.SLACK_WEBHOOK_URL) {
   setInterval(() => reportConversations().catch((error) => console.error("slack report failed:", error)), 60 * 1000);
 }
 
+// Phil checks that a person really wrote to the farmer.
+const PHIL_SLACK_ID = "U03GS6BQD5G";
+
+async function handOverToHuman(contactId: string, username: string) {
+  const growers = loadGrowers();
+  const conversation = growers[contactId].conversations.at(-1)!;
+  conversation.humanSteppedAt = new Date().toISOString();
+  writeJson(conversationsFile, growers);
+  console.log(`ig-inbound: @${username} bot stopped, a human seems to have stepped in`);
+  if (!process.env.SLACK_WEBHOOK_URL) return;
+  const liveChatUrl = (await fetchProfile(contactId).catch(() => null))?.liveChatUrl;
+  const name = liveChatUrl ? `<${liveChatUrl}|@${username}>` : `@${username}`;
+  await fetch(process.env.SLACK_WEBHOOK_URL, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ text: `🙋 Bot stopped for ${name}, validate a human stepped in. <@${PHIL_SLACK_ID}>` }),
+  }).catch((error) => console.error("slack handover failed:", error));
+}
+
 export async function receiveInbound(inbound: Inbound, runChat: RunChat) {
   if (inbound.contact_id === undefined) return console.log("ig-inbound: no contact_id");
   const account = inbound.account ?? "orisha";
@@ -248,6 +267,7 @@ export async function receiveInbound(inbound: Inbound, runChat: RunChat) {
   grower.username = username;
   if (opening) grower.conversations.push({ startedAt: now, messages: [], collected: {} });
   const conversation = grower.conversations[grower.conversations.length - 1];
+  if (conversation.humanSteppedAt) return console.log(`ig-inbound: @${username} ignored, a human took over`);
   conversation.messages.push({ role: "user", content: text, at: now });
   growers[contactId] = grower;
   writeJson(conversationsFile, growers);
@@ -261,6 +281,7 @@ export async function receiveInbound(inbound: Inbound, runChat: RunChat) {
     return console.error(`ig-inbound: @${username} Claude failed: ${error instanceof Error ? error.message : error}`);
   }
   if (latestRun.get(contactId) !== run) return;
+  if (turn.humanStepped) return handOverToHuman(contactId, username);
   const latest = loadGrowers();
   const answeredAt = new Date().toISOString();
   const latestConversations = latest[contactId]?.conversations ?? grower.conversations;

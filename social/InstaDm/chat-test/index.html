@@ -2202,6 +2202,27 @@ document.getElementById("showProblems").addEventListener("click", () => {
   renderProblems();
 });
 
+// Like chat apps: time today, "Yesterday", weekday this week, else the date.
+function chatListDate(at) {
+  if (!at) return "";
+  const date = new Date(at);
+  const startOfToday = new Date().setHours(0, 0, 0, 0);
+  const daysAgo = Math.floor((startOfToday - new Date(at).setHours(0, 0, 0, 0)) / 86400000);
+  if (daysAgo <= 0) return date.toLocaleTimeString([], { hour: "numeric", minute: "2-digit" });
+  if (daysAgo === 1) return "Yesterday";
+  if (daysAgo < 7) return date.toLocaleDateString([], { weekday: "short" });
+  return date.toLocaleDateString([], date.getFullYear() === new Date().getFullYear() ? { month: "short", day: "numeric" } : { dateStyle: "medium" });
+}
+
+function formatGap(milliseconds) {
+  const minutes = Math.round(milliseconds / 60000);
+  if (minutes < 60) return `${minutes} min`;
+  const hours = Math.round(minutes / 60);
+  if (hours < 24) return `${hours} h`;
+  const days = Math.round(hours / 24);
+  return `${days} day${days > 1 ? "s" : ""}`;
+}
+
 function formatTime(at) {
   return at ? new Date(at).toLocaleString([], { dateStyle: "medium", timeStyle: "short" }) : "Unknown time";
 }
@@ -2221,11 +2242,11 @@ function renderGrowers() {
     const nameLine = element("div", "grower-name", fullName || (grower.username ? "@" + grower.username : "Contact " + grower.contactId));
     nameLine.prepend(logo);
     name.append(nameLine);
-    name.append(element("div", "muted", formatTime(grower.lastActivity)));
     const badges = element("div");
     badges.style.cssText = "display: flex; gap: 6px";
     if (grower.conversations.some((conversation) => isUnreviewed(grower, conversation))) badges.append(element("span", "badge new", "New"));
-    badges.append(element("span", "badge", String(grower.conversations.length)));
+    badges.style.alignItems = "center";
+    badges.append(element("span", "muted", chatListDate(grower.lastActivity)));
     row.append(name, badges);
     row.addEventListener("click", () => {
       showingProblems = false;
@@ -2281,7 +2302,12 @@ function renderConversations() {
         const bubble = element("div", "bubble " + (message.role === "user" ? "lead" : "bot"));
         bubble.append(element("span", "", part));
         // Farmer times show on hover, or always in red after a pause over 5 min.
-        if (message.role === "user" && message.at) bubble.append(element("span", "muted message-time" + (gap > 5 * 60 * 1000 ? " late" : ""), formatTime(message.at)));
+        if (message.role === "user" && message.at) {
+          const late = gap > 5 * 60 * 1000;
+          const time = element("span", "muted message-time" + (late ? " late" : ""), late ? `${formatGap(gap)} later` : formatTime(message.at));
+          if (late) time.title = formatTime(message.at);
+          bubble.append(time);
+        }
         if (message.role !== "user") {
           const flag = iconButton("⚑", () => flagForm(grower, conversation, part, bubble));
           flag.className = "flag-button";

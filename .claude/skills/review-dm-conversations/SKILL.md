@@ -52,11 +52,16 @@ description: Review Instagram DM conversations between the 40hr Farmer bot and t
 
 ## Final review mode
 - plan.md already has problem.json's planChange applied.
-- Read every block, not only changed ones. Check:
-  - strategy: approach still serves the goals; a better path
-  - math: every formula, variable, number sound and consistent; recompute with variables.json
-  - simplicity: bot text as simple as possible
-- One proposal per improvement worth making; up to 10, biggest impact first.
+- Scope: the changed blocks only. Read the whole plan and conversation to check they fit:
+  - strategy: change fits the approach around it
+  - math: its formulas and numbers agree with the other blocks; recompute with variables.json
+  - language, in the changed text:
+    - same names for the same thing as other blocks
+    - same number format: $12,000, ft², 🍅
+    - native English, to the point; short sentences, everyday words
+    - no dashes, farmer is the hero, no promises, not salesy
+- Issues outside the change → skip; the conversation review flags those.
+- One proposal per mismatch; up to 10, biggest impact first. Zero is fine.
 - issue ≤ 20 words, plain words, concrete: the farmer's number or line that goes wrong. Anchor: "Farmer with 800 ft² hears $22,000, then $20,000 two messages later."
 - proposal ≤ 20 words: the change, no formulas.
 - planChange find copied exactly from plan.md.

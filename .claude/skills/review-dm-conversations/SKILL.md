@@ -24,8 +24,13 @@ description: Review Instagram DM conversations between the 40hr Farmer bot and t
 - Level: strategy (whole approach) · beat (story part) · block (one plan step) · message (one sent message).
 - `[pause]` lines are never sent → ignore.
 - quote: one bot bubble copied exactly (bubbles split on blank lines); empty when about the whole chat.
-- problem ≤ 15 words · fix ≤ 20 words, names block number · value ≤ 15 words, what it improves.
+- Write problem, fix, value per the section below.
 - after: the excerpt (4 bubbles before the quote, 1 after) rewritten as the farmer would live it with the fix. Same farmer, same facts. One item per bubble.
+
+## Problem, proposal, value
+- problem ≤ 15 words: what goes wrong for the farmer or for us.
+- fix (proposal) ≤ 20 words: the change, names the block number.
+- value ≤ 15 words: what the fix improves.
 
 ## Plan change mode
 - Smallest exact edits that apply the accepted fix; nothing beyond it.

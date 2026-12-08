@@ -28,6 +28,9 @@ description: Review Instagram DM conversations between the 40hr Farmer bot and t
 - Write problem, fix, value per the section below.
 - after: the excerpt (4 bubbles before the quote, 1 after) rewritten as the farmer would live it with the fix. Same farmer, same facts. One item per bubble.
 
+## Bot copy (after chats, plan edits)
+- Number the farmer should remember → 🍅 right after the sentence. Anchor: "you could go from $4,000 to $12,000 in tomato sales 🍅"
+
 ## Problem, proposal, value
 - problem ≤ 15 words: what goes wrong for the farmer or for us.
 - fix (proposal) ≤ 20 words: the change, names the block number.

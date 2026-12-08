@@ -33,7 +33,7 @@ description: Review Instagram DM conversations between the 40hr Farmer bot and t
 
 ## Problem, proposal, value
 - problem ≤ 15 words: what goes wrong for the farmer or for us.
-- fix (proposal) ≤ 20 words: the change, names the block number.
+- fix (proposal) ≤ 20 words: the change, in plain words. No block numbers; the plan change shows where.
 - value ≤ 15 words: what the fix improves.
 
 ## After mode
@@ -43,6 +43,8 @@ description: Review Instagram DM conversations between the 40hr Farmer bot and t
 
 ## Plan change mode
 - Smallest exact edits that apply the accepted fix; nothing beyond it.
+- Target = problem.json's after chat: the edited blocks must make the bot say exactly that, at that point.
+- Compare with the current blocks line by line: lines the after chat drops → remove; new lines → add.
 - find = text copied exactly from that block's prompt; empty = append.
 
 ## Insights mode

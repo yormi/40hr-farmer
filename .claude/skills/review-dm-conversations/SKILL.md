@@ -40,6 +40,7 @@ description: Review Instagram DM conversations between the 40hr Farmer bot and t
 - Problem, proposal or value was rewritten → match the chat to it.
 - conversation.md bubbles are numbered. bubble: number of the bot bubble the problem is about now; keep problem.json's if still right.
 - after: bubbles bubble−4 to bubble+1, rewritten with the fix. Same window as Before, nothing else.
+- planChange in problem.json → after = exactly what the bot says with those edits applied.
 
 ## Plan change mode
 - Smallest exact edits that apply the accepted fix; nothing beyond it.

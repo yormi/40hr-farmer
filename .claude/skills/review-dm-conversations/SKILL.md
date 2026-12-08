@@ -13,6 +13,7 @@ description: Review Instagram DM conversations between the 40hr Farmer bot and t
 - `flagged.md`: already flagged; never repeat
 - `notes.md` instead of `conversation.md` → insights mode, write `insights.json`
 - `problem.json` only (accepted flag) → plan change mode, write `planChange.json`
+- `problem.json` + `conversation.md` → after mode, write `after.json`
 
 ## Goals, in order
 1. Value: real value for the farmer. Numbers make sense, help fits their farm, nothing confusing or wrong.
@@ -32,6 +33,11 @@ description: Review Instagram DM conversations between the 40hr Farmer bot and t
 - fix (proposal) ≤ 20 words: the change, names the block number.
 - value ≤ 15 words: what the fix improves.
 
+## After mode
+- Problem, proposal or value was rewritten → match the chat to it.
+- quote: the bot bubble this problem is about now; keep the old one if still right.
+- after: as in review, around that quote.
+
 ## Plan change mode
 - Smallest exact edits that apply the accepted fix; nothing beyond it.
 - find = text copied exactly from that block's prompt; empty = append.
@@ -46,5 +52,6 @@ description: Review Instagram DM conversations between the 40hr Farmer bot and t
   "after": [{"role": "bot", "text": ""}, {"role": "farmer", "text": ""}]}]}
 ```
 `planChange.json`: `{"planChange": [{"block": 1, "find": "", "replace": ""}]}`
+`after.json`: `{"quote": "", "after": [{"role": "bot", "text": ""}]}`
 `insights.json`: `{"insights": [{"goal": "value", "problem": "", "fix": "", "value": ""}]}`
 - Write only that file. No chat reply needed.

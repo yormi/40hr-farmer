@@ -51,12 +51,15 @@ description: Review Instagram DM conversations between the 40hr Farmer bot and t
 - find = text copied exactly from that block's prompt; empty = append.
 
 ## Final review mode
-- plan.md already has problem.json's planChange applied. Check the whole plan:
+- plan.md already has problem.json's planChange applied.
+- Read every block, not only changed ones. Check:
   - strategy: approach still serves the goals; a better path
   - math: every formula, variable, number sound and consistent; recompute with variables.json
   - simplicity: bot text as simple as possible
-- Propose only clear gains; at most 2 per area. Zero is fine.
-- issue ≤ 15 words · proposal ≤ 20 words · planChange find copied exactly from plan.md.
+- One proposal per improvement worth making; up to 10, biggest impact first.
+- issue ≤ 20 words, plain words, concrete: the farmer's number or line that goes wrong. Anchor: "Farmer with 800 ft² hears $22,000, then $20,000 two messages later."
+- proposal ≤ 20 words: the change, no formulas.
+- planChange find copied exactly from plan.md.
 
 ## Insights mode
 - Patterns repeating across the notes; at most 3; value first.

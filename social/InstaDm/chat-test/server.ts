@@ -7,7 +7,7 @@ import { createServer } from "node:http";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { z } from "zod";
-import { isAuthorized, listConversations, loadConfig, loadFeedback, receiveInbound, saveConfig, saveFeedback } from "./manychat.ts";
+import { isAuthorized, listConversations, loadConfig, loadDraft, loadFeedback, publishDraft, receiveInbound, saveDraft, saveFeedback } from "./manychat.ts";
 
 const PORT = 8791;
 const CHAT_MODEL = "claude-sonnet-5-5";
@@ -240,6 +240,10 @@ createServer(async (request, response) => {
   if (request.method === "GET" && request.url === "/version") return sendJson(200, { version });
   if (request.method === "GET" && request.url === "/conversations") return sendJson(200, await listConversations());
   if (request.method === "GET" && request.url === "/feedback") return sendJson(200, loadFeedback());
+  if (request.method === "GET" && request.url === "/draft") {
+    const draft = loadDraft();
+    return draft ? sendJson(200, draft) : sendJson(404, { error: "No config" });
+  }
   if (request.method === "GET" && request.url === "/config") {
     const config = loadConfig();
     return config ? sendJson(200, config) : sendJson(404, { error: "No config" });
@@ -253,7 +257,8 @@ createServer(async (request, response) => {
     let body = "";
     for await (const chunk of request) body += chunk;
     const data = JSON.parse(body);
-    if (request.url === "/config") return sendJson(200, saveConfig(data) ?? { saved: true });
+    if (request.url === "/draft") return sendJson(200, saveDraft(data) ?? { saved: true });
+    if (request.url === "/publish") return sendJson(200, publishDraft() ?? { published: true });
     if (request.url === "/feedback") return sendJson(200, saveFeedback(data) ?? { saved: true });
     if (request.url === "/images") return sendJson(200, saveImage(data.data));
     if (request.url === "/review") return sendJson(200, await reviewPrompt(data.prompt, data.history));

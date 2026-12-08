@@ -48,7 +48,23 @@ export function loadConfig() {
   return readJson<Config | null>(configFile, null);
 }
 
-// Plan history: the config before a save, kept at most every 10 min (autosave fires per keystroke).
+// Draft: what the editor and DM review edit; the live bot reads config.json, updated on publish.
+const draftFile = path.join(dataDirectory, "draft.json");
+
+export function loadDraft() {
+  return readJson<Config | null>(draftFile, null) ?? loadConfig();
+}
+
+export function saveDraft(config: Config) {
+  writeJson(draftFile, config);
+}
+
+export function publishDraft() {
+  const draft = loadDraft();
+  if (draft) saveConfig(draft);
+}
+
+// Plan history: the live config before a publish, kept at most every 10 min.
 const planHistoryDirectory = path.join(dataDirectory, "plan-history");
 const planHistoryGapMs = 10 * 60 * 1000;
 

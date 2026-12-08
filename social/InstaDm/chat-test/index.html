@@ -218,6 +218,7 @@
         <button class="secondary icon" id="showConversations" title="Conversations" aria-label="Conversations"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></button>
         <span class="save-status" id="testOnInstagramStatus" aria-live="polite"></span>
         <span class="save-status" id="saveStatus" aria-live="polite"></span>
+        <button id="publish" title="Copy the draft to the live bot" hidden>Publish</button>
       </div>
     </div>
     <div class="graph" id="graph"></div>
@@ -428,8 +429,9 @@ function scheduleServerSave() {
   serverSaveTimer = setTimeout(async () => {
     try {
       const config = { plan, tone, instructions, story, notes };
-      const { ok } = await post("/config", config);
+      const { ok } = await post("/draft", config);
       if (ok) lastServerConfig = JSON.stringify(config);
+      if (ok) refreshPublish();
       setSaveStatus(ok ? "Saved" : "Save failed", !ok);
     } catch {
       setSaveStatus("Save failed", true);
@@ -2117,7 +2119,20 @@ function applyServerConfig(config) {
   instructionsInput.value = instructions;
 }
 
-fetch("/config").then(async (response) => {
+// Draft vs live: Publish shows while the draft differs from what the bot uses.
+const publishButton = document.getElementById("publish");
+async function refreshPublish() {
+  const live = await (await fetch("/config", { cache: "no-store" })).text();
+  publishButton.hidden = JSON.stringify(JSON.parse(live)) === lastServerConfig;
+}
+publishButton.addEventListener("click", async () => {
+  publishButton.disabled = true;
+  await post("/publish", {});
+  publishButton.disabled = false;
+  refreshPublish();
+});
+
+fetch("/draft").then(async (response) => {
   if (response.ok) applyServerConfig(await response.json());
   if (response.ok || response.status === 404) {
     serverPlanLoaded = true;
@@ -2129,6 +2144,7 @@ fetch("/config").then(async (response) => {
   restoreHistory();
   selectBlock(Math.min(selectedIndex, plan.length - 1));
   restart();
+  refreshPublish();
 });
 
 const conversationsView = document.getElementById("conversationsView");
@@ -2351,7 +2367,8 @@ setInterval(async () => {
     if (version !== loadedVersion) location.reload();
     // Pull plan changes made elsewhere, unless this tab has unsaved edits or a field is being typed in.
     if (!serverPlanLoaded || isTextField(document.activeElement)) return;
-    const config = await (await fetch("/config", { cache: "no-store" })).json();
+    refreshPublish();
+    const config = await (await fetch("/draft", { cache: "no-store" })).json();
     if (JSON.stringify(config) === lastServerConfig || saveStatus.textContent === "Saving…") return;
     applyServerConfig(config);
     committedState = currentState();

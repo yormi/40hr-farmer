@@ -1,4 +1,4 @@
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, statSync, writeFileSync } from "node:fs";
 import type { IncomingHttpHeaders } from "node:http";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -48,7 +48,20 @@ export function loadConfig() {
   return readJson<Config | null>(configFile, null);
 }
 
+// Plan history: the config before a save, kept at most every 10 min (autosave fires per keystroke).
+const planHistoryDirectory = path.join(dataDirectory, "plan-history");
+const planHistoryGapMs = 10 * 60 * 1000;
+
+function snapshotPlan() {
+  if (!existsSync(configFile)) return;
+  mkdirSync(planHistoryDirectory, { recursive: true });
+  const newest = readdirSync(planHistoryDirectory).sort().at(-1);
+  if (newest && Date.now() - statSync(path.join(planHistoryDirectory, newest)).mtimeMs < planHistoryGapMs) return;
+  copyFileSync(configFile, path.join(planHistoryDirectory, `${new Date().toISOString().replace(/[:.]/g, "-")}.json`));
+}
+
 export function saveConfig(config: Config) {
+  snapshotPlan();
   writeJson(configFile, config);
 }
 

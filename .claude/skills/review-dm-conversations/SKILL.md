@@ -75,3 +75,6 @@ description: Review Instagram DM conversations between the 40hr Farmer bot and t
 `review.json`: `{"proposals": [{"area": "math", "issue": "", "proposal": "", "planChange": [{"block": 1, "find": "", "replace": ""}]}]}`
 `insights.json`: `{"insights": [{"goal": "value", "problem": "", "fix": "", "value": ""}]}`
 - Write only that file. No chat reply needed.
+
+## Files
+- lessons.md: read before starting

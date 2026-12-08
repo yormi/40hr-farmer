@@ -1,16 +1,18 @@
 ---
 name: review-dm-conversations
-description: Review Instagram DM conversations between the 40hr Farmer bot and tomato growers; flag what is suboptimal, show the fixed chat and the plan edit. Use when the skills app runs a DM review on a work folder, or when asked to review DM conversations for problems.
+description: Review Instagram DM conversations between the 40hr Farmer bot and tomato growers; flag what is suboptimal, show the fixed chat, then write the plan edit once a flag is accepted. Use when the skills app runs a DM review on a work folder, or when asked to review DM conversations for problems.
 ---
 ## Success
 - Each flag names one real problem a fix would remove, with the chat the farmer would get after it and the exact plan edit.
-- Guillaume marks it fixed or rejects it in seconds; no padding flags.
+- Guillaume accepts or rejects each flag in seconds; no padding flags.
+- Accepted flag → plan edit that does exactly the fix.
 
 ## Inputs (work folder)
 - `plan.md`: story beats + numbered plan blocks
 - `conversation.md`: one conversation, `Farmer:` / `Bot:` lines → write `findings.json`
 - `flagged.md`: already flagged; never repeat
 - `notes.md` instead of `conversation.md` → insights mode, write `insights.json`
+- `problem.json` only (accepted flag) → plan change mode, write `planChange.json`
 
 ## Goals, in order
 1. Value: real value for the farmer. Numbers make sense, help fits their farm, nothing confusing or wrong.
@@ -24,7 +26,10 @@ description: Review Instagram DM conversations between the 40hr Farmer bot and t
 - quote: one bot bubble copied exactly (bubbles split on blank lines); empty when about the whole chat.
 - problem ≤ 15 words · fix ≤ 20 words, names block number · value ≤ 15 words, what it improves.
 - after: the excerpt (4 bubbles before the quote, 1 after) rewritten as the farmer would live it with the fix. Same farmer, same facts. One item per bubble.
-- planChange: smallest exact edits. find = text copied exactly from that block's prompt; empty = append.
+
+## Plan change mode
+- Smallest exact edits that apply the accepted fix; nothing beyond it.
+- find = text copied exactly from that block's prompt; empty = append.
 
 ## Insights mode
 - Patterns repeating across the notes; at most 3; value first.
@@ -33,8 +38,8 @@ description: Review Instagram DM conversations between the 40hr Farmer bot and t
 `findings.json`:
 ```json
 {"findings": [{"quote": "", "level": "block", "goal": "value", "problem": "", "fix": "", "value": "",
-  "after": [{"role": "bot", "text": ""}, {"role": "farmer", "text": ""}],
-  "planChange": [{"block": 1, "find": "", "replace": ""}]}]}
+  "after": [{"role": "bot", "text": ""}, {"role": "farmer", "text": ""}]}]}
 ```
+`planChange.json`: `{"planChange": [{"block": 1, "find": "", "replace": ""}]}`
 `insights.json`: `{"insights": [{"goal": "value", "problem": "", "fix": "", "value": ""}]}`
 - Write only that file. No chat reply needed.

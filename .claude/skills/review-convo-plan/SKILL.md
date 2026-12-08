@@ -10,9 +10,9 @@ description: Review the Instagram DM conversation plan (ManyChat + Claude funnel
 - Live plan unchanged until Guillaume picks.
 
 ## Load
-- Dump the live plan:
+- Dump the draft plan (`draft.json`; missing → `config.json`):
   ```bash
-  ssh root@172.105.6.173 'cat /opt/ig-dm/data/config.json' | python3 -c "
+  ssh root@172.105.6.173 'cat /opt/ig-dm/data/draft.json 2>/dev/null || cat /opt/ig-dm/data/config.json' | python3 -c "
   import json,sys;c=json.load(sys.stdin);ids={b['id']:i+1 for i,b in enumerate(c['plan'])}
   print('INSTRUCTIONS:',c['instructions']);print('TONE:',c['tone'])
   for i,b in enumerate(c['plan'],1):
@@ -54,8 +54,9 @@ description: Review the Instagram DM conversation plan (ManyChat + Claude funnel
 - Copy rewrites as drafts → Guillaume approves before any edit.
 
 ## Apply (after approval only)
-- Back up: `ssh root@172.105.6.173 'cp /opt/ig-dm/data/config.json /opt/ig-dm/data/config.before-review.json'`
-- Edit `config.json` on the server with python, keyed by block id.
+- Back up: `ssh root@172.105.6.173 'cp /opt/ig-dm/data/draft.json /opt/ig-dm/data/draft.before-review.json'`
+- Edit `draft.json` on the server with python, keyed by block id. Never `config.json` (live bot).
+- Guillaume tests in the editor → Publish.
 - Tell Guillaume to reload open editor tabs before editing.
 - Replay changed blocks via `POST localhost:8791/chat` with `startId` → check outputs.
 

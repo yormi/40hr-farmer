@@ -9,12 +9,12 @@ description: Review Instagram DM conversations between the 40hr Farmer bot and t
 
 ## Inputs (work folder)
 - `plan.md`: story beats + numbered plan blocks
-- `variables.json` (when present): the farmer's collected + computed values → use them for numbers
+- `variables.json` (when present): farmer's `collected` values + `computed` names → recompute every computed value from collected with plan.md's formulas (planChange applied). Never reuse the chat's numbers.
 - `conversation.md`: one conversation, `Farmer:` / `Bot:` lines → write `findings.json`
 - `flagged.md`: already flagged; never repeat
 - `notes.md` instead of `conversation.md` → insights mode, write `insights.json`
 - `problem.json` only (accepted flag) → plan change mode, write `planChange.json`
-- `problem.json` + `conversation.md` → after mode, write `after.json`
+- `problem.json` + `conversation.md` (+ `plan.md`) → after mode, write `after.json`
 - Task says final review → final review mode, write `review.json`
 
 ## Goals, in order

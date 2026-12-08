@@ -35,8 +35,8 @@ description: Review Instagram DM conversations between the 40hr Farmer bot and t
 
 ## After mode
 - Problem, proposal or value was rewritten → match the chat to it.
-- quote: the bot bubble this problem is about now; keep the old one if still right.
-- after: as in review, around that quote.
+- conversation.md bubbles are numbered. bubble: number of the bot bubble the problem is about now; keep problem.json's if still right.
+- after: bubbles bubble−4 to bubble+1, rewritten with the fix. Same window as Before, nothing else.
 
 ## Plan change mode
 - Smallest exact edits that apply the accepted fix; nothing beyond it.
@@ -52,6 +52,6 @@ description: Review Instagram DM conversations between the 40hr Farmer bot and t
   "after": [{"role": "bot", "text": ""}, {"role": "farmer", "text": ""}]}]}
 ```
 `planChange.json`: `{"planChange": [{"block": 1, "find": "", "replace": ""}]}`
-`after.json`: `{"quote": "", "after": [{"role": "bot", "text": ""}]}`
+`after.json`: `{"bubble": 12, "after": [{"role": "bot", "text": ""}]}`
 `insights.json`: `{"insights": [{"goal": "value", "problem": "", "fix": "", "value": ""}]}`
 - Write only that file. No chat reply needed.

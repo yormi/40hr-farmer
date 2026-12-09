@@ -59,6 +59,3 @@ description: Review the Instagram DM conversation plan (ManyChat + Claude funnel
 - Guillaume tests in the editor → Publish.
 - Tell Guillaume to reload open editor tabs before editing.
 - Replay changed blocks via `POST localhost:8791/chat` with `startId` → check outputs.
-
-## Files
-- lessons.md: read before starting

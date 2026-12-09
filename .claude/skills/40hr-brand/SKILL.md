@@ -15,6 +15,7 @@ Read only the files the task needs.
 - external-links.md: Mefferd book, Orisha course, Drew journal URLs
 - email-sequences.md: multi-email funnel structure
 - visual-design.md: quiet farm journal aesthetic, UX principles
+- copy-doctrine.md: confirmed copy rules (fit framing, inclusive "we", real farmer stories, felt numbers, reader-type sections). Read for any copy.
 
 ## internal/ (never publish verbatim)
 - story-and-origin.md: canonical 2024/2025 timeline, Drew, Gordon
@@ -23,7 +24,6 @@ Read only the files the task needs.
 ## Files
 - examples/: copy Guillaume liked (via /keep)
 - anti-examples/: "never like this"
-- lessons.md: corrections, sorted weekly by the curator
 
 ## Success
 - Draft passes voice-and-values.md red lines (no salesy, preachy, hype).

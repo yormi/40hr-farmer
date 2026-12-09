@@ -1,6 +1,4 @@
-# 40hr-brand lessons
-
-Sorted by the weekly curator. `[from memory.md]` = migrated, not auto-promoted.
+# Copy doctrine (confirmed by Guillaume)
 
 
 ## Brunson-Mefferd conversion style [from memory.md]

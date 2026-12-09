@@ -26,3 +26,6 @@ description: Refine a strategy (diagnosis, guiding policy, coherent actions) wit
 
 ## Files
 - Context: `strategy/strategy.md` (current kernel), `40hr-brand` skill for copy rules.
+
+## Files
+- lessons.md: read before starting

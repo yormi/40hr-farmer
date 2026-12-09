@@ -1,5 +1,5 @@
 ---
-name: rumelt-strategy
+name: strategy
 description: Refine a strategy (diagnosis, guiding policy, coherent actions) with Rumelt's Good Strategy Bad Strategy tests. Use when Guillaume drafts a strategy, prepares a key meeting or partner dinner, or asks to sharpen a diagnosis, policy or action list.
 ---
 

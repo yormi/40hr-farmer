@@ -72,5 +72,39 @@
         "Want to see what that looks like on your farm? Comment PROFIT. I'll send you a few questions in your DMs."
       ]
     }
+  ],
+  "options": [
+    {
+      "name": "1 · Question first",
+      "lines": {
+        "hook": "What would it take to quit your off-farm job? Maybe one greenhouse.",
+        "growers": "Lately, a few growers told me they work off the farm to pay the mortgage. They'd rather be farming full time.",
+        "ghost-house": "Drew, at Ghost House Farm, put his energy into his greenhouse tomatoes. In 2024, he grew two and a half times more than the year before.",
+        "quote": "Here's what that changed for his family, in his words: \"My wife was able to quit her job and join me full-time on the farm.\"",
+        "math": "So what would it take for you? Say your job pays $30,000. One 30 by 96 tomato greenhouse, going from 1.6 to 6 pounds per square foot at $4.50 a pound, adds about $50,000 of profit.",
+        "cta": "Want to see what that looks like on your farm? Comment PROFIT. I'll send you a few questions in your DMs."
+      }
+    },
+    {
+      "name": "2 · Quote first",
+      "lines": {
+        "hook": "\"My wife was able to quit her job and join me full-time on the farm.\" That's Drew, from Ghost House Farm.",
+        "growers": "I hear the opposite a lot. Growers working off the farm to pay the mortgage, wishing they could farm full time.",
+        "ghost-house": "Drew put his energy into one thing: his greenhouse tomatoes. In 2024, he grew two and a half times more than the year before.",
+        "math": "Here's what one 30 by 96 greenhouse can do. Most growers get 1.6 pounds per square foot. Get to 6, sell at $4.50, and that's about $50,000 more profit. More than most off-farm jobs pay.",
+        "cta": "Curious what your greenhouse could do? Comment PROFIT and I'll DM you a few quick questions."
+      }
+    },
+    {
+      "name": "3 · Numbers first",
+      "lines": {
+        "hook": "Your off-farm job pays $30,000 a year. How many greenhouses would it take to replace it?",
+        "growers": "A few growers asked me this lately. They work off the farm for the mortgage, and they'd rather be farming.",
+        "ghost-house": "Most growers get 1.6 pounds of tomatoes per square foot. Drew, at Ghost House Farm, got to 4.8.",
+        "quote": "In his words: \"My wife was able to quit her job and join me full-time on the farm.\"",
+        "math": "At 6 pounds and $4.50 a pound, one 30 by 96 greenhouse adds about $50,000 of profit. For many growers, one house is enough.",
+        "cta": "Want to run the numbers for your farm? Comment PROFIT. I'll send you a few questions in your DMs."
+      }
+    }
   ]
 }

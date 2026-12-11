@@ -12,11 +12,15 @@ description: Write teleprompter text for an Instagram post from an approved outl
 ## Steps
 1. List outlines in `social/content/outlines/` → ask which one, if several.
 2. Write 3 full scripts, each a different angle → `social/content/scripts/drafts/<slug>.json` (`options`).
-3. Guillaume picks one in the Scripting app (localhost:8790/script) → refine paragraph by paragraph via chat or typed edits.
-4. Check each line: useful or interesting to a grower? Neither → cut or rewrite. Length doesn't matter. Spoken rhythm.
-5. Polish: Guillaume edits the full script → revise until he approves.
-6. Create Google Doc in Drive "Scripts", titled with the outline slug.
-7. Move outline file to `outlines/scripted/`.
+3. Run in the Scripting app (localhost:8790/script), 4 steps:
+   1. Pick a first draft
+   2. Edit: point at a paragraph → chat, or double-click to edit
+   3. Check flow: diffs for flow, missing context, useful or interesting lines; split into posts if too complicated
+   4. Sharpen: Hemingway-style diffs
+   - every diff: accept, edit or reject
+4. Guillaume approves the full script.
+5. Create Google Doc in Drive "Scripts", titled with the outline slug.
+6. Move outline file to `outlines/scripted/`.
 
 ## Rules
 - Load `40hr-brand` before writing.

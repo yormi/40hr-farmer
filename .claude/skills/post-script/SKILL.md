@@ -17,7 +17,7 @@ description: Write teleprompter text for an Instagram post from an approved outl
    2. Edit: point at a paragraph → chat, or double-click to edit
    3. Check flow: diffs for flow, missing context, useful or interesting lines; split into posts if too complicated
    4. Sharpen: Hemingway-style diffs
-   5. On-screen hook: 3 options under 8 words → pick or write own
+   5. On-screen hook: 3 options, 3 to 6 words → pick or write own
    - every diff: accept, edit or reject
 4. Guillaume approves the full script.
 5. Create Google Doc in Drive "Scripts", titled with the outline slug; on-screen hook on top.

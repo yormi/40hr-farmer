@@ -29,7 +29,7 @@ The app holds no rules; it runs these.
 
 ### On-screen hook
 
-- 3 options, under 8 words each.
+- 3 options, 3 to 6 words each.
 
 - Plain words; makes a tomato grower stop scrolling.
 

@@ -128,14 +128,7 @@
   "step": 5,
   "reviewed": "sharpen",
   "hook_options": [
-    "Off-farm job paying the mortgage?",
-    "Still working off-farm for the mortgage?",
-    "Mortgage keeping you off the farm?",
-    "Working off-farm for the mortgage?",
-    "Tomato greenhouse vs off-farm job",
-    "How his wife quit her job",
-    "One greenhouse versus your off-farm job",
-    "Greenhouse tomatoes replaced her off-farm job"
+    "Working off-farm for the mortgage?"
   ],
-  "screen_hook": "Working off-farm for the mortgage?"
+  "screen_hook": "working an off-farm job to pay the mortgage"
 }

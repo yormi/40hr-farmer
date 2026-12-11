@@ -75,3 +75,7 @@
     - Marketing easier
         - Fidelity - habit
         - Logistical simplicity
+
+- 2026-12-11 · Profit per hour, not profit per year. Use past data for this post.
+
+- 2026-12-07 · Use tomatoes to work less. Free bandwidth to nail your next crop.

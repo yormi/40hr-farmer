@@ -79,3 +79,10 @@
 - 2026-12-11 · Profit per hour, not profit per year. Use past data for this post.
 
 - 2026-12-07 · Use tomatoes to work less. Free bandwidth to nail your next crop.
+
+- 2026-12-11 · Buy back your time: what your off-farm job must pay per hour to be worth keeping
+    - Same time on greenhouse tomatoes: extra ~216 h/season per 30x96 house (6 beds × +1 h/week × 36 weeks)
+    - Extra profit per house (heat +$5k, owner labor not counted): $2/lb → ~$19.5k · $4.50/lb → ~$50k · $7/lb → ~$80k
+    - Per extra hour: ~$90 · ~$230 · ~$370 vs ~$30/h off-farm job
+    - Reframe: that farm $/h is the bar an off-farm job has to beat
+    - Pairs with "Profit per hour, not profit per year"

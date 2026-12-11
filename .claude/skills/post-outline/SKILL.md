@@ -23,14 +23,14 @@ description: Turn one idea from the PROFIT post idea bank into an Instagram post
 7. Run checks:
    - generic advice → push toward his numbers, mistakes, contrarian take
    - two messages → split or cut one
-8. Get approval: pick a hook, or "sharper" / "more personal" → revise.
+8. Get approval, or "sharper" / "more personal" → revise.
 9. Save outline file → remove idea from `bank.md`.
 
 ## Outline shape
 - **Idea:** bank entry, verbatim
 - **Format:** how-to · story · three reasons why · myth vs truth · numbers breakdown · a mistake I made
 - **Value:** what the viewer gets, one line
-- **Hooks:** 2–3 options
+- **Hook direction:** 2–3 rough options; final pick in post-script
 - **Key points:** 3–5 bullets
 - **CTA:** comment PROFIT; wording in `social/content/instagram-post-process.html` (CTA section)
 

@@ -1,0 +1,36 @@
+---
+name: post-outline
+description: Turn one idea from the PROFIT post idea bank into an Instagram post outline. Pulls new ideas from the online Claude Doc into bank.md, recommends 3, outlines the one Guillaume picks. Use when picking the next Instagram post idea or outlining a post.
+---
+
+## Success
+- Online idea bank empty; its ideas sit in `social/content/ideation/bank.md`.
+- Guillaume picked 1 of 3 recommended ideas.
+- Approved outline saved in `social/content/outlines/<slug>.md`; idea gone from `bank.md`.
+
+## Steps
+1. Read guide `topic.index` (Claude Docs tools) → read idea bank doc `PRhcGFvSAzT52ZEUd76wtB`.
+2. Append each idea to `bank.md` verbatim → delete it from the doc.
+3. Recommend 3 ideas from `bank.md`, ranked:
+   - fits approved lessons (once any exist)
+   - rests on his numbers, mistakes or contrarian take
+   - says one thing
+4. Ask for a 30-second voice memo on the pick: farm moment, surprise, or belief most growers don't share.
+5. Draft the outline (shape below), keeping his words.
+6. Run checks:
+   - generic advice → push toward his numbers, mistakes, contrarian take
+   - two messages → split or cut one
+7. Get approval: pick a hook, or "sharper" / "more personal" → revise.
+8. Save outline file → remove idea from `bank.md`.
+
+## Outline shape
+- **Idea:** bank entry, verbatim
+- **Format:** how-to · story · three reasons why · myth vs truth · numbers breakdown · a mistake I made
+- **Value:** what the viewer gets, one line
+- **Hooks:** 2–3 options
+- **Key points:** 3–5 bullets
+- **CTA:** comment PROFIT; wording in `social/content/instagram-post-process.html` (CTA section)
+
+## Rules
+- Load `40hr-brand` before drafting.
+- Load voice skill if it exists.

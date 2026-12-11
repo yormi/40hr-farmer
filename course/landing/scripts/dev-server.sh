@@ -1,14 +1,14 @@
 #!/usr/bin/env bash
 # Local hot-reload dev server for the 40hr Farmer landing page.
 #
-# Serves landing/ as the document root on http://localhost:8888, with
+# Serves course/landing/ as the document root on http://localhost:8888, with
 # /assets mounted from the repo-root sibling so absolute /assets/ paths
-# in landing/index.html resolve the same way they do on the deployed
-# GitHub Pages site. drew-season/ lives inside landing/ and is served
+# in course/landing/index.html resolve the same way they do on the deployed
+# GitHub Pages site. drew-season/ lives inside course/landing/ and is served
 # natively at /drew-season/.
 #
 # Usage:
-#   ./scripts/dev-server.sh
+#   ./course/landing/scripts/dev-server.sh
 #
 # Stop:
 #   pkill -f live-server
@@ -18,7 +18,7 @@
 set -euo pipefail
 
 PORT=8888
-REPO_ROOT=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)
+REPO_ROOT=$(cd "$(dirname "${BASH_SOURCE[0]}")/../../.." && pwd)
 
 # Node 22 is required. live-server's dependency graph doesn't resolve on Node 16.
 eval "$(fnm env)"
@@ -34,8 +34,8 @@ fi
 
 cd "${REPO_ROOT}"
 
-echo "Starting live-server on http://localhost:${PORT} (root: landing/) ..."
-exec npx --yes live-server landing \
+echo "Starting live-server on http://localhost:${PORT} (root: course/landing/) ..."
+exec npx --yes live-server course/landing \
   --port="${PORT}" \
   --no-browser \
   --quiet \

@@ -7,7 +7,7 @@ Quebec Consumer Protection Act fit, the negligence carve-out, and GFM
 coverage before use.
 
 This text is what the "terms and conditions" modal on the landing page
-shows. Keep the two in sync (`landing/index.html`, `#terms-modal`).
+shows. Keep the two in sync (`course/landing/index.html`, `#terms-modal`).
 
 ## Disclaimer text
 

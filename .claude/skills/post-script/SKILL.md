@@ -28,3 +28,6 @@ description: Write teleprompter text for an Instagram post from an approved outl
 - Load voice skill if it exists.
 - Plain text only: no headers, no stage directions; teleprompter reads it straight.
 - Each correction from Guillaume → append to `~/Documents/Random_Projects/claude-skills/_system/inbox.md`: `- [skill: post-script] [scope: <task>] <lesson>. Evidence: "<his words>"`. Weekly curator turns them into proposals → `/review-skills`.
+
+## Files
+- `reference/steps.md`: writing rules for each app step (single source; the app holds none)

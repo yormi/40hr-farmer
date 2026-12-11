@@ -1,0 +1,23 @@
+{
+  "pushedAt": "2026-05-15T17:03:05Z",
+  "audienceAId": "41f0d83d-aafc-4919-a83f-cb6e165739fd",
+  "audienceBId": "a70554d7-dd00-40f5-bce2-3dfa05bab942",
+  "audienceAName": "SPEAR Wave 1 \u2014 A (Mechanism)",
+  "audienceBName": "SPEAR Wave 1 \u2014 B (Flip)",
+  "split": {
+    "a": 426,
+    "b": 426
+  },
+  "results": {
+    "a": {
+      "ok": 426,
+      "fail": 0,
+      "failures": []
+    },
+    "b": {
+      "ok": 426,
+      "fail": 0,
+      "failures": []
+    }
+  }
+}

@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
-# Build the public site into _site/: landing/ (minus docs/) + only the assets its HTML links to.
+# Build the public site into _site/: course/landing/ (minus docs/, scripts/) + only the assets its HTML links to.
 set -euo pipefail
-cd "$(dirname "$0")/.."
+cd "$(dirname "$0")/../../.."
 rm -rf _site && mkdir _site
-cp -r landing/. _site/ && rm -rf _site/docs
+cp -r course/landing/. _site/ && rm -rf _site/docs _site/scripts
 grep -rhoE "/assets/[^\"')? ]+" --include='*.html' _site | sort -u | while read -r url; do
   path="$(python3 -c 'import sys, urllib.parse; print(urllib.parse.unquote(sys.argv[1]))' "${url#/}")"
   [[ -f "$path" ]] || { echo "missing: $path" >&2; continue; }

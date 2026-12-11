@@ -31,7 +31,7 @@ Always read for program context and vocabulary:
 Then only files matching this partner:
 - `.claude/skills/40hr-brand/internal/story-and-origin.md` if they appear (archival 2024/2025 consulting facts).
 - `.claude/skills/40hr-brand/internal/` partner notes, e.g. `gordon-raw-notes.md` (Ten Mothers Farm), `drew-raw-notes.md` and `drew-video-transcript.md` (Ghost House Farm).
-- `landing/docs/sources/` quote files only if they are this partner; background facts only.
+- `course/landing/docs/sources/` quote files only if they are this partner; background facts only.
 - `assets/clients/<slug>/` is photography; use only to confirm a name.
 
 Most current partners have no local folder; rely on connected sources. Skip unless the person is clearly named: `Market Study/Business Side Interest.md`, `instagram-scrape/` (audience comments, not the partner's Instagram).

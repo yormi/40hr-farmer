@@ -11,8 +11,8 @@ CASL violation. This script closes the loop.
 Runs every 20 minutes via `.github/workflows/sync-unsubscribes.yml`. Also
 runnable locally:
 
-  python scripts/sync-postmark-unsubscribes-to-hubspot.py            # dry run
-  python scripts/sync-postmark-unsubscribes-to-hubspot.py --push     # actually sync
+  python course/email/scripts/sync-postmark-unsubscribes-to-hubspot.py            # dry run
+  python course/email/scripts/sync-postmark-unsubscribes-to-hubspot.py --push     # actually sync
 
 Auth: reads POSTMARK_SERVER_TOKEN / HUBSPOT_API_KEY from env vars first
 (GitHub Actions path), then from .secrets/*.env files (local path).
@@ -32,7 +32,7 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
-REPO_ROOT = Path(__file__).resolve().parent.parent
+REPO_ROOT = Path(__file__).resolve().parents[3]
 POSTMARK_SECRETS_PATH = REPO_ROOT / ".secrets" / "postmark.env"
 HUBSPOT_SECRETS_PATH = REPO_ROOT / ".secrets" / "hubspot.env"
 SYNC_LOG_PATH = REPO_ROOT / ".cache" / "postmark-hubspot-unsub-sync.log.json"

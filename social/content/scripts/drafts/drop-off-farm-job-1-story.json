@@ -128,9 +128,8 @@
   "step": 5,
   "reviewed": "sharpen",
   "hook_options": [
-    "Still working off the farm?",
+    "Working off-farm to pay the mortgage?",
     "How his wife quit her job",
-    "Your mortgage, paid by tomatoes",
     "Working off-farm for the mortgage?"
   ],
   "screen_hook": "Working off-farm to pay the mortgage?"

@@ -1,6 +1,6 @@
 ---
 name: 40hr-brand
-description: Orisha + 40hr Farmer brand foundations (purpose, positioning, products, ideal farmer, voice, visuals, story). Load before writing any copy, pitch, email, script, social post or design for Orisha or the 40hr Farmer.
+description: Orisha + 40hr Farmer brand foundations (purpose, positioning, products, ideal farmer, voice, visuals, story). Load whenever the work touches farmers or customers: writing, planning or ideating content, copy, pitches, emails, scripts, social posts, design, customer experience or customer journey.
 ---
 Read only the files the task needs.
 

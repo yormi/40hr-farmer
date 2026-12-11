@@ -1,0 +1,69 @@
+{
+  "title": "Drop your off-farm job · 1 · Story reel",
+  "outline": "social/content/outlines/drop-off-farm-job-1-story.md",
+  "sections": [
+    {
+      "id": "hook",
+      "name": "Hook",
+      "picked": 0,
+      "versions": [
+        "What would it take to quit your off-farm job? Maybe one greenhouse.",
+        "Lately, a few growers told me the same thing: they'd rather be farming.",
+        "Drew's wife was able to quit her job. Here's what changed."
+      ]
+    },
+    {
+      "id": "growers",
+      "name": "1 · Growers",
+      "picked": 1,
+      "versions": [
+        "They work off the farm to pay the mortgage. They'd rather be farming.",
+        "A few growers told me they took an off-farm job for the mortgage. Not by choice.",
+        "The mortgage needs paying, so they work off the farm. Their heart's on the farm."
+      ]
+    },
+    {
+      "id": "ghost-house",
+      "name": "2 · Ghost House",
+      "picked": 1,
+      "versions": [
+        "At Ghost House Farm, a lot of their growth came from the greenhouse. Tomatoes hit 2,000 pounds in 2024.",
+        "Ghost House Farm grew two and a half times more tomatoes in 2024 than the year before.",
+        "Drew at Ghost House Farm focused on his greenhouse tomatoes. In 2024, he harvested two and a half times more."
+      ]
+    },
+    {
+      "id": "quote",
+      "name": "3 · Quote",
+      "picked": 2,
+      "versions": [
+        "Drew: \"My wife was able to quit her job and join me full-time on the farm.\"",
+        "And Drew told me: \"My wife was able to quit her job and join me full-time on the farm.\"",
+        "Then Drew shared this: \"My wife was able to quit her job and join me full-time on the farm.\""
+      ]
+    },
+    {
+      "id": "math",
+      "name": "4 · Math",
+      "picked": null,
+      "versions": [
+        "Here's a way to think about it. One 30 by 96 greenhouse, from 1.6 to 6 pounds per square foot, at $4.50 a pound. About $50,000 more profit.",
+        "One greenhouse. Most growers get 1.6 pounds per square foot. Get to 6, sell at $4.50, and that's about $50,000 more a year.",
+        "Picture one 30 by 96 tomato house. From 1.6 to 6 pounds per square foot at $4.50 a pound: about $50,000 more profit. More than many off-farm jobs pay.",
+        "Say your off-farm job pays $30,000 a year. One 30 by 96 tomato greenhouse, pushed for yield, can replace that.",
+        "Your job pays $30,000? One 30 by 96 greenhouse of tomatoes, grown for top yield, can probably replace it.",
+        "If you need $30,000 a year, you don't need more land. You need one 30 by 96 tomato greenhouse, focused on yield."
+      ]
+    },
+    {
+      "id": "cta",
+      "name": "CTA",
+      "picked": 0,
+      "versions": [
+        "Want to see what the numbers look like on your farm? Comment PROFIT. I'll send you a few questions in your DMs.",
+        "Curious what this looks like for your farm? Comment PROFIT and I'll DM you a few quick questions.",
+        "Comment PROFIT. I'll send you a few questions to sharpen your own numbers."
+      ]
+    }
+  ]
+}

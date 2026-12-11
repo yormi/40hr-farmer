@@ -125,10 +125,10 @@
   ],
   "proposals": [],
   "chosen": 0,
-  "step": 5,
+  "step": 2,
   "reviewed": "sharpen",
   "hook_options": [
     "Working off-farm for the mortgage?"
   ],
-  "screen_hook": "working an off-farm job to pay the mortgage"
+  "screen_hook": "Working off-farm to pay the mortgage?"
 }

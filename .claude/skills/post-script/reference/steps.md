@@ -31,9 +31,23 @@ The app holds no rules; it runs these.
 
 - 3 options, 3 to 6 words each.
 
-- Plain words; makes a tomato grower stop scrolling.
+- Filters, not just attracts: pulls in greenhouse tomato growers, quietly loses everyone else.
 
-- Matches what is said in the script.
+- Speaks to one grower: they recognize their own situation.
+
+- Opens a gap or tension the video answers; never gives the answer.
+
+- Grower's words ("off-farm job", "mortgage"), not ours.
+
+- Hints at a payoff worth watching to the end.
+
+- Adds to the first spoken line; never repeats it word for word.
+
+- Matches the first frame; together they tell one story.
+
+- Stands alone: makes sense without caption or context.
+
+- Honest: the video pays off the promise.
 
 - No hashtags, no emoji.
 

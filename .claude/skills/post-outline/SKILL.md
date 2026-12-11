@@ -16,12 +16,15 @@ description: Turn one idea from the PROFIT post idea bank into an Instagram post
    - rests on his numbers, mistakes or contrarian take
    - says one thing
 4. Ask for a 30-second voice memo on the pick: farm moment, surprise, or belief most growers don't share.
-5. Draft the outline (shape below), keeping his words.
-6. Run checks:
+   - never skip, even if the pick has detail
+5. Ask refining questions, one at a time, until value, format and proof are clear → then draft.
+   - numbers → whose real results back them
+6. Draft the outline (shape below), keeping his words.
+7. Run checks:
    - generic advice → push toward his numbers, mistakes, contrarian take
    - two messages → split or cut one
-7. Get approval: pick a hook, or "sharper" / "more personal" → revise.
-8. Save outline file → remove idea from `bank.md`.
+8. Get approval: pick a hook, or "sharper" / "more personal" → revise.
+9. Save outline file → remove idea from `bank.md`.
 
 ## Outline shape
 - **Idea:** bank entry, verbatim

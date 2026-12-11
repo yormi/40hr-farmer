@@ -123,29 +123,27 @@
   "proposals": [
     {
       "section": "growers",
-      "after": "Lately, a few growers told me they work off the farm to pay the mortgage. They'd rather farm full time.",
-      "why": "Plainer verb, one word shorter",
-      "before": "Lately, a few growers told me they work off the farm to pay the mortgage. They'd rather be farming full time."
+      "after": "Lots of growers I talk to work off the farm to pay the mortgage. They'd rather farm full time.",
+      "why": "Plainer words, fewer syllables",
+      "kind": "sharpen",
+      "before": "A lot of growers I talk to work off the farm to pay the mortgage. They'd rather be farming full time."
     },
     {
       "section": "ghost-house",
-      "after": "Drew, at Ghost House Farm, focused on his greenhouse tomatoes. In 2024, he grew two and a half times more than the year before.",
-      "why": "Focused beats put his energy into",
-      "before": "Drew, at Ghost House Farm, put his energy into his greenhouse tomatoes. In 2024, he grew two and a half times more than the year before."
+      "after": "But I've seen it go the other way too. Drew runs Ghost House Farm. He focused on his greenhouse tomatoes. In 2024, he grew two and a half times more than the year before.",
+      "why": "Split long sentence, drop comma aside",
+      "kind": "sharpen",
+      "before": "But I've seen it go the other way too. Drew, at Ghost House Farm, focused on his greenhouse tomatoes. In 2024, he grew two and a half times more than the year before."
     },
     {
       "section": "math",
-      "after": "So what would it take for you? Say your job pays $30,000. Take one 30 by 96 tomato greenhouse. Go from 1.6 to 6 pounds per square foot, at $4.50 a pound. That adds about $50,000 of profit.",
-      "why": "Split one long sentence into short ones",
-      "before": "So what would it take for you? Say your job pays $30,000. One 30 by 96 tomato greenhouse, going from 1.6 to 6 pounds per square foot at $4.50 a pound, adds about $50,000 of profit."
-    },
-    {
-      "section": "cta",
-      "after": "Want to see that on your farm? Comment PROFIT. I'll DM you a few questions.",
-      "why": "Cut filler, shorter spoken lines",
-      "before": "Want to see what that looks like on your farm? Comment PROFIT. I'll send you a few questions in your DMs."
+      "after": "Here's how I think about it. Say your off-farm job pays $30,000 a year. One 30 by 96 tomato greenhouse, run for high yields, can bring in that much.",
+      "why": "Cut filler \"So\"",
+      "kind": "sharpen",
+      "before": "So here's how I think about it. Say your off-farm job pays $30,000 a year. One 30 by 96 tomato greenhouse, run for high yields, can bring in that much."
     }
   ],
   "chosen": 0,
-  "step": 3
+  "step": 4,
+  "reviewed": "sharpen"
 }

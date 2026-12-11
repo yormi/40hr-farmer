@@ -31,36 +31,19 @@ The app holds no rules; it runs these.
 
 Top 3 jobs, in order:
 
-1. Tells the viewer if this post is for them.
+1. Tells the viewer if this post is for them: a greenhouse tomato grower recognizes their own situation, in their words.
 
-2. Makes them curious to know more.
+2. Makes them curious: opens a gap the video pays off honestly.
 
-3. Understood at a glance.
+3. Understood at a glance: 3 to 6 words, makes sense on its own.
 
 Also:
 
-- 3 options, 3 to 6 words each.
+- 3 options.
 
-- Filters, not just attracts: pulls in greenhouse tomato growers, quietly loses everyone else.
-
-- Speaks to one grower: they recognize their own situation.
-
-- Opens a gap or tension the video answers; never gives the answer.
-
-- Grower's words ("off-farm job", "mortgage"), not ours.
-
-- Hints at a payoff worth watching to the end.
-
-- Adds to the first spoken line; never repeats it word for word.
-
-- Matches the first frame; together they tell one story.
-
-- Stands alone: makes sense without caption or context.
-
-- Honest: the video pays off the promise.
+- Adds to the first spoken line and first frame; never repeats them.
 
 - No hashtags, no emoji.
-
 
 ### All steps
 

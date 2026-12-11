@@ -39,3 +39,17 @@
   - Track a few leading metrics: hook hold rate (3-sec views), saves + shares per reach, DMs/link clicks per reach
   - Tie it to the funnel: a winner is a post that produces qualified DM conversations or leads, not just likes
   - Review on a fixed cadence (e.g. every 2 weeks) and change one variable per test
+
+# 3. Business improvement ideas
+
+Captured 2026-12-11.
+
+1. **Partner feedback loop**, reviewed weekly.
+2. **Mock-up reviews.**
+3. **Post reviews.**
+4. **Partner satisfaction surveys** (English):
+   - "Overall, how satisfied are you with our partnership?" (0 to 5)
+   - If under 5: "What would it take to get a 5?"
+   - Optional: "Anything else you'd like to tell us?"
+   - Anyone under 5 goes on a call list for a personal follow-up.
+5. **Draft answers to partner question emails**, gathering all the needed information first so replies are complete.

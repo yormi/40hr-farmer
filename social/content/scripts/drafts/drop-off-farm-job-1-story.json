@@ -5,30 +5,32 @@
     {
       "id": "hook",
       "name": "Hook",
-      "picked": 0,
+      "picked": 3,
       "versions": [
         "What would it take to quit your off-farm job? Maybe one greenhouse.",
         "Lately, a few growers told me the same thing: they'd rather be farming.",
-        "Drew's wife was able to quit her job. Here's what changed."
+        "Drew's wife was able to quit her job. Here's what changed.",
+        "Here's something I keep seeing with tomato growers. One greenhouse can be enough to quit an off-farm job."
       ]
     },
     {
       "id": "growers",
       "name": "1 · Growers",
-      "picked": 5,
+      "picked": 6,
       "versions": [
         "They work off the farm to pay the mortgage. They'd rather be farming.",
         "A few growers told me they took an off-farm job for the mortgage. Not by choice.",
         "The mortgage needs paying, so they work off the farm. Their heart's on the farm.",
         "Lately, a few growers told me they work off the farm to pay the mortgage. They'd rather be farming full-time.",
         "A few growers told me they work off the farm to pay the mortgage. They'd rather farm full-time.",
-        "Lately, a few growers told me they work off the farm to pay the mortgage. They'd rather be farming full time."
+        "Lately, a few growers told me they work off the farm to pay the mortgage. They'd rather be farming full time.",
+        "A lot of growers I talk to work off the farm to pay the mortgage. They'd rather be farming full time."
       ]
     },
     {
       "id": "ghost-house",
       "name": "2 · Ghost House",
-      "picked": 6,
+      "picked": 7,
       "versions": [
         "At Ghost House Farm, a lot of their growth came from the greenhouse. Tomatoes hit 2,000 pounds in 2024.",
         "Ghost House Farm grew two and a half times more tomatoes in 2024 than the year before.",
@@ -36,25 +38,27 @@
         "Drew grows tomatoes at Ghost House Farm. In 2024, his greenhouse grew two and a half times more tomatoes than the year before.",
         "Drew, who grows tomatoes at Ghost House Farm, made that jump. He focused on his greenhouse, and in 2024 it grew two and a half times more tomatoes than the year before.",
         "Drew grows tomatoes at Ghost House Farm. He made that jump. He focused on his greenhouse. In 2024, it grew two and a half times more tomatoes than the year before.",
-        "Drew, at Ghost House Farm, put his energy into his greenhouse tomatoes. In 2024, he grew two and a half times more than the year before."
+        "Drew, at Ghost House Farm, put his energy into his greenhouse tomatoes. In 2024, he grew two and a half times more than the year before.",
+        "But I've seen it go the other way too. Drew, at Ghost House Farm, focused on his greenhouse tomatoes. In 2024, he grew two and a half times more than the year before."
       ]
     },
     {
       "id": "quote",
       "name": "3 · Quote",
-      "picked": 3,
+      "picked": 5,
       "versions": [
         "Drew: \"My wife was able to quit her job and join me full-time on the farm.\"",
         "And Drew told me: \"My wife was able to quit her job and join me full-time on the farm.\"",
         "Then Drew shared this: \"My wife was able to quit her job and join me full-time on the farm.\"",
         "Here's what that changed for his family, in his words: \"My wife was able to quit her job and join me full-time on the farm.\"",
-        "Here's what it changed for his family, in his words: \"My wife was able to quit her job and join me full-time on the farm.\""
+        "Here's what it changed for his family, in his words: \"My wife was able to quit her job and join me full-time on the farm.\"",
+        "That was enough for his wife to quit her job and farm with him full time."
       ]
     },
     {
       "id": "math",
       "name": "4 · Math",
-      "picked": 8,
+      "picked": 9,
       "versions": [
         "Here's a way to think about it. One 30 by 96 greenhouse, from 1.6 to 6 pounds per square foot, at $4.50 a pound. About $50,000 more profit.",
         "One greenhouse. Most growers get 1.6 pounds per square foot. Get to 6, sell at $4.50, and that's about $50,000 more a year.",
@@ -64,19 +68,21 @@
         "If you need $30,000 a year, you don't need more land. You need one 30 by 96 tomato greenhouse, focused on yield.",
         "Say your off-farm job pays $30,000 a year. One 30 by 96 tomato greenhouse, run for high yields, can bring in that much.",
         "So what would it take for you? Say your off-farm job pays $30,000 a year. One 30 by 96 tomato greenhouse, run for high yields, can bring in that much.",
-        "So what would it take for you? Say your job pays $30,000. One 30 by 96 tomato greenhouse, going from 1.6 to 6 pounds per square foot at $4.50 a pound, adds about $50,000 of profit."
+        "So what would it take for you? Say your job pays $30,000. One 30 by 96 tomato greenhouse, going from 1.6 to 6 pounds per square foot at $4.50 a pound, adds about $50,000 of profit.",
+        "So here's how I think about it. Say your off-farm job pays $30,000 a year. One 30 by 96 tomato greenhouse, run for high yields, can bring in that much."
       ]
     },
     {
       "id": "cta",
       "name": "CTA",
-      "picked": 3,
+      "picked": 5,
       "versions": [
         "Want to see what the numbers look like on your farm? Comment PROFIT. I'll send you a few questions in your DMs.",
         "Curious what this looks like for your farm? Comment PROFIT and I'll DM you a few quick questions.",
         "Comment PROFIT. I'll send you a few questions to sharpen your own numbers.",
         "Want to see what that looks like on your farm? Comment PROFIT. I'll send you a few questions in your DMs.",
-        "Want to see what that looks like on your farm? Comment PROFIT. I'll DM you a few questions."
+        "Want to see what that looks like on your farm? Comment PROFIT. I'll DM you a few questions.",
+        "Want me to look at what that could be on your farm? Comment PROFIT. I'll DM you a few questions."
       ]
     }
   ],
@@ -140,5 +146,6 @@
       "before": "Want to see what that looks like on your farm? Comment PROFIT. I'll send you a few questions in your DMs."
     }
   ],
-  "chosen": 0
+  "chosen": 0,
+  "step": 1
 }

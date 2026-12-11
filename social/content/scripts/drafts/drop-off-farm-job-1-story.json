@@ -128,12 +128,9 @@
   "step": 5,
   "reviewed": "sharpen",
   "hook_options": [
-    "One greenhouse could replace your off-farm job",
-    "Still working off the farm to pay the mortgage?",
-    "His tomatoes let his wife quit her job",
-    "One greenhouse replaced her off-farm job",
-    "Your off-farm job vs. one greenhouse",
-    "Quit your off-farm job with one greenhouse?"
+    "One greenhouse can replace a job",
+    "His wife quit her job to farm",
+    "Tomatoes instead of an off-farm job"
   ],
   "screen_hook": "Working off the farm to pay the mortgage?"
 }

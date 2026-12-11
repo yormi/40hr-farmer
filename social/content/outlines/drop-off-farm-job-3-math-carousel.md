@@ -1,6 +1,6 @@
 # Drop your off-farm job · 3 · Do-your-own-math carousel
 
-Status: draft, awaiting approval
+Status: parked, carousels not in process yet
 Series: drop your off-farm job (1 story video, 2 price-ladder video, 3 math carousel)
 
 ## Idea

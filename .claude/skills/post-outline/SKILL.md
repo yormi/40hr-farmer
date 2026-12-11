@@ -35,5 +35,12 @@ description: Turn one idea from the PROFIT post idea bank into an Instagram post
 - **CTA:** comment PROFIT; wording in `social/content/instagram-post-process.html` (CTA section)
 
 ## Rules
-- Load `40hr-brand` before drafting.
+- Load `40hr-brand` before drafting; named growers and claims follow its rules.
+- Numbers: co-build with Guillaume, one question at a time; defaults in `reference/numbers.md`.
+- Keep each post simple: one clear reference point that helps the viewer see their own case. Share freely; PROFIT DM is for their exact numbers.
+- One message per post; more → split into a series. Side ideas → `bank.md`.
 - Load voice skill if it exists.
+- Each correction from Guillaume → append to `~/Documents/Random_Projects/claude-skills/_system/inbox.md`: `- [skill: post-outline] [scope: <task>] <lesson>. Evidence: "<his words>"`. Weekly curator turns them into proposals → `/review-skills`.
+
+## Files
+- `reference/numbers.md`: default numbers + proof

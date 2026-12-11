@@ -29,10 +29,10 @@ One greenhouse of tomatoes can be enough to replace an off-farm job.
 2. "After the 2024 season, Allison quit her job to farm full-time."
 
 ## Key points
-1. Many growers took an off-farm job to pay the mortgage; they'd rather farm.
-2. After the 2024 season, Allison quit her job to farm full-time with Drew (Ghost House Farm). Facts only, no cause claimed.
-3. Drew got to 4.8 lb/ft² over a few emails, short season. Typical is 1.6.
-4. One 30 × 96 house at 6 lb/ft² and $4.50/lb: ~$50k extra profit. More than a $30k job.
+1. Lately I talked with a few growers who work an off-farm job to pay the mortgage. They'd rather be farming.
+2. Some growers have made that jump. At Ghost House Farm, a lot of their vegetable revenue growth came from the greenhouse: tomatoes went to ~2,000 lb in 2024, 250% of 2023.
+3. Drew, in his words: "My wife was able to quit her job and join me full-time on the farm."
+4. A way to think about it: one 30 × 96 tomato greenhouse going from 1.6 to 6 lb/ft², at $4.50/lb, is ~$50k more profit. Enough to replace an off-farm job.
 
 ## CTA
-"Want to see if this could work on your farm? Comment PROFIT and I'll send you a few questions in your DMs."
+"Want to see what the numbers look like on your farm? Comment PROFIT. You'll get a few questions in your DMs to sharpen the picture."

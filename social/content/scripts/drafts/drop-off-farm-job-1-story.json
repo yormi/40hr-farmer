@@ -16,7 +16,7 @@
     {
       "id": "growers",
       "name": "1 · Growers",
-      "picked": 6,
+      "picked": 7,
       "versions": [
         "They work off the farm to pay the mortgage. They'd rather be farming.",
         "A few growers told me they took an off-farm job for the mortgage. Not by choice.",
@@ -24,13 +24,14 @@
         "Lately, a few growers told me they work off the farm to pay the mortgage. They'd rather be farming full-time.",
         "A few growers told me they work off the farm to pay the mortgage. They'd rather farm full-time.",
         "Lately, a few growers told me they work off the farm to pay the mortgage. They'd rather be farming full time.",
-        "A lot of growers I talk to work off the farm to pay the mortgage. They'd rather be farming full time."
+        "A lot of growers I talk to work off the farm to pay the mortgage. They'd rather be farming full time.",
+        "Lots of growers I talk to work off the farm to pay the mortgage. They'd rather farm full time."
       ]
     },
     {
       "id": "ghost-house",
       "name": "2 · Ghost House",
-      "picked": 7,
+      "picked": 8,
       "versions": [
         "At Ghost House Farm, a lot of their growth came from the greenhouse. Tomatoes hit 2,000 pounds in 2024.",
         "Ghost House Farm grew two and a half times more tomatoes in 2024 than the year before.",
@@ -39,7 +40,8 @@
         "Drew, who grows tomatoes at Ghost House Farm, made that jump. He focused on his greenhouse, and in 2024 it grew two and a half times more tomatoes than the year before.",
         "Drew grows tomatoes at Ghost House Farm. He made that jump. He focused on his greenhouse. In 2024, it grew two and a half times more tomatoes than the year before.",
         "Drew, at Ghost House Farm, put his energy into his greenhouse tomatoes. In 2024, he grew two and a half times more than the year before.",
-        "But I've seen it go the other way too. Drew, at Ghost House Farm, focused on his greenhouse tomatoes. In 2024, he grew two and a half times more than the year before."
+        "But I've seen it go the other way too. Drew, at Ghost House Farm, focused on his greenhouse tomatoes. In 2024, he grew two and a half times more than the year before.",
+        "But I've seen it go the other way too. Drew runs Ghost House Farm. He focused on his greenhouse tomatoes. In 2024, he grew two and a half times more than the year before."
       ]
     },
     {
@@ -58,7 +60,7 @@
     {
       "id": "math",
       "name": "4 · Math",
-      "picked": 9,
+      "picked": 10,
       "versions": [
         "Here's a way to think about it. One 30 by 96 greenhouse, from 1.6 to 6 pounds per square foot, at $4.50 a pound. About $50,000 more profit.",
         "One greenhouse. Most growers get 1.6 pounds per square foot. Get to 6, sell at $4.50, and that's about $50,000 more a year.",
@@ -69,7 +71,8 @@
         "Say your off-farm job pays $30,000 a year. One 30 by 96 tomato greenhouse, run for high yields, can bring in that much.",
         "So what would it take for you? Say your off-farm job pays $30,000 a year. One 30 by 96 tomato greenhouse, run for high yields, can bring in that much.",
         "So what would it take for you? Say your job pays $30,000. One 30 by 96 tomato greenhouse, going from 1.6 to 6 pounds per square foot at $4.50 a pound, adds about $50,000 of profit.",
-        "So here's how I think about it. Say your off-farm job pays $30,000 a year. One 30 by 96 tomato greenhouse, run for high yields, can bring in that much."
+        "So here's how I think about it. Say your off-farm job pays $30,000 a year. One 30 by 96 tomato greenhouse, run for high yields, can bring in that much.",
+        "Here's how I think about it. Say your off-farm job pays $30,000 a year. One 30 by 96 tomato greenhouse, run for high yields, can bring in that much."
       ]
     },
     {
@@ -120,30 +123,14 @@
       }
     }
   ],
-  "proposals": [
-    {
-      "section": "growers",
-      "after": "Lots of growers I talk to work off the farm to pay the mortgage. They'd rather farm full time.",
-      "why": "Plainer words, fewer syllables",
-      "kind": "sharpen",
-      "before": "A lot of growers I talk to work off the farm to pay the mortgage. They'd rather be farming full time."
-    },
-    {
-      "section": "ghost-house",
-      "after": "But I've seen it go the other way too. Drew runs Ghost House Farm. He focused on his greenhouse tomatoes. In 2024, he grew two and a half times more than the year before.",
-      "why": "Split long sentence, drop comma aside",
-      "kind": "sharpen",
-      "before": "But I've seen it go the other way too. Drew, at Ghost House Farm, focused on his greenhouse tomatoes. In 2024, he grew two and a half times more than the year before."
-    },
-    {
-      "section": "math",
-      "after": "Here's how I think about it. Say your off-farm job pays $30,000 a year. One 30 by 96 tomato greenhouse, run for high yields, can bring in that much.",
-      "why": "Cut filler \"So\"",
-      "kind": "sharpen",
-      "before": "So here's how I think about it. Say your off-farm job pays $30,000 a year. One 30 by 96 tomato greenhouse, run for high yields, can bring in that much."
-    }
-  ],
+  "proposals": [],
   "chosen": 0,
-  "step": 4,
-  "reviewed": "sharpen"
+  "step": 5,
+  "reviewed": "sharpen",
+  "hook_options": [
+    "One greenhouse could replace your off-farm job",
+    "Still working off the farm to pay the mortgage?",
+    "His tomatoes let his wife quit her job"
+  ],
+  "screen_hook": "Still working off the farm to pay the mortgage?"
 }

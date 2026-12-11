@@ -29,6 +29,16 @@ The app holds no rules; it runs these.
 
 ### On-screen hook
 
+Top 3 jobs, in order:
+
+1. Tells the viewer if this post is for them.
+
+2. Makes them curious to know more.
+
+3. Understood at a glance.
+
+Also:
+
 - 3 options, 3 to 6 words each.
 
 - Filters, not just attracts: pulls in greenhouse tomato growers, quietly loses everyone else.

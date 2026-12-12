@@ -1,27 +1,37 @@
 ---
 name: post-analysis
-description: Weekly performance analysis of 40hr Farmer Instagram reels: views per PROFIT comment, 3-second hold rate, 1-3 lessons Guillaume approves. Use when running the weekly analysis or proposing lessons from post results.
+description: Weekly performance analysis of 40hr Farmer Instagram reels: each post tests its hook, content and CTA; verdicts per test, 1-3 lessons Guillaume approves. Use when running the weekly analysis or proposing lessons from post results.
 ---
 
 ## Success
-- Every reel of the week has views, PROFIT comments, views per PROFIT, hold rate.
+- Every reel of the week has hold, % watched, completers per PROFIT.
+- Every linked reel's 3 tests have a verdict.
 - 1–3 lessons Guillaume approves, edits or rejects.
-- Lesson confirmed by 2 approved tests → default, same week or not.
+- Lesson approved on 2 different posts → default.
 
-## Data
-- Views, PROFIT comments: Boréal `GET /api/instagram/meta-publications` (`views`, `profit`), account `orisha_auto`.
-- Hold rate: Windsor `instagram`, `1 − media_reel_skip_rate`, account `orisha_auto`, reels only.
-- Match on permalink.
+## Metrics
+| Part | Metric | Source |
+|---|---|---|
+| Hook | 3-s hold = 1 − skip rate | Windsor `media_reel_skip_rate` |
+| Content | % watched = avg watch ÷ reel length | Windsor `media_reel_avg_watch_time`; length from Boréal `media_url` |
+| CTA | completers per PROFIT comment; completers ≈ views × % watched until a completion count is found | Boréal `meta-publications` (`views`, `profit`) + content metric |
+
+- Account `orisha_auto`, reels only. Match on permalink.
+- Baseline: median of the 10 reels before the week.
+
+## Verdicts
+- Per test: `confirmed`, `refuted` or `unclear`.
+- Confirmed/refuted: metric ≥ 15% better/worse than baseline, in the bet's direction.
+- Unclear: within 15%, reel < 48 h old, or CTA with < 3 PROFIT and < 3,000 views.
+- Bets come from the linked script (`bets_filmed`, else `bets`).
 
 ## Lessons
-- Each lesson: one action for the next post, under 20 words.
-- Rest on a comparison across reels (hook, screen hook, format, CTA wording), never one number alone.
-- Hold rate judges the hook and first frame; views per PROFIT judges value + CTA.
-- Post has a Test (its outline in `social/content/outlines/scripted/`) → judge that change first, on its expected metric.
-- Fewer than 2 reels to compare → no lesson.
-- Restates an approved lesson → say which (`same_as`).
+- From confirmed or refuted tests only; unclear → no lesson.
+- One action for the next post, under 20 words; `part` = hook, content or cta.
+- Restates an approved lesson → `same_as` its index.
+- No linked reels → compare reels by hook, format, CTA wording; mark `why` as a guess.
 
 ## Rules
 - Load `40hr-brand` for any wording about growers.
-- Approved lessons: `social/content/analysis/lessons.json`; `post-outline` ranks ideas by them.
+- Approved lessons: `social/content/analysis/lessons.json`; post-outline ranks ideas by them; post-script turns approved-once lessons into bets.
 - Each correction from Guillaume → append to `~/Documents/Random_Projects/claude-skills/_system/inbox.md`: `- [skill: post-analysis] [scope: <task>] <lesson>. Evidence: "<his words>"`.

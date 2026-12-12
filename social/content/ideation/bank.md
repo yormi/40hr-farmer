@@ -1,88 +1,128 @@
 # Ideas
 
-- Reuse the Sisyphus image: farmers as the modern Sisyphus. Show the way out with the same strategy idea (focus your energy where it has the biggest impact instead of spreading it), then bring people toward tomatoes.
-- Reuse the juggler with 27 balls: ask farmers if they feel like that. If they do, show the way out: stop spreading your energy across 27 things to improve on the farm, find the one place with the most leverage, and put all your energy there until you're excellent at it.
+Format: `post-outline/reference/bank-format.md`.
 
-- From 250k debt to a profitable farm in 1 min
- - I was on a call helping a farmer get numbers for her business plan for a new farm. No money and over 250k in mortgage.
-  - they plan is to het the farm to pay for the loan AND get her an income
+
+## Farmers as modern Sisyphus
+- spark: farmers as the modern Sisyphus; the way out is focusing energy where it has the biggest impact, then tomatoes
+
+
+## The juggler with 27 balls
+- spark: ask farmers if they feel like a juggler with 27 balls
+- notes:
+  - way out: stop spreading energy across 27 things to improve on the farm
+  - find the one place with the most leverage, put all your energy there until you're excellent at it
+
+
+## From $250k debt to a profitable farm
+- spark: on a call helping a farmer with numbers for a new farm's business plan, no money and over $250k in mortgage
+- notes:
+  - plan: farm pays the loan AND gives her an income
   - tomato only
-  - 400k - loan - 21k/year
-    - 270k - land
-    - 80k - loan greenhouse
+  - 400k loan, 21k/year
+    - 270k land
+    - 80k greenhouse loan
     - 50k in the bank account
   - 25h/week
-    - rest -> wholesale
-  - simple, no wash pack, no bcs, no jang
+    - rest → wholesale
+  - simple: no wash pack, no BCS, no jang
   - little hours, no market days
-  - April to December 
+  - April to December
   - start at X$, scale up to Y$
+  - in 1 min
 
-- Healthy power is measured by how much you help others
 
-- Hook with profitability
-- ouverture partnership
-    - "Want help to adapt numbers to your farm ? It's free!"
-    - "You grow grenhouse tomatoes and you'd like to evaluate the profit potential. Comment guide. It's free."
+## Healthy power
+- spark: healthy power is measured by how much you help others
 
-- Benefits: How focussing on greenhouse tomato can help build the farm you want ?
-    - Spouse to work full time on the farm
-    - Stable paycheck
-    - Better pay staff to keep 'em
-    - Hire farm manager to lower the pressure
-    - Reach profitability
-    - Reduce the small farm summer madness
-        - Less work for the same profit
-        - More sales from longer season
-        - Less field bed
-        - Easier marketing from longer season
-    - Pay off debt
-    - Reinvest in the farm
-        - Greenhouse virtuous circle
-            - 5x yields when dialed-in
-            - Add heat in other greenhouses
-            - Add tunnels
-                - Less work for the same profit
-                - More sales from longer season
-                - Lower 
-                - Easier marketing from longer season
-                - More resilient against climate change
 
-- Market potential
-    - Steady yields = double the sales
-    - Early season
-    - Late season
-    - Wholesales even at 2$ it's still profitable
-        - For some growers, it's still profitable
-        - CTA
+## Hook with profitability
+- spark: hook with profitability
 
-- Crop capacity
-    - Light = not much of an issue
-    - 12 months at the farm in Quebec
 
-- Profitability:
-    - Propane not an issue when you get yields
-    - Short vs longer season to payback transplant investment
-    - When to crop out vs 20k$
-    - Exemple produire 2x plus in half the space (Gordon's exemple)
-    - Growers in the field or cat tunnel
-    - Heated vs unheated
-    - Greens vs tomatoes
+## Partnership opening
+- spark: invite growers to adapt the numbers to their farm, free
+- notes:
+  - "Want help to adapt numbers to your farm? It's free!"
+  - "You grow greenhouse tomatoes and you'd like to evaluate the profit potential. Comment guide. It's free."
 
-- Why extend the season
-    - More money for the same work (transplant investment)
-    - Reduce pressure to sell so much in the summer
-    - Marketing easier
-        - Fidelity - habit
-        - Logistical simplicity
 
-- 2026-12-11 · Profit per hour, not profit per year. Use past data for this post.
+## Build the farm you want
+- spark: how focusing on greenhouse tomatoes can help build the farm you want
+- notes:
+  - spouse to work full time on the farm
+  - stable paycheck
+  - better pay for staff to keep them
+  - hire a farm manager to lower the pressure
+  - reach profitability
+  - reduce the small farm summer madness
+    - less work for the same profit
+    - more sales from a longer season
+    - fewer field beds
+    - easier marketing from a longer season
+  - pay off debt
+  - reinvest in the farm
+    - greenhouse virtuous circle
+      - 5x yields when dialed in
+      - add heat in other greenhouses
+      - add tunnels
+        - less work for the same profit
+        - more sales from a longer season
+        - easier marketing from a longer season
+        - more resilient against climate change
 
-- 2026-12-07 · Use tomatoes to work less. Free bandwidth to nail your next crop.
 
-- 2026-12-11 · Buy back your time: what your off-farm job must pay per hour to be worth keeping
-    - Same time on greenhouse tomatoes: extra ~216 h/season per 30x96 house (6 beds × +1 h/week × 36 weeks)
-    - Extra profit per house (heat +$5k, owner labor not counted): $2/lb → ~$19.5k · $4.50/lb → ~$50k · $7/lb → ~$80k
-    - Per extra hour: ~$90 · ~$230 · ~$370 vs ~$30/h off-farm job
-    - Reframe: that farm $/h is the bar an off-farm job has to beat
-    - Pairs with "Profit per hour, not profit per year"
+## Market potential
+- spark: steady yields double the sales
+- notes:
+  - early season
+  - late season
+  - wholesale even at $2 is still profitable for some growers
+  - CTA
+
+
+## Crop capacity
+- spark: light is not much of an issue; 12 months at the farm in Quebec
+
+
+## Profitability
+- spark: propane isn't an issue when you get yields
+- notes:
+  - short vs longer season to pay back the transplant investment
+  - when to crop out vs $20k
+  - example: produce 2x more in half the space (Gordon's example)
+  - growers in the field or caterpillar tunnel
+  - heated vs unheated
+  - greens vs tomatoes
+
+
+## Why extend the season
+- spark: more money for the same work (transplant investment)
+- notes:
+  - less pressure to sell so much in the summer
+  - easier marketing
+    - fidelity, habit
+    - logistical simplicity
+
+
+## Profit per hour
+- added: 2026-12-11
+- spark: profit per hour, not profit per year
+- notes:
+  - use past data for this post
+
+
+## Work less with tomatoes
+- added: 2026-12-07
+- spark: use tomatoes to work less; free bandwidth to nail your next crop
+
+
+## Buy back your time
+- added: 2026-12-11
+- spark: what your off-farm job must pay per hour to be worth keeping
+- notes:
+  - same time on greenhouse tomatoes: extra ~216 h/season per 30x96 house (6 beds × +1 h/week × 36 weeks)
+  - extra profit per house (heat +$5k, owner labor not counted): $2/lb → ~$19.5k · $4.50/lb → ~$50k · $7/lb → ~$80k
+  - per extra hour: ~$90 · ~$230 · ~$370 vs ~$30/h off-farm job
+  - reframe: that farm $/h is the bar an off-farm job has to beat
+  - pairs with "Profit per hour"

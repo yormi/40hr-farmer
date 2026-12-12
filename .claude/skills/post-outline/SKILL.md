@@ -10,7 +10,7 @@ description: Turn one idea from the PROFIT post idea bank into an Instagram post
 
 ## Steps
 1. Read guide `topic.index` (Claude Docs tools) → read idea bank doc `PRhcGFvSAzT52ZEUd76wtB`.
-2. Append each idea to `bank.md` verbatim → delete it from the doc.
+2. Append each idea to `bank.md` per `reference/bank-format.md` → delete it from the doc.
 3. Recommend 3 ideas from `bank.md`, ranked:
    - fits approved lessons (once any exist)
    - rests on his numbers, mistakes or contrarian take
@@ -24,10 +24,10 @@ description: Turn one idea from the PROFIT post idea bank into an Instagram post
    - generic advice → push toward his numbers, mistakes, contrarian take
    - two messages → split or cut one
 8. Get approval, or "sharper" / "more personal" → revise.
-9. Save outline file → remove idea from `bank.md`.
+9. Save outline file → remove the idea's section from `bank.md`.
 
 ## Outline shape
-- **Idea:** bank entry, verbatim
+- **Idea:** bank entry title + spark
 - **Format:** how-to · story · three reasons why · myth vs truth · numbers breakdown · a mistake I made
 - **Value:** what the viewer gets, one line
 - **Hook direction:** 2–3 rough options; final pick in post-script
@@ -44,3 +44,4 @@ description: Turn one idea from the PROFIT post idea bank into an Instagram post
 
 ## Files
 - `reference/numbers.md`: default numbers + proof
+- `reference/bank-format.md`: idea format in `bank.md`

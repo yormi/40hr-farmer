@@ -1,42 +1,45 @@
 {
   "rows": [
     {
-      "permalink": "https://www.instagram.com/reel/Dg0Sbo2Bi5g/",
-      "date": "2026-12-11",
-      "caption": "The wire tap routine is just too good not to share as often ",
-      "views": 2136,
-      "profit": 0,
-      "hold": 0.603,
-      "avg_watch_ms": 11479,
-      "thumbnail": "/api/analysis/thumb/Dg0Sbo2Bi5g.jpg",
-      "watched": 0.3188611111111111,
-      "per_profit": null
-    },
-    {
       "permalink": "https://www.instagram.com/reel/DgyEgZgSomc/",
       "date": "2026-12-10",
       "caption": "Prune them, keep them, too many, too few,\n\nIts tough to know",
-      "views": 4774,
+      "views": 4787,
       "profit": 1,
       "hold": 0.595,
-      "avg_watch_ms": 14396,
+      "avg_watch_ms": 14376,
       "thumbnail": "/api/analysis/thumb/DgyEgZgSomc.jpg",
-      "watched": 0.4234117647058824,
-      "per_profit": 4774
+      "watched": 0.4228235294117647,
+      "per_profit": 4787,
+      "per_profit_watched": 2024
+    },
+    {
+      "permalink": "https://www.instagram.com/reel/Dg0Sbo2Bi5g/",
+      "date": "2026-12-11",
+      "caption": "The wire tap routine is just too good not to share as often ",
+      "views": 2191,
+      "profit": 0,
+      "hold": 0.605,
+      "avg_watch_ms": 11626,
+      "thumbnail": "/api/analysis/thumb/Dg0Sbo2Bi5g.jpg",
+      "watched": 0.3229444444444444,
+      "per_profit": null,
+      "per_profit_watched": null
     }
   ],
   "medians": {
     "hold": 0.515,
-    "watched": 0.2426730769230769,
-    "per_profit": 750
+    "watched": 0.24273076923076922,
+    "per_profit": 750,
+    "per_profit_watched": 259
   },
   "verdicts": {
-    "https://www.instagram.com/reel/Dg0Sbo2Bi5g/": {
+    "https://www.instagram.com/reel/DgyEgZgSomc/": {
       "hook": "unclear",
       "content": "unclear",
       "cta": "unclear"
     },
-    "https://www.instagram.com/reel/DgyEgZgSomc/": {
+    "https://www.instagram.com/reel/Dg0Sbo2Bi5g/": {
       "hook": "unclear",
       "content": "unclear",
       "cta": "unclear"

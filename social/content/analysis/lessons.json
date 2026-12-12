@@ -25,7 +25,7 @@
     ],
     "default": false,
     "own": true,
-    "context": "Hook text card over the opening shot: \"This year we made 40K in tomatoes,  \nnext year we're doubling down. Here's how:\" (5 lines). At the same  \ntime the spoken line ran: \"This year, we made a 40k profit off of  \nour year-round tomatoes. Next year, we're doubling down on it.\""
+    "context": "Hook text card over the opening shot: \"This year we made 40K in tomatoes, next year we're doubling down. Here's how:\" (5 lines). At the same time the spoken line ran: \"This year, we made a 40k profit off of our year-round tomatoes. Next year, we're doubling down on it.\""
   },
   {
     "text": "interesting part of the hook smaller than the generic bit",
@@ -35,7 +35,7 @@
     ],
     "default": false,
     "own": true,
-    "context": "Hook text box: \"This year we made 40K in tomatoes, next year we're  \ndoubling down.\" in small text (only \"40K in tomatoes\" green), then  \ngeneric \"Here's how:\" in much larger bold text below."
+    "context": "Hook text box: \"This year we made 40K in tomatoes, next year we're doubling down.\" in small text (only \"40K in tomatoes\" green), then generic \"Here's how:\" in much larger bold text below."
   },
   {
     "text": "hook too long to parse",
@@ -63,7 +63,7 @@
     ],
     "default": false,
     "own": true,
-    "context": "Opened on \"Snapping every starter could be keeping your  \nplants weak\" over greenhouse footage of tomato plants with wilted  \nleaves. The caption also opened soft: \"Prune them, keep them, too  \nmany, too few, Its tough to know.\""
+    "context": "Opened on \"Snapping every starter could be keeping your plants weak\" over greenhouse footage of tomato plants with wilted leaves. The caption also opened soft: \"Prune them, keep them, too many, too few, Its tough to know.\""
   },
   {
     "text": "using subtitle  with one word at a time it's pretty hard to read if we're not  listening with the sound",
@@ -73,7 +73,7 @@
     ],
     "default": false,
     "own": true,
-    "context": "Subtitles showed one word at a time, white bold text with shadow,  \ncentered over busy plant footage (e.g. \"further\"). The voiceover  \ncovered the whole pruning argument: weak plants, forearm leaf test,  \ngrowing a \"flat leaf\", partner CTA."
+    "context": "Subtitles showed one word at a time, white bold text with shadow, centered over busy plant footage (e.g. \"further\"). The voiceover covered the whole pruning argument: weak plants, forearm leaf test, growing a \"flat leaf\", partner CTA."
   },
   {
     "text": "hard to see  the link with the CTA",
@@ -93,7 +93,7 @@
     ],
     "default": false,
     "own": true,
-    "context": "Wire-tap pollination reel: one-word white subtitles, centered\nmid-screen (\"works\", \"do\"), over a man tapping trellis wires in a\ntomato greenhouse. Lesson: understandable on mute; subtitles\nstayed readable."
+    "context": "Wire-tap pollination reel: one-word white subtitles, centered mid-screen (\"works\", \"do\"), over a man tapping trellis wires in a tomato greenhouse. Lesson: understandable on mute; subtitles stayed readable."
   },
   {
     "text": "no hook  in the rail",
@@ -102,6 +102,7 @@
       "https://www.instagram.com/reel/Dg0Sbo2Bi5g/"
     ],
     "default": false,
-    "own": true
+    "own": true,
+    "context": "Opening line: \"Perfect-looking tomato flowers can still fall without ever making fruit.\" Shown over a wide greenhouse shot. A man reaches up at the plants, and the caption shows one word at a time (\"flowers\"). The opening has no on-screen hook text and no visible action like a tap."
   }
 ]

@@ -128,3 +128,7 @@ Write "X said / asked / told us", never "X wanted / needed / felt / would love".
 
 ## Carousel brief → ask first [from memory.md] [scope: Instagram carousel]
 Raw notes for a carousel → ask 4–6 grouped questions (named person, stake, physical detail, uncertainty) before drafting slides.
+Append at end:
+
+## Farmer stories as Guillaume's experience
+- [2026-12-11] [scope: reel scripts, farmer stories] Tell what he's seen with growers; no set-up or explained quotes. Anchor: "I don't want to set up the quote in the text."

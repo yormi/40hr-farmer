@@ -6,7 +6,7 @@ description: Weekly performance analysis of 40hr Farmer Instagram reels: views p
 ## Success
 - Every reel of the week has views, PROFIT comments, views per PROFIT, hold rate.
 - 1–3 lessons Guillaume approves, edits or rejects.
-- Lesson approved in 2 separate weeks → default.
+- Lesson confirmed by 2 approved tests → default, same week or not.
 
 ## Data
 - Views, PROFIT comments: Boréal `GET /api/instagram/meta-publications` (`views`, `profit`), account `orisha_auto`.
@@ -17,6 +17,7 @@ description: Weekly performance analysis of 40hr Farmer Instagram reels: views p
 - Each lesson: one action for the next post, under 20 words.
 - Rest on a comparison across reels (hook, screen hook, format, CTA wording), never one number alone.
 - Hold rate judges the hook and first frame; views per PROFIT judges value + CTA.
+- Post has a Test (its outline in `social/content/outlines/scripted/`) → judge that change first, on its expected metric.
 - Fewer than 2 reels to compare → no lesson.
 - Restates an approved lesson → say which (`same_as`).
 

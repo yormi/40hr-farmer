@@ -67,5 +67,14 @@
     ],
     "default": false,
     "own": true
+  },
+  {
+    "text": "hard to see  the link with the CTA",
+    "part": "content",
+    "posts": [
+      "https://www.instagram.com/reel/DgyEgZgSomc/"
+    ],
+    "default": false,
+    "own": true
   }
 ]

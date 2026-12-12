@@ -5,7 +5,8 @@
     "posts": [
       "https://www.instagram.com/reel/Dgig8vfh2b8/"
     ],
-    "default": false
+    "default": false,
+    "context": "Reel opens on \"$40k profit off year-round tomatoes,\" then a 4,000→10,000 sq ft expansion projecting $350k sales and $180k profit. It closes: \"comment PROFIT to learn what profit your tomatoes could make.\""
   },
   {
     "text": "Open on a quick how-to the grower can see in the first second.",
@@ -13,7 +14,8 @@
     "posts": [
       "https://www.instagram.com/reel/Dg0Sbo2Bi5g/"
     ],
-    "default": false
+    "default": false,
+    "context": "Opened on the problem (\"Perfectly good-looking tomato flowers can still fall without ever making fruit\"), with a grower reaching into the canopy. The pole tap only appears around 3–6 s. The first concrete step (\"tap the trellis wires\") comes around 6–9 s."
   },
   {
     "text": "hook to long to parse",
@@ -22,7 +24,8 @@
       "https://www.instagram.com/reel/Dgig8vfh2b8/"
     ],
     "default": false,
-    "own": true
+    "own": true,
+    "context": "Hook text card over the opening shot: \"This year we made 40K in tomatoes,  \nnext year we're doubling down. Here's how:\" (5 lines). At the same  \ntime the spoken line ran: \"This year, we made a 40k profit off of  \nour year-round tomatoes. Next year, we're doubling down on it.\""
   },
   {
     "text": "interesting part of the hook smaller than the generic bit",

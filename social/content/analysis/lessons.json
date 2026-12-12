@@ -41,5 +41,23 @@
     ],
     "default": false,
     "own": true
+  },
+  {
+    "text": "so there is no",
+    "part": "hook",
+    "posts": [
+      "https://www.instagram.com/reel/DgyEgZgSomc/"
+    ],
+    "default": false,
+    "own": true
+  },
+  {
+    "text": "there is no hook on that post",
+    "part": "hook",
+    "posts": [
+      "https://www.instagram.com/reel/DgyEgZgSomc/"
+    ],
+    "default": false,
+    "own": true
   }
 ]

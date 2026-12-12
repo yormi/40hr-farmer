@@ -24,9 +24,6 @@ How-to (carousel, save-worthy worksheet)
 ## Value
 A worksheet to run the numbers for your own greenhouse.
 
-## Hook direction
-1. "How many greenhouses would replace your off-farm job? Do the math in 5 steps."
-
 ## Slides
 1. Hook
 2. Production ft²: 30 × 96 house, minus ~100 ft² → 2,780 ft²

@@ -1,7 +1,7 @@
 {
   "title": "Crop capacity",
-  "stage": "script",
-  "step": 1,
+  "stage": "outline",
+  "step": 3,
   "sections": [
     {
       "id": "hook",
@@ -76,10 +76,6 @@
     {
       "name": "Value",
       "text": "See that winter light may not be what stops your greenhouse tomatoes, even this far north."
-    },
-    {
-      "name": "Hook direction",
-      "text": "1. \"Most growers think Quebec winters are too dark for tomatoes. Here's what we saw.\" 2. \"Light wasn't our limit. Here's what was.\" 3. \"We grow tomatoes 12 months a year in Quebec. Light isn't the hard part.\""
     },
     {
       "name": "Key points",

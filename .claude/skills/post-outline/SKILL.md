@@ -30,7 +30,6 @@ description: Turn one idea from the PROFIT post idea bank into an Instagram post
 - **Idea:** bank entry title + spark
 - **Format:** how-to · story · three reasons why · myth vs truth · numbers breakdown · a mistake I made
 - **Value:** what the viewer gets, one line
-- **Hook direction:** 2–3 rough options; final pick in post-script
 - **Key points:** 3–5 bullets
 - **CTA:** comment PROFIT; wording in `social/content/instagram-post-process.html` (CTA section)
 

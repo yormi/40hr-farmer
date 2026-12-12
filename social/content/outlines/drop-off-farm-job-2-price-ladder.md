@@ -24,10 +24,6 @@ Numbers breakdown
 ## Value
 Find your row: how many greenhouses replace a $30k job at your price per pound.
 
-## Hook direction
-1. "Your off-farm job pays $30k. Here's how many greenhouses of tomatoes that is."
-2. "Sell tomatoes at $2 a pound? You need 2 greenhouses to quit your job. At $7, half of one."
-
 ## Key points
 1. Setup: 30 × 96 house, typical 1.6 → first-year target 6 lb/ft², ~$5k more heat, your own time counted as profit.
 2. $2/lb → ~$19.5k per house → 2 houses

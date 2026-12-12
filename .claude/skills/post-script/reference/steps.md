@@ -65,7 +65,7 @@ Bets:
 
 - Bet pool: `reference/bets.md`.
 
-- Prefer lessons approved once (`lessons.json`, `default: false`, not `retired`) as bets; defaults are rules, not bets.
+- Prefer lessons approved once (`lessons.json`, `default: false`, not `retired` or `deleted`) as bets; defaults are rules, not bets.
 
 - Outline lists lessons → each becomes its part's bet, prefixed `lesson #<index>:`.
 

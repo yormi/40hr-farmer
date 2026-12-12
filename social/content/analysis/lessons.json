@@ -45,6 +45,14 @@
   {
     "text": "so there is no",
     "part": "hook",
+    "posts": [],
+    "default": false,
+    "own": true,
+    "deleted": true
+  },
+  {
+    "text": "there is no hook on that post",
+    "part": "hook",
     "posts": [
       "https://www.instagram.com/reel/DgyEgZgSomc/"
     ],
@@ -52,8 +60,8 @@
     "own": true
   },
   {
-    "text": "there is no hook on that post",
-    "part": "hook",
+    "text": "using subtitle  with one word at a time it's pretty hard to read if we're not  listening with the sound",
+    "part": "content",
     "posts": [
       "https://www.instagram.com/reel/DgyEgZgSomc/"
     ],

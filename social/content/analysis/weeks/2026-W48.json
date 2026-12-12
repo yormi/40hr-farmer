@@ -1,0 +1,59 @@
+{
+  "rows": [
+    {
+      "permalink": "https://www.instagram.com/reel/DgQpixSOo-K/",
+      "date": "2026-11-27",
+      "caption": "If you’re ordering your seeds soon, make sure you tick somet",
+      "views": 1499,
+      "profit": 2,
+      "hold": 0.433,
+      "avg_watch_ms": 12085,
+      "thumbnail": "/api/analysis/thumb/DgQpixSOo-K.jpg",
+      "watched": 0.3452857142857143,
+      "per_profit": 750
+    },
+    {
+      "permalink": "https://www.instagram.com/reel/DgN0Xj6hvRk/",
+      "date": "2026-11-26",
+      "caption": "There’s something that can kill your yields in August, and i",
+      "views": 780,
+      "profit": 0,
+      "hold": 0.515,
+      "avg_watch_ms": 9984,
+      "thumbnail": "/api/analysis/thumb/DgN0Xj6hvRk.jpg",
+      "watched": 0.2852571428571429,
+      "per_profit": null
+    },
+    {
+      "permalink": "https://www.instagram.com/reel/DgLjzvcvn6C/",
+      "date": "2026-11-25",
+      "caption": "Follow for more of our little tomatoes journey in the office",
+      "views": 535,
+      "profit": 0,
+      "hold": 0.527,
+      "avg_watch_ms": 13080,
+      "thumbnail": "/api/analysis/thumb/DgLjzvcvn6C.jpg",
+      "watched": 0.08226415094339623,
+      "per_profit": null
+    },
+    {
+      "permalink": "https://www.instagram.com/reel/DgK_QQ1B4b1/",
+      "date": "2026-11-25",
+      "caption": "Heirlooms are tricky to master, and most growers forget abou",
+      "views": 3777,
+      "profit": 1,
+      "hold": 0.568,
+      "avg_watch_ms": 12857,
+      "thumbnail": "/api/analysis/thumb/DgK_QQ1B4b1.jpg",
+      "watched": 0.31358536585365854,
+      "per_profit": 3777
+    }
+  ],
+  "medians": {
+    "hold": 0.535,
+    "watched": 0.28597727272727275,
+    "per_profit": null
+  },
+  "verdicts": {},
+  "lessons": []
+}

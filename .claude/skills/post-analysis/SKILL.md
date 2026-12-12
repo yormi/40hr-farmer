@@ -34,6 +34,7 @@ description: Weekly performance analysis of 40hr Farmer Instagram reels: each po
 - Bet prefixed `lesson #<index>:` confirmed → propose that lesson again, `same_as` its index.
 - Bet prefixed `lesson #<index>:` refuted → propose retiring it: `retire` = its index, text = lesson text.
 - No linked reels → compare reels by hook, format, CTA wording; mark `why` as a guess.
+- [2026-12-12] [scope: dictated reel lessons] Quote the reel's own words as context; get them yourself, never ask. Anchor: "Can't you use the video to get the information?" · "I didn't dictate that I'd like you to figure it out." · "hard to see the link with the CTA" → "CTA said once, at the very end: 'Spotting which plant needs it weekly...'"
 
 ## Rules
 - Load `40hr-brand` for any wording about growers.

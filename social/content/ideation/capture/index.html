@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Idea capture</title>
+<meta name="claude:search" content="A one-screen phone app to capture post ideas by voice or typing. Tap the microphone or type, press Save, and the idea lands in an online list. Recent ideas show below with a short title once ready. Like a voice memo inbox or quick note app.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4efe3,#14201a);--card:light-dark(#fffdf7,#1d2b23);--ink:light-dark(#1c2d23,#eef1ea);--muted:light-dark(#6b7469,#9aa79e);--red:#d6382b;--green:light-dark(#1f6b3a,#6fcf8f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip;min-height:100dvh}
+main{max-width:560px;margin:0 auto;padding:20px 18px 40px;display:flex;flex-direction:column;gap:14px}
+textarea{width:100%;min-height:34dvh;resize:none;border:none;border-radius:20px;background:var(--card);color:var(--ink);font:inherit;font-size:20px;line-height:1.45;padding:22px;outline:none;box-shadow:0 2px 14px rgb(0 0 0/.06)}
+textarea:focus-visible{box-shadow:0 0 0 3px var(--green)}
+.row{display:flex;gap:12px}
+button{font:inherit;border:none;border-radius:999px;cursor:pointer;min-height:56px}
+#mic{width:72px;flex:none;background:var(--card);color:var(--red);font-size:26px;box-shadow:0 2px 10px rgb(0 0 0/.06)}
+#mic.on{background:var(--red);color:#fff;animation:pulse 1.2s ease-in-out infinite}
+#save{flex:1;background:var(--green);color:light-dark(#fff,#0f1a14);font-weight:700;font-size:19px}
+#save:disabled{opacity:.4}
+button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+@keyframes pulse{50%{box-shadow:0 0 0 10px rgb(214 56 43/.18)}}
+@media(prefers-reduced-motion:reduce){#mic.on{animation:none}}
+#status{min-height:22px;font-size:14px;color:var(--muted);text-align:center}
+ul{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
+li{background:var(--card);border-radius:14px;padding:12px 16px}
+li b{display:block;font-weight:600}
+li span{display:block;font-size:14px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+h2{font-size:13px;font-weight:600;color:var(--muted);margin:18px 4px 0}
+</style>
+</head>
+<body>
+<main>
+  <textarea id="idea" placeholder="What's the idea?" aria-label="Idea"></textarea>
+  <div class="row">
+    <button id="mic" aria-label="Dictate" hidden>🎤</button>
+    <button id="save" disabled>Save</button>
+  </div>
+  <div id="status" role="status"></div>
+  <h2 id="recentLabel" hidden>Waiting to import</h2>
+  <ul id="recent"></ul>
+</main>
+<script>
+{
+const box = document.getElementById("idea"), save = document.getElementById("save"), mic = document.getElementById("mic");
+const status = document.getElementById("status"), list = document.getElementById("recent"), label = document.getElementById("recentLabel");
+let db = null, sample = null, dictation = null, listening = false;
+const say = (text) => { status.textContent = text; };
+box.addEventListener("input", () => { save.disabled = !box.value.trim(); });
+
+function show(docs) {
+  label.hidden = !docs.length;
+  list.replaceChildren(...docs.map((snap) => {
+    const idea = snap.data(), item = document.createElement("li"), title = document.createElement("b"), line = document.createElement("span");
+    title.textContent = idea.title || idea.text;
+    line.textContent = idea.title ? idea.spark : "titling…";
+    item.append(title, line);
+    return item;
+  }));
+}
+
+async function title(id, text) {
+  if (!sample) return;
+  try {
+    const result = await sample.json(
+      "Turn this dictated post idea from a greenhouse tomato grower into JSON {\"title\": \"<6 words max, no date>\", \"spark\": \"<one line, his own words>\"}. Same language as the idea. Idea:\n" + text,
+      { modelTier: "quick" });
+    if (result?.title) await db.doc("ideas/" + id).update({ title: String(result.title), spark: String(result.spark ?? "") });
+  } catch { /* import step titles it instead */ }
+}
+
+save.onclick = async () => {
+  const text = box.value.trim();
+  if (!text || !db) return;
+  const id = Date.now().toString(36);
+  const now = new Date();
+  const added = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
+  box.value = ""; save.disabled = true; box.focus();
+  try { await db.doc("ideas/" + id).set({ text, added, createdAt: now.getTime() }); say("Saved ✓"); setTimeout(() => say(""), 1500); title(id, text); }
+  catch { box.value = text; save.disabled = false; say("Not saved. Try again."); }
+};
+
+mic.onclick = () => {
+  if (listening) { dictation.stop(); return; }
+  dictation.start().catch(() => { mic.hidden = true; });
+};
+
+claude.use("db").then((namespace) => {
+  db = namespace;
+  if (!db) return say("Sign in to save ideas.");
+  db.collection("ideas").orderBy("createdAt", "desc").onSnapshot((snap) => show(snap.docs), () => say("Couldn't load ideas."));
+});
+claude.use("sample").then((namespace) => { sample = namespace; });
+claude.use("dictation").then((namespace) => {
+  dictation = namespace;
+  if (!dictation) return;
+  mic.hidden = false;
+  let base = "";
+  dictation.onState(({ state }) => { listening = state === "listening"; mic.classList.toggle("on", listening); if (listening) base = box.value ? box.value.trimEnd() + " " : ""; });
+  dictation.onPartial(({ text }) => { box.value = base + text; save.disabled = !box.value.trim(); });
+  dictation.onFinal(({ text }) => { base = base + text + " "; box.value = base; save.disabled = !box.value.trim(); });
+});
+}
+</script>
+</body>
+</html>

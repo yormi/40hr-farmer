@@ -1,16 +1,16 @@
 ---
 name: post-outline
-description: Turn one idea from the PROFIT post idea bank into an Instagram post outline. Pulls new ideas from the online Claude Doc into bank.md, recommends 3, outlines the one Guillaume picks. Use when picking the next Instagram post idea or outlining a post.
+description: Turn one idea from the PROFIT post idea bank into an Instagram post outline. Pulls new ideas from the Idea capture artifact into bank.md, recommends 3, outlines the one Guillaume picks. Use when picking the next Instagram post idea or outlining a post.
 ---
 
 ## Success
-- Online idea bank empty; its ideas sit in `social/content/ideation/bank.md`.
+- Online idea bank (Idea capture artifact) empty; its ideas sit in `social/content/ideation/bank.md`.
 - Guillaume picked 1 of 3 recommended ideas.
 - Approved outline saved in `social/content/outlines/<slug>.md`; idea gone from `bank.md`.
 
 ## Steps
-1. Read guide `topic.index` (Claude Docs tools) → read idea bank doc `PRhcGFvSAzT52ZEUd76wtB`.
-2. Append each idea to `bank.md` per `reference/bank-format.md` → delete it from the doc.
+1. `db_list` artifact `fa2d3a85-34f2-4c5a-a3a1-5c7e1f6b5aa5`, collection `ideas` (fields: text, added, title?, spark?).
+2. Append each idea to `bank.md` per `reference/bank-format.md` (no title → write one) → `db_write` delete it.
 3. Recommend 3 ideas from `bank.md`, ranked:
    - fits approved lessons (once any exist)
    - rests on his numbers, mistakes or contrarian take

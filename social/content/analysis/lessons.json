@@ -14,5 +14,32 @@
       "https://www.instagram.com/reel/Dg0Sbo2Bi5g/"
     ],
     "default": false
+  },
+  {
+    "text": "hook to long to parse",
+    "part": "hook",
+    "posts": [
+      "https://www.instagram.com/reel/Dgig8vfh2b8/"
+    ],
+    "default": false,
+    "own": true
+  },
+  {
+    "text": "interesting part of the hook smaller than the generic bit",
+    "part": "hook",
+    "posts": [
+      "https://www.instagram.com/reel/Dgig8vfh2b8/"
+    ],
+    "default": false,
+    "own": true
+  },
+  {
+    "text": "hook too long to parse",
+    "part": "hook",
+    "posts": [
+      "https://www.instagram.com/reel/DggI9Ylh9rz/"
+    ],
+    "default": false,
+    "own": true
   }
 ]

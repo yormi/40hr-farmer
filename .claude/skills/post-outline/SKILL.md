@@ -31,6 +31,7 @@ description: Turn one idea from the PROFIT post idea bank into an Instagram post
 - **Format:** how-to · story · three reasons why · myth vs truth · numbers breakdown · a mistake I made
 - **Value:** what the viewer gets, one line
 - **Key points:** 3–5 bullets
+- **Test:** one change vs past posts → expected effect on hold rate or views per PROFIT; rest as before
 - **CTA:** comment PROFIT; wording in `social/content/instagram-post-process.html` (CTA section)
 
 ## Rules

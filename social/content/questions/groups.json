@@ -18,7 +18,9 @@
         "subject": "Re: Ventialation and HAF modules?",
         "date": "2026-12-10"
       }
-    ]
+    ],
+    "solved": "2026-12-12",
+    "topic": "Ventilation"
   },
   {
     "id": "q2",
@@ -32,7 +34,8 @@
         "subject": "Re: Partnership help request",
         "date": "2026-12-11"
       }
-    ]
+    ],
+    "topic": "Ventilation"
   },
   {
     "id": "q3",
@@ -53,7 +56,8 @@
         "subject": "Re: Grow light questions",
         "date": "2026-12-09"
       }
-    ]
+    ],
+    "topic": "Planting"
   },
   {
     "id": "q4",
@@ -74,7 +78,8 @@
         "subject": "Re: Grow light questions",
         "date": "2026-12-09"
       }
-    ]
+    ],
+    "topic": "Lighting"
   },
   {
     "id": "q5",
@@ -102,7 +107,8 @@
         "subject": "Re: Partnership help request",
         "date": "2026-11-17"
       }
-    ]
+    ],
+    "topic": "Buying"
   },
   {
     "id": "q6",
@@ -130,7 +136,8 @@
         "subject": "Re: Certified Organic seed for rootstock?",
         "date": "2026-12-08"
       }
-    ]
+    ],
+    "topic": "Varieties"
   },
   {
     "id": "q7",
@@ -165,7 +172,8 @@
         "subject": "Re: Partnership help request",
         "date": "2026-11-12"
       }
-    ]
+    ],
+    "topic": "Planting"
   },
   {
     "id": "q8",
@@ -207,7 +215,8 @@
         "subject": "Re: 🍅 Don’t fall behind",
         "date": "2026-11-24"
       }
-    ]
+    ],
+    "topic": "Course"
   },
   {
     "id": "q9",
@@ -235,7 +244,9 @@
         "subject": "Re: Partnership help request",
         "date": "2026-11-12"
       }
-    ]
+    ],
+    "solved": "2026-12-12",
+    "topic": "Varieties"
   },
   {
     "id": "q10",
@@ -277,7 +288,8 @@
         "subject": "Re: Heater size",
         "date": "2026-11-21"
       }
-    ]
+    ],
+    "topic": "Heating"
   },
   {
     "id": "q11",
@@ -312,7 +324,8 @@
         "subject": "Re: Partnership variety selection question.",
         "date": "2026-11-12"
       }
-    ]
+    ],
+    "topic": "Varieties"
   },
   {
     "id": "q12",
@@ -333,7 +346,8 @@
         "subject": "Re: Partnership help request",
         "date": "2026-12-03"
       }
-    ]
+    ],
+    "topic": "Heating"
   },
   {
     "id": "q13",
@@ -354,6 +368,7 @@
         "subject": "Re: 🍅 Make sure to purchase your furniture",
         "date": "2026-12-02"
       }
-    ]
+    ],
+    "topic": "Ventilation"
   }
 ]

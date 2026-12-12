@@ -18,5 +18,10 @@ description: Find questions farmers ask Antoine (antoine@orisha.io) more than on
 - Group name: one plain question, ≤ 12 words, the farmer's words where possible.
 - Too specific to repeat (their own invoice, their own order status) → skip.
 
+## Topics
+- Every question group belongs to one topic; ≤ 4 groups per topic.
+- Topic name: 1–3 plain words a farmer would use (e.g. "Heating", "Varieties").
+- Keep existing topics; split one only when it passes 4.
+
 ## Rules
 - Each correction from Guillaume (rename, drop) → append to `~/Documents/Random_Projects/claude-skills/_system/inbox.md`: `- [skill: faq-brief] [scope: <task>] <lesson>. Evidence: "<his words>"`.

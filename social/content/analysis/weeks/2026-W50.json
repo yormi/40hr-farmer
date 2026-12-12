@@ -1,0 +1,40 @@
+{
+  "rows": [
+    {
+      "permalink": "https://www.instagram.com/reel/Dg0Sbo2Bi5g/",
+      "date": "2026-12-11",
+      "caption": "The wire tap routine is just too good not to share as often a",
+      "views": 1937,
+      "profit": 0,
+      "hold": 0.596
+    },
+    {
+      "permalink": "https://www.instagram.com/reel/DgyEgZgSomc/",
+      "date": "2026-12-10",
+      "caption": "Prune them, keep them, too many, too few,",
+      "views": 4724,
+      "profit": 1,
+      "hold": 0.594
+    },
+    {
+      "permalink": "https://www.instagram.com/reel/Dgig8vfh2b8/",
+      "date": "2026-12-04",
+      "caption": "We reached 40k profit from our greenhouse tomatoes and next y",
+      "views": 1676,
+      "profit": 6,
+      "hold": 0.469
+    }
+  ],
+  "lessons": [
+    {
+      "text": "Open with our own farm profit result, then tie the PROFIT CTA to how we got it.",
+      "why": "40k-results reel: 6 PROFIT on 1.7k views; tip reels: 0–1 on 2–5k.",
+      "same_as": null
+    },
+    {
+      "text": "Show the hands-on task in the first frame, not a talking head.",
+      "why": "Task-first tip reels held ~60% at 3s; 40k talk reel held 47%.",
+      "same_as": null
+    }
+  ]
+}

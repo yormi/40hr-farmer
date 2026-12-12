@@ -67,6 +67,8 @@ Bets:
 
 - Prefer lessons approved once (`lessons.json`, `default: false`, not `retired` or `deleted`) as bets; defaults are rules, not bets.
 
+- Read each lesson's `context` with its text.
+
 - Outline lists lessons → each becomes its part's bet, prefixed `lesson #<index>:`.
 
 - No default re-tested in the last 4 scripts (`social/content/scripts/`) → one bet re-tests the default with fewest posts, prefixed `lesson #<index>:`.

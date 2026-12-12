@@ -1,8 +1,69 @@
 {
   "title": "Crop capacity",
-  "stage": "outline",
-  "step": 3,
-  "sections": [],
+  "stage": "script",
+  "step": 1,
+  "sections": [
+    {
+      "id": "hook",
+      "name": "Hook",
+      "picked": null,
+      "versions": [
+        "Most growers think Quebec winters are too dark for tomatoes. Here's what we saw.",
+        "Light wasn't our limit. Here's what was.",
+        "We grow tomatoes 12 months a year in Quebec. Light isn't the hard part."
+      ]
+    },
+    {
+      "id": "myth",
+      "name": "Myth",
+      "picked": null,
+      "versions": [
+        "The idea goes like this: up north, winter days are short, the sun sits low, and there just isn't enough light to keep tomatoes going. So you pull the crop in the fall and wait for spring.",
+        "When we started growing through the winter, I was sure light would be the wall. Short days, grey skies, snow on the roof. Everyone told us the same thing.",
+        "A lot of us farther north write off winter tomatoes before we try. Too dark, we say, and it makes sense. Our December light is a fraction of what growers get down south."
+      ]
+    },
+    {
+      "id": "truth",
+      "name": "Truth",
+      "picked": null,
+      "versions": [
+        "At the farm here in Quebec, we grow tomatoes 12 months a year. And light hasn't been the main issue. [Guillaume: your real moment or numbers here]",
+        "Then we actually did it. Tomatoes, 12 months a year, here in Quebec. [Guillaume: your real moment or numbers here] Light was there, just less of it, and the plants handled it better than I thought.",
+        "But here's what we've seen at the farm: the crop keeps producing all year, and light hasn't been what stops it. [Guillaume: your real moment or numbers here]"
+      ]
+    },
+    {
+      "id": "limit",
+      "name": "Real limit",
+      "picked": null,
+      "versions": [
+        "What actually set how much we could grow was something else: [Guillaume: name the one real limit from your voice memo]. Once we worked on that, the winter crop kept going.",
+        "The thing that really held the crop back was [Guillaume: name the one real limit from your voice memo]. That's where the work was.",
+        "Crop capacity came down to [Guillaume: name the one real limit from your voice memo]. That's the part that decides how many tomatoes you get in January."
+      ]
+    },
+    {
+      "id": "reference",
+      "name": "Reference point",
+      "picked": null,
+      "versions": [
+        "So if we can do it this far north, it's worth checking what really limits your greenhouse before you blame the light.",
+        "Your greenhouse is different from ours. But before you decide winter is off the table, look at what's really holding it back. It might not be the sun.",
+        "So if winter feels out of reach in your greenhouse, start with the question we had to answer: what's really setting the limit here?"
+      ]
+    },
+    {
+      "id": "cta",
+      "name": "CTA",
+      "picked": null,
+      "versions": [
+        "Comment PROFIT and I'll DM you a few quick questions to show you what's possible with your greenhouse tomatoes.",
+        "Comment PROFIT and I'll DM you a few quick questions to show you what's possible with your greenhouse tomatoes.",
+        "Comment PROFIT and I'll DM you a few quick questions to show you what's possible with your greenhouse tomatoes."
+      ]
+    }
+  ],
   "fields": [
     {
       "name": "Idea",
@@ -30,5 +91,40 @@
     }
   ],
   "idea": "Crop capacity\n    - Light = not much of an issue\n    - 12 months at the farm in Quebec",
-  "outline": "social/content/outlines/crop-capacity.md"
+  "outline": "social/content/outlines/crop-capacity.md",
+  "options": [
+    {
+      "name": "1 · Myth busted from the farm",
+      "lines": {
+        "hook": "Most growers think Quebec winters are too dark for tomatoes. Here's what we saw.",
+        "myth": "The idea goes like this: up north, winter days are short, the sun sits low, and there just isn't enough light to keep tomatoes going. So you pull the crop in the fall and wait for spring.",
+        "truth": "At the farm here in Quebec, we grow tomatoes 12 months a year. And light hasn't been the main issue. [Guillaume: your real moment or numbers here]",
+        "limit": "What actually set how much we could grow was something else: [Guillaume: name the one real limit from your voice memo]. Once we worked on that, the winter crop kept going.",
+        "reference": "So if we can do it this far north, it's worth checking what really limits your greenhouse before you blame the light.",
+        "cta": "Comment PROFIT and I'll DM you a few quick questions to show you what's possible with your greenhouse tomatoes."
+      }
+    },
+    {
+      "name": "2 · The limit we didn't expect",
+      "lines": {
+        "hook": "Light wasn't our limit. Here's what was.",
+        "myth": "When we started growing through the winter, I was sure light would be the wall. Short days, grey skies, snow on the roof. Everyone told us the same thing.",
+        "truth": "Then we actually did it. Tomatoes, 12 months a year, here in Quebec. [Guillaume: your real moment or numbers here] Light was there, just less of it, and the plants handled it better than I thought.",
+        "limit": "The thing that really held the crop back was [Guillaume: name the one real limit from your voice memo]. That's where the work was.",
+        "reference": "Your greenhouse is different from ours. But before you decide winter is off the table, look at what's really holding it back. It might not be the sun.",
+        "cta": "Comment PROFIT and I'll DM you a few quick questions to show you what's possible with your greenhouse tomatoes."
+      }
+    },
+    {
+      "name": "3 · Twelve months up north",
+      "lines": {
+        "hook": "We grow tomatoes 12 months a year in Quebec. Light isn't the hard part.",
+        "myth": "A lot of us farther north write off winter tomatoes before we try. Too dark, we say, and it makes sense. Our December light is a fraction of what growers get down south.",
+        "truth": "But here's what we've seen at the farm: the crop keeps producing all year, and light hasn't been what stops it. [Guillaume: your real moment or numbers here]",
+        "limit": "Crop capacity came down to [Guillaume: name the one real limit from your voice memo]. That's the part that decides how many tomatoes you get in January.",
+        "reference": "So if winter feels out of reach in your greenhouse, start with the question we had to answer: what's really setting the limit here?",
+        "cta": "Comment PROFIT and I'll DM you a few quick questions to show you what's possible with your greenhouse tomatoes."
+      }
+    }
+  ]
 }

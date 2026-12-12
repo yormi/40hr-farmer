@@ -3,41 +3,52 @@
     {
       "permalink": "https://www.instagram.com/reel/Dg0Sbo2Bi5g/",
       "date": "2026-12-11",
-      "caption": "The wire tap routine is just too good not to share as often",
-      "views": 2003,
+      "caption": "The wire tap routine is just too good not to share as often ",
+      "views": 2067,
       "profit": 0,
-      "hold": 0.595,
-      "thumbnail": "/api/analysis/thumb/Dg0Sbo2Bi5g.jpg"
+      "hold": 0.597,
+      "avg_watch_ms": 11485,
+      "thumbnail": "/api/analysis/thumb/Dg0Sbo2Bi5g.jpg",
+      "watched": 0.31902777777777774,
+      "per_profit": null
     },
     {
       "permalink": "https://www.instagram.com/reel/DgyEgZgSomc/",
       "date": "2026-12-10",
-      "caption": "Prune them, keep them, too many, too few, Its tough to know",
-      "views": 4741,
+      "caption": "Prune them, keep them, too many, too few,\n\nIts tough to know",
+      "views": 4759,
       "profit": 1,
-      "hold": 0.595,
-      "thumbnail": "/api/analysis/thumb/DgyEgZgSomc.jpg"
-    },
-    {
-      "permalink": "https://www.instagram.com/reel/Dgig8vfh2b8/",
-      "date": "2026-12-04",
-      "caption": "We reached 40k profit from our greenhouse tomatoes and next",
-      "views": 1676,
-      "profit": 6,
-      "hold": 0.469,
-      "thumbnail": "/api/analysis/thumb/Dgig8vfh2b8.jpg"
+      "hold": 0.596,
+      "avg_watch_ms": 14381,
+      "thumbnail": "/api/analysis/thumb/DgyEgZgSomc.jpg",
+      "watched": 0.4229705882352941,
+      "per_profit": 4759
     }
   ],
+  "medians": {
+    "hold": 0.515,
+    "watched": 0.2426730769230769,
+    "per_profit": 748
+  },
+  "verdicts": {
+    "https://www.instagram.com/reel/DgyEgZgSomc/": {
+      "hook": "unclear",
+      "content": "unclear",
+      "cta": "unclear"
+    }
+  },
   "lessons": [
     {
       "text": "Tie the post to a real profit result so the PROFIT CTA feels earned.",
       "why": "40k-profit reel: 1 PROFIT per 279 views; how-to reels: 0–1 total.",
-      "same_as": null
+      "same_as": null,
+      "decided": "accepted"
     },
     {
       "text": "Open on a quick how-to the grower can see in the first second.",
       "why": "Wire tap and pruning reels held 59% vs 47% for the profit-claim opening.",
-      "same_as": null
+      "same_as": null,
+      "decided": "accepted"
     }
   ]
 }

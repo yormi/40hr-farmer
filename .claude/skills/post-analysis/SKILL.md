@@ -8,6 +8,7 @@ description: Weekly performance analysis of 40hr Farmer Instagram reels: each po
 - Every linked reel's 3 tests have a verdict.
 - 1–3 lessons Guillaume approves, edits or rejects.
 - Lesson approved on 2 different posts → default.
+- Lesson refuted → retired; default needs 2 different posts.
 
 ## Metrics
 | Part | Metric | Source |
@@ -30,6 +31,8 @@ description: Weekly performance analysis of 40hr Farmer Instagram reels: each po
 - From confirmed or refuted tests only; unclear → no lesson.
 - One action for the next post, under 20 words; `part` = hook, content or cta.
 - Restates an approved lesson → `same_as` its index.
+- Bet prefixed `lesson #<index>:` confirmed → propose that lesson again, `same_as` its index.
+- Bet prefixed `lesson #<index>:` refuted → propose retiring it: `retire` = its index, text = lesson text.
 - No linked reels → compare reels by hook, format, CTA wording; mark `why` as a guess.
 
 ## Rules

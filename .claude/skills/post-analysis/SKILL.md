@@ -14,7 +14,8 @@ description: Weekly performance analysis of 40hr Farmer Instagram reels: each po
 |---|---|---|
 | Hook | 3-s hold = 1 − skip rate | Windsor `media_reel_skip_rate` |
 | Content | % watched = avg watch ÷ reel length | Windsor `media_reel_avg_watch_time`; length from Boréal `media_url` |
-| CTA | completers per PROFIT comment; completers ≈ views × % watched until a completion count is found | Boréal `meta-publications` (`views`, `profit`) + content metric |
+| CTA | `per_profit_watched`: completers per PROFIT comment; completers ≈ views × % watched until a completion count is found | Boréal `meta-publications` (`views`, `profit`) + content metric |
+| Overall target | views per PROFIT | Boréal `meta-publications` |
 
 - Account `orisha_auto`, reels only. Match on permalink.
 - Baseline: median of the 10 reels before the week.

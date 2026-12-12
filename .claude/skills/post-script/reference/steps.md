@@ -65,7 +65,11 @@ Bets:
 
 - Bet pool: `reference/bets.md`.
 
-- Prefer lessons approved once (`lessons.json`, `default: false`) as bets; defaults are rules, not bets.
+- Prefer lessons approved once (`lessons.json`, `default: false`, not `retired`) as bets; defaults are rules, not bets.
+
+- Outline lists lessons → each becomes its part's bet, prefixed `lesson #<index>:`.
+
+- No default re-tested in the last 4 scripts (`social/content/scripts/`) → one bet re-tests the default with fewest posts, prefixed `lesson #<index>:`.
 
 - At filming: restate each bet to match the final text; keep the bet if still true.
 

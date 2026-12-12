@@ -1,0 +1,83 @@
+{
+  "rows": [
+    {
+      "permalink": "https://www.instagram.com/reel/Dgig8vfh2b8/",
+      "date": "2026-12-04",
+      "caption": "We reached 40k profit from our greenhouse tomatoes and next ",
+      "views": 1677,
+      "profit": 6,
+      "hold": 0.469,
+      "avg_watch_ms": 12619,
+      "thumbnail": "/api/analysis/thumb/Dgig8vfh2b8.jpg",
+      "watched": 0.2426730769230769,
+      "per_profit": 280
+    },
+    {
+      "permalink": "https://www.instagram.com/reel/DggI9Ylh9rz/",
+      "date": "2026-12-03",
+      "caption": "We reached 40k profit from our greenhouse tomatoes, here’s o",
+      "views": 318,
+      "profit": 0,
+      "hold": 0.54,
+      "avg_watch_ms": 11248,
+      "thumbnail": "/api/analysis/thumb/DggI9Ylh9rz.jpg",
+      "watched": 0.20085714285714285,
+      "per_profit": null
+    },
+    {
+      "permalink": "https://www.instagram.com/reel/DggBvIPSpDT/",
+      "date": "2026-12-03",
+      "caption": "We’ve been saying “this is the biggest trap” for a while, bu",
+      "views": 4130,
+      "profit": 0,
+      "hold": 0.612,
+      "avg_watch_ms": 10677,
+      "thumbnail": "/api/analysis/thumb/DggBvIPSpDT.jpg",
+      "watched": 0.39544444444444443,
+      "per_profit": null
+    },
+    {
+      "permalink": "https://www.instagram.com/reel/Dgf4mtYhXUN/",
+      "date": "2026-12-03",
+      "caption": "We reached 40k profit from our greenhouse tomatoes, here’s h",
+      "views": 191,
+      "profit": 0,
+      "hold": 0.415,
+      "avg_watch_ms": 6426,
+      "thumbnail": "/api/analysis/thumb/Dgf4mtYhXUN.jpg",
+      "watched": 0.12357692307692308,
+      "per_profit": null
+    },
+    {
+      "permalink": "https://www.instagram.com/reel/DgaOcYgR55u/",
+      "date": "2026-12-01",
+      "caption": "Here’s the one thing growers get wrong - Our greenhouse toma",
+      "views": 1530,
+      "profit": 0,
+      "hold": 0.456,
+      "avg_watch_ms": 11011,
+      "thumbnail": "/api/analysis/thumb/DgaOcYgR55u.jpg",
+      "watched": 0.23936956521739128,
+      "per_profit": null
+    },
+    {
+      "permalink": "https://www.instagram.com/reel/DgYJbJ0BIqB/",
+      "date": "2026-11-30",
+      "caption": "Here’s the one thing growers get wrong - Our greenhouse toma",
+      "views": 205,
+      "profit": 0,
+      "hold": 0.429,
+      "avg_watch_ms": 6236,
+      "thumbnail": "/api/analysis/thumb/DgYJbJ0BIqB.jpg",
+      "watched": 0.13556521739130434,
+      "per_profit": null
+    }
+  ],
+  "medians": {
+    "hold": 0.527,
+    "watched": 0.2852571428571429,
+    "per_profit": 1098
+  },
+  "verdicts": {},
+  "lessons": []
+}

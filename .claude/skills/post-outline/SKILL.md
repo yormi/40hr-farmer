@@ -12,7 +12,7 @@ description: Turn one idea from the PROFIT post idea bank into an Instagram post
 1. `db_list` artifact `fa2d3a85-34f2-4c5a-a3a1-5c7e1f6b5aa5`, collection `ideas` (fields: text, added, title?, spark?).
 2. Append each idea to `bank.md` per `reference/bank-format.md` (no title → write one) → `db_write` delete it.
 3. Recommend 3 ideas from `bank.md`, ranked:
-   - fits approved lessons (once any exist)
+   - fits approved lessons (`social/content/analysis/lessons.json`, defaults first)
    - rests on his numbers, mistakes or contrarian take
    - says one thing
 4. Ask for a 30-second voice memo on the pick: farm moment, surprise, or belief most growers don't share.

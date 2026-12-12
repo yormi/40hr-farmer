@@ -1,16 +1,16 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Instagram posts</title>
-<meta name="claude:search" content="A short to-do sheet for the Instagram post process: what is left to build or settle. An eight-step flow grouped into sessions (anytime capture, scripting, filming, publishing, weekly analysis), with built steps marked; then the CTA plan card for the whole team with the current PROFIT wording, and two other items still to build.">
+<meta name="claude:search" content="A short to-do sheet for the Instagram post process: what is left to build or settle. An eight-step flow in one row of session boxes (anytime capture, scripting, filming, publishing, weekly analysis), with built steps marked; one-time items to build (CTA plan, voice guide) and later carousels sit in the chart; below, the CTA plan card for the whole team with the current PROFIT wording.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#10191e);--ink:light-dark(#121212,#e8eef1);--mut:light-dark(#555,#9fb0b8);--red:#e3120b;--pan:light-dark(#e3ecf0,#1a2a32);--rule:light-dark(#d5dde1,#2a3b44)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
-main{max-width:860px;margin:0 auto;padding:clamp(28px,4vw,56px) max(5vw,16px)}
+main{max-width:1040px;margin:0 auto;padding:clamp(20px,3vw,36px) max(4vw,16px)}
 h1,h2{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.1;margin:0}
-h1{font-size:clamp(32px,5vw,48px);margin-bottom:28px}
+h1{font-size:clamp(28px,4vw,36px);margin-bottom:16px}
 .next{background:var(--pan);border-top:3px solid var(--red);padding:24px;margin-bottom:36px}
 .tag{display:inline-block;background:var(--red);color:#fff;font-weight:600;font-size:13px;padding:3px 10px;margin-bottom:12px}
 .next h2{font-size:26px;margin-bottom:8px}
@@ -19,15 +19,17 @@ ul{margin:0 0 16px;padding-left:1.1em}li{margin:4px 0}
 .now{border-top:1px solid var(--rule);padding-top:14px}
 .now b{font-size:14px}.now li{color:var(--mut)}
 h2.sec{font-size:24px;margin-bottom:6px}
-.flow{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:10px;counter-reset:step}
-.grp{border:1.5px dashed var(--rule);border-radius:12px;padding:10px;display:grid;gap:6px}
-.gl{font-size:13px;font-weight:600;color:var(--mut);padding-left:4px}
-.st{display:grid;grid-template-columns:2em minmax(0,1fr);column-gap:8px;padding:10px 14px;border-radius:8px;background:var(--pan);counter-increment:step}
-.st::before{content:counter(step);grid-row:span 2;font-family:"Source Serif 4",serif;font-weight:600;font-size:18px}
-.st span{color:var(--mut);font-size:14px}
-.st.built{background:none;border:1px solid var(--rule)}
-.st.built b::after{content:"Built";margin-left:8px;font-size:12px;font-weight:500;padding:1px 8px;border-radius:99px;background:light-dark(#d6ebe4,#123a31);color:light-dark(#0f5a45,#9fe1cb)}
-.loop{color:var(--mut);font-size:14px;margin:10px 0 36px}
+.flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;align-items:start;counter-reset:step}
+.grp{border:1.5px dashed var(--rule);border-radius:10px;padding:8px;display:flex;flex-direction:column;gap:6px}
+.gl{font-size:12px;font-weight:600;color:var(--mut)}
+.st{padding:8px 10px;border-radius:6px;background:var(--pan);counter-increment:step;font-size:15px}
+.st b::before{content:counter(step) ". ";font-family:"Source Serif 4",serif}
+.st span{display:block;color:var(--mut);font-size:13px;line-height:1.35}
+.st.extra{counter-increment:none}.st.extra b::before{content:none}
+.st.next-up{box-shadow:inset 3px 0 0 var(--red)}
+.st.built{background:light-dark(#d6ebe4,#123a31)}
+.loop{color:var(--mut);font-size:13px;margin:8px 0 28px;display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
+.key{display:flex;gap:6px;align-items:center}.key i{width:12px;height:12px;border-radius:3px;display:inline-block}.kb{background:light-dark(#d6ebe4,#123a31)}.kt{background:var(--pan);margin-left:8px}
 .sec+.flow{margin-top:12px}
 .also li{margin:8px 0}
 .later{font-size:12px;font-weight:500;padding:1px 8px;border-radius:99px;background:var(--pan);color:var(--mut);margin-left:6px}
@@ -37,28 +39,15 @@ h2.sec{font-size:24px;margin-bottom:6px}
 
 
 
-<h2 class="sec">Each post</h2>
 <ol class="flow">
-<li class="grp"><div class="gl">Anytime</div>
-<div class="st built"><b>Capture the idea</b><span>Idea capture</span></div>
-</li>
-<li class="grp"><div class="gl">Scripting session</div>
-<div class="st built"><b>Outline</b><span>Scripting app</span></div>
-<div class="st built"><b>Script</b><span>Scripting app</span></div>
-</li>
-<li class="grp"><div class="gl">Filming session</div>
-<div class="st built"><b>Film</b><span>Prompter</span></div>
-</li>
-<li class="grp"><div class="gl">Publishing session</div>
-<div class="st"><b>Edit</b><span>Cuts, on-screen captions, text overlays.</span></div>
-<div class="st"><b>Caption</b><span>Your colleague writes it for now. Later, Claude drafts it with the script: hook echo, 2–3 lines with farming keywords, PROFIT CTA.</span></div>
-<div class="st"><b>Publish by hand</b><span>No scheduling tools while the account is flagged.</span></div>
-</li>
-<li class="grp"><div class="gl">Weekly</div>
-<div class="st"><b>Weekly analysis</b><span>Views per PROFIT comment for each post ("none" if no PROFIT), 1–3 lessons you approve, edit or reject. A lesson approved in two separate weeks becomes a default.</span></div>
-</li>
+<li class="grp once"><div class="gl">Once</div><div class="st extra next-up"><b>CTA plan</b><span>Next · details below</span></div><div class="st extra"><b>Voice guide</b><span>Best transcripts → one page every skill reads</span></div></li>
+<li class="grp"><div class="gl">Anytime</div><div class="st built"><b>Capture the idea</b></div></li>
+<li class="grp"><div class="gl">Scripting session</div><div class="st built"><b>Outline</b></div><div class="st built"><b>Script</b></div><div class="st extra"><b>Carousels</b><span>Later · 5–7 slides from a script</span></div></li>
+<li class="grp"><div class="gl">Filming session</div><div class="st built"><b>Film</b></div></li>
+<li class="grp"><div class="gl">Publishing session</div><div class="st"><b>Edit</b><span>Cuts, captions, overlays</span></div><div class="st"><b>Caption</b><span>Colleague writes it for now</span></div><div class="st"><b>Publish</b><span>By hand while flagged</span></div></li>
+<li class="grp"><div class="gl">Weekly</div><div class="st built"><b>Analysis</b></div></li>
 </ol>
-<p class="loop">Lessons from the weekly analysis feed the next ideas.</p>
+<p class="loop">Analysis lessons feed the next ideas. <span class="key"><i class="kb"></i>Built <i class="kt"></i>To build</span></p>
 
 <section class="next">
 <span class="tag">Next</span>
@@ -80,10 +69,6 @@ h2.sec{font-size:24px;margin-bottom:6px}
 </ul></div>
 </section>
 
-<h2 class="sec">Also to build</h2>
-<ul class="also">
-<li><b>Voice guide:</b> one page from 10–20 of your best transcripts: hooks, rhythm, phrases, ban list, each rule with a real example. Every post skill reads it.</li>
-<li><b>Carousels</b> <span class="later">later</span>: a "three reasons why" or how-to script becomes 5–7 slides: hook, one per point, PROFIT. No other repurposing.</li>
-</ul>
+
 </main>
 </body></html>

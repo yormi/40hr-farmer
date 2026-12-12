@@ -125,12 +125,36 @@
   ],
   "proposals": [],
   "chosen": 0,
-  "step": 1,
+  "step": 3,
   "reviewed": "sharpen",
   "hook_options": [
     "Working off-farm to pay the mortgage?",
     "How his wife quit her job",
     "Working off-farm for the mortgage?"
   ],
-  "screen_hook": "Working off-farm to pay the mortgage?"
+  "screen_hook": "Working off-farm to pay the mortgage?",
+  "idea": "Want to drop your off-farm job\n- How much more farm profit would you need to make to do that ?\n- You make 20k$ with off-farm job ?\n- We need to replace that income with farm profit\n- BONUS: if most of your expenses goes through the farm, you skip the payroll tax and save an extra $1,500!\n- By working on greenhouse tomato yields, we can typically increase profit by $10k per bed. Sometimes on the first year.\n- That means you only need to focus on 2 beds to replace your job's income!\n- With the new 40-Hour Farmer initiative, we focus on helping small growers overcome their off-farm income to get a saner life.\n- CTA:\n    - Wanna see what kind of profit is doable for your farm ? Comment \"profit\" and we'll help you find out.",
+  "fields": [
+    {
+      "name": "Spark (voice memo)",
+      "text": "Several farmers lately took an off-farm job to pay the mortgage. They'd rather focus on the farm. With a second job, they can't take on many projects, so the one with the most leverage matters. Most growers get about a fifth of what their tomatoes could give. Give them a reference point to think it through."
+    },
+    {
+      "name": "Format",
+      "text": "Story"
+    },
+    {
+      "name": "Value",
+      "text": "One greenhouse of tomatoes can be enough to replace an off-farm job."
+    },
+    {
+      "name": "Key points",
+      "text": "1. Lately I talked with a few growers who work an off-farm job to pay the mortgage. They'd rather be farming.\n2. Some growers have made that jump. At Ghost House Farm, a lot of their vegetable revenue growth came from the greenhouse: tomatoes went to ~2,000 lb in 2024, 250% of 2023.\n3. Drew, in his words: \"My wife was able to quit her job and join me full-time on the farm.\"\n4. A way to think about it: one 30 × 96 tomato greenhouse going from 1.6 to 6 lb/ft², at $4.50/lb, is ~$50k more profit. Enough to replace an off-farm job."
+    },
+    {
+      "name": "CTA",
+      "text": "\"Want to see what the numbers look like on your farm? Comment PROFIT. You'll get a few questions in your DMs to sharpen the picture.\""
+    }
+  ],
+  "stage": "outline"
 }

@@ -24,10 +24,6 @@ Story
 ## Value
 One greenhouse of tomatoes can be enough to replace an off-farm job.
 
-## Hook direction
-1. "What would it take to quit your off-farm job? Maybe one greenhouse."
-2. "After the 2024 season, Allison quit her job to farm full-time."
-
 ## Key points
 1. Lately I talked with a few growers who work an off-farm job to pay the mortgage. They'd rather be farming.
 2. Some growers have made that jump. At Ghost House Farm, a lot of their vegetable revenue growth came from the greenhouse: tomatoes went to ~2,000 lb in 2024, 250% of 2023.

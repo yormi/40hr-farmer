@@ -364,39 +364,80 @@
     },
     {
       "role": "claude",
-      "text": "Which idea feels interesting for you to share today?"
-    },
-    {
-      "role": "claude",
-      "text": "What sparked that idea for you?"
-    },
-    {
-      "role": "you",
-      "text": "The fact that many people have to work enough farm job to make ends meet, while if they were focusing on their farm, they could increase their tomato yield, increase those sales that they can do with the same customer most likely, and get the money they need without having to take enough farm job that split their focus and complicify their life."
-    },
-    {
-      "role": "you",
-      "text": "I was talking with a few farmers lately, and many of them told me that they had, they were working on a farm job, even though they hated it, because they needed it to make ends meet. So I wanted to see what if, like if we're trying to help farmers, how what we do can help them."
-    },
-    {
-      "role": "claude",
-      "text": "What’s the key interesting part for those farmers in this?"
-    },
-    {
-      "role": "you",
-      "text": ""
-    },
-    {
-      "role": "claude",
-      "text": "Is it that they could replace their off-farm income just by boosting a couple of tomato beds?"
-    },
-    {
-      "role": "you",
-      "text": "Interesting part is then what is possible for them in terms of like, hey, if you increase your yields, what is, where can you get? What is realistic for you?"
-    },
-    {
-      "role": "claude",
-      "text": "So what’s a realistic outcome a grower could see from increasing their yields?"
+      "text": "You’ve been talking with farmers stuck in off-farm jobs, and the interesting part is: what’s realistic if they focus on boosting their tomato yields. So, what’s a real outcome a grower could actually see from that?"
     }
-  ]
+  ],
+  "talk_branches": [
+    {
+      "name": "realistic outcome",
+      "status": "open",
+      "notes": []
+    },
+    {
+      "name": "Ghost House intro",
+      "status": "open",
+      "notes": [
+        "Drew grows tomatoes at Ghost House Farm"
+      ]
+    },
+    {
+      "name": "Drew's wife's story",
+      "status": "open",
+      "notes": [
+        "Drew's wife quit her job to farm with him"
+      ]
+    },
+    {
+      "name": "On-screen text hook",
+      "status": "open",
+      "notes": [
+        "Working off the farm to pay the mortgage?"
+      ]
+    },
+    {
+      "name": "Spoken opener voice",
+      "status": "open",
+      "notes": [
+        "Here's something I keep seeing with tomato growers"
+      ]
+    },
+    {
+      "name": "Spoken transitions",
+      "status": "open",
+      "notes": [
+        "But I've seen it go the other way too",
+        "So here's how I think about it"
+      ]
+    },
+    {
+      "name": "Callback question",
+      "status": "open",
+      "notes": [
+        "So what would it take for you?"
+      ]
+    },
+    {
+      "name": "Greenhouse size math",
+      "status": "open",
+      "notes": [
+        "One 30 by 96 greenhouse, run for high yields, can bring in that much"
+      ]
+    }
+  ],
+  "talk_removed": [
+    "Off-farm income problem",
+    "Story transitions",
+    "Drew's farm story",
+    "On-screen hook options",
+    "Simple $30K example",
+    "Drop-the-job opener",
+    "Instagram writing style",
+    "Farmer conversations",
+    "Focus, not a second job",
+    "Realistic yield outcomes"
+  ],
+  "talk_question": {
+    "question": "What’s a realistic outcome a grower could see from increasing their yields?",
+    "hint": ""
+  }
 }

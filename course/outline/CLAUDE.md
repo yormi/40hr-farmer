@@ -19,7 +19,7 @@ For Month 2+ videos, casting (one or two people), per-beat speaker tags, and the
 ## Non-negotiables for outlines
 
 - **Story first.** Open with a real, specific scene (named farmer when possible; Guillaume's own field anecdote when not). Lecture is the failure mode.
-- **Felt stake.** Every number paired with what it means in lived terms. See `.claude/skills/40hr-brand/reference/voice-and-values.md` and the "numbers need felt translation" rule.
+- **Brand rules** (felt numbers, never extrapolate, no dashes, quiet farm journal voice): load `40hr-brand`; `reference/copy-doctrine.md`, `reference/voice-and-values.md`.
 - **Never extrapolate.** Only what the farmer actually said or reported (no inferred feelings or lifestyle), even when thesis-consistent.
 - **One action per video.** Conclude with one concrete thing the viewer does this week, not a list.
 - **Brand voice.** Quiet farm journal, not agronomy lecture. See `.claude/skills/40hr-brand/reference/voice-and-values.md`.

@@ -1,9 +1,34 @@
 {
   "stage": "outline",
   "sections": [],
-  "fields": [],
+  "fields": [
+    {
+      "name": "Idea",
+      "text": "Profit per hour: profit per hour, not profit per year"
+    },
+    {
+      "name": "Format",
+      "text": "Numbers breakdown"
+    },
+    {
+      "name": "Value",
+      "text": "See your tomatoes by what each hour earns you, not what the year earns."
+    },
+    {
+      "name": "Key points",
+      "text": "- A good yearly number can hide a bad hourly one: long weeks make a big total look fine\n- Our own past numbers: Orisha farm, ~7.3 lb/ft², $90k on 7 beds at $3.50/lb; hours per bed per week [confirm from past data] → profit per hour\n- Same math on a typical 1.6 lb/ft² house: similar hours, far less per hour\n- Yield per ft² is what lifts the hourly number, not more hours\n- Do the math on your own house: yearly profit ÷ hours you really put in"
+    },
+    {
+      "name": "Lessons",
+      "text": "None applied yet; pick after memo"
+    },
+    {
+      "name": "CTA",
+      "text": "\"Comment PROFIT and I'll DM you a few quick questions to show you what's possible with your greenhouse tomatoes.\""
+    }
+  ],
   "idea": "## Profit per hour\n- added: 2026-12-11\n- spark: profit per hour, not profit per year\n- notes:\n  - use past data for this post",
   "title": "Profit per hour",
-  "step": 2,
+  "step": 3,
   "outline": "social/content/outlines/profit-per-hour.md"
 }

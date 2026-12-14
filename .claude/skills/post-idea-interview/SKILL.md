@@ -27,6 +27,9 @@ description: Interview Guillaume on one picked Instagram post idea, in order: in
    - story, moment, before/after, numbers or mistake behind it
    - whose real results back each one
    - numbers: co-build; defaults in `post-outline/reference/numbers.md`
+   - several ways to show it (e.g. a story + a logic) → one post each:
+     - he picks one to continue
+     - each other → new `bank.md` section (`post-outline/reference/bank-format.md`), spark = same intention, notes = its show
 6. List what we show, 2–4 items, one line each → he approves.
 7. Format, one question at a time:
    - what the viewer should feel after

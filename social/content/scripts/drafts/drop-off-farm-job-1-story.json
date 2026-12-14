@@ -537,6 +537,70 @@
     {
       "role": "claude",
       "text": "Sure, let’s walk through it. For their off-farm income, let’s say $20,000. And we know a full 30 by 100 greenhouse brings about $82,000 net. So what fraction of that greenhouse would cover $20,000?"
+    },
+    {
+      "role": "you",
+      "text": "how much greenhouse space it takes to replace your off-farm income, at the results our growers get."
+    },
+    {
+      "role": "claude",
+      "text": "So we show the space it takes, based on what your growers actually get. With Drew's numbers, about 1,000 ft² of tomatoes replaces $20K.\n\nShould we back it with Drew's results, or another grower's?"
+    },
+    {
+      "role": "you",
+      "text": "someone told me wise people don't justify themselves if we bring some valuable information people will trust us I think people are really trust us so I don't want to prove it I just want to help them see it from them for themselves what that it's possible so I was thinking more like numbers reference numbers that we help them see for their situation"
+    },
+    {
+      "role": "claude",
+      "text": "Got it: no proof, just reference numbers so growers can work it out for their own farm.\n\nWhich numbers would they need for that: yield per ft², price per pound, costs, or something else?"
+    },
+    {
+      "role": "you",
+      "text": "I was thinking something like hey from what we're seeing people do if you you're a off farm job is paying you 20 grand a year you need with x square foot of tomatoes of greenhouse tomatoes you can probably replace that on Year One"
+    },
+    {
+      "role": "claude",
+      "text": "Nice, that's a clear reference line. To fill in X, I need the year-one yield.\n\nWhat yield per ft² do your growers usually reach in their first year?"
+    },
+    {
+      "role": "you",
+      "text": "what do you think like challenge me first is that a good line is that the line of thought to show people that they can probably replace their their job off the farm"
+    },
+    {
+      "role": "claude",
+      "text": "It's simple and strong. Two risks: \"year one\" sounds like a promise, and space alone skips the hours, about 18 a week, which is what they'd trade the job for.\n\nShould the line show hours next to space?"
+    },
+    {
+      "role": "you",
+      "text": "I'm okay if you want sounds like a promise if we don't make it too promising and for that post I want to focus on Space not on the time"
+    },
+    {
+      "role": "claude",
+      "text": "Got it: space only, with year one kept soft, like \"often in the first year.\"\n\nTo fill in X, what yield per ft² do your growers usually reach in their first year?"
+    },
+    {
+      "role": "you",
+      "text": "we think it's possible to reach 6 lbs per square foot on the first year and the average is 1.6 right now"
+    },
+    {
+      "role": "claude",
+      "text": "From 1.6 to 6 lb/ft² is 4.4 extra pounds per ft². At $4.50/lb, that's about $20 per ft², so roughly 1,000 ft², a third of a 30 × 96 greenhouse.\n\nIs $4.50/lb the right reference price?"
+    },
+    {
+      "role": "you",
+      "text": "yes let's go for for it and a half"
+    },
+    {
+      "role": "claude",
+      "text": "Here's what we show:\n> $20K off-farm job as the reference\n> Average 1.6 lb/ft², 6 lb/ft² possible in year one, at $4.50/lb\n> About 1,000 ft², a third of a 30 × 96 greenhouse\n\nDoes that list work?"
+    },
+    {
+      "role": "you",
+      "text": "if you do them after the number I gave you is it giving you what the Third line says"
+    },
+    {
+      "role": "claude",
+      "text": "Yes: 6 − 1.6 = 4.4 lb/ft², × $4.50 = $19.80 per ft². $20,000 ÷ $19.80 ≈ 1,010 ft², about 35% of 2,880 ft². This leaves out extra heating costs.\n\nDoes the list work as is?"
     }
   ],
   "talk_branches": [
@@ -632,5 +696,16 @@
       "Keep the on-screen hook sharp and short, and lead to the CTA: comment \"profit\" to see what their farm can make."
     ]
   },
-  "talk_ready": true
+  "talk_ready": true,
+  "talk_stage": "Show",
+  "talk_answers": {
+    "Show": {
+      "space needed": "Greenhouse space to replace off-farm income, at our growers' results",
+      "approach": "Reference numbers growers apply to their own situation, no proof",
+      "reference line": "$20K job → X ft² greenhouse tomatoes replaces it, year one",
+      "focus": "Space only, not time; year one stays soft",
+      "yield reference": "Average 1.6 lb/ft², 6 lb/ft² possible in year one",
+      "price": "$4.50/lb"
+    }
+  }
 }

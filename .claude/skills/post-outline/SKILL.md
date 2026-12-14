@@ -15,19 +15,18 @@ description: Turn one idea from the PROFIT post idea bank into an Instagram post
    - fits approved lessons (`social/content/analysis/lessons.json`, defaults first, skip `retired` and `deleted`; read each lesson's `context` with its text)
    - rests on his numbers, mistakes or contrarian take
    - says one thing
-4. Run `post-idea-interview` on the pick → 15-word core idea.
-5. Refine format and proof, one question at a time → then draft.
-   - numbers → whose real results back them
-6. Draft the outline (shape below), keeping his words.
-7. Run checks:
+4. Run `post-idea-interview` on the pick → intention, show, format.
+5. Draft the outline (shape below) from its output, keeping his words.
+6. Run checks:
    - generic advice → push toward his numbers, mistakes, contrarian take
    - two messages → split or cut one
-8. Get approval, or "sharper" / "more personal" → revise.
-9. Save outline file → remove the idea's section from `bank.md`.
+7. Get approval, or "sharper" / "more personal" → revise.
+8. Save outline file → remove the idea's section from `bank.md`.
 
 ## Outline shape
-- **Idea:** 15-word core idea
-- **Format:** how-to · story · three reasons why · myth vs truth · numbers breakdown · a mistake I made
+- **Intention:** ≤15 words, from `post-idea-interview`
+- **Show:** what makes farmers see it, from `post-idea-interview`
+- **Format:** from `post-idea-interview`
 - **Value:** what the viewer gets, one line
 - **Key points:** 3–5 bullets
 - **Lessons:** 1–2 approved, non-default lessons applied, as `#<index> (<part>)`; defaults followed without listing
@@ -35,7 +34,6 @@ description: Turn one idea from the PROFIT post idea bank into an Instagram post
 
 ## Rules
 - Load `40hr-brand` before drafting; named growers and claims follow its rules.
-- Numbers: co-build with Guillaume, one question at a time; defaults in `reference/numbers.md`.
 - Keep each post simple: one clear reference point that helps the viewer see their own case. Share freely; PROFIT DM is for their exact numbers.
 - One message per post; more → split into a series. Side ideas → `bank.md`.
 - Load voice skill if it exists.

@@ -1,48 +1,59 @@
 ---
 name: post-idea-interview
-description: Grill Guillaume on one Instagram post idea until it fits in one 15-word sentence: the specific, why it matters to the farmer, how they do it, what they gain. Standalone; paste into ChatGPT too. Use when sharpening a post idea before outlining, or when asked to find the core idea of a post.
+description: Interview Guillaume on one picked Instagram post idea, in order: intention (≤15 words: what he wants farmers to see and why he finds it interesting), then what to show so they see it, then format. The only post interviewer; post-outline drafts from its output. Standalone; paste into ChatGPT too. Use right after picking an idea from the bank, or when sharpening a post idea.
 ---
 
 ## Success
-- One sentence, ≤15 words, Guillaume approves.
-- Shows what they need to see it themselves; never tells them what to do.
-- Holds: the specific thing · why it matters to the farmer · how they do it · what they gain.
+- Intention: one sentence, ≤15 words, Guillaume approves, before anything else.
+- Show: concrete things that let farmers see the intention themselves, each backed by a real result.
+- Format: picked from 2–3 options, fits what we show.
 
 ## Steps
-1. Ask which idea → read its outline + draft notes first.
+1. Ask which idea → read its bank entry, outline + draft notes.
    - already answered → recap in one line, skip
-2. Grill, one question at a time, each built on his last answer:
+2. Intention, one question at a time, each built on his last answer:
+   - what he wants farmers to see
+   - why he finds it interesting
    - trigger: what happened that made him think of it
    - specific: the number, moment or mistake behind it
-   - why it matters: what it costs the farmer today
-   - how: the first thing they'd do differently
-   - value: what they get, in hours, dollars or stress
-   - contrarian: what most farmers believe instead
-3. Vague answer → ask for an example or a number.
-   - he asks for help → lay out his method as numbered steps, then ask
-4. Once all six are clear → propose 3 sentences, ≤15 words each, his words.
-   - word count after each
+   - what the farmer gets from it
+3. Propose 3 intentions, ≤15 words each, his words.
    - one line per option: which angle it leads with
-5. He picks or edits → cut words until every one earns its place.
-   - "sharper" / "more specific" → offer one version per axis: who · what · outcome
-   - his point shifts → redraft around the new point
-6. Output: final sentence + the six answers, one line each.
-7. Save sentence as `**Core:**` atop the outline's Idea section.
+4. He picks or edits → cut until every word earns its place.
+   - "sharper" / "more specific" → one version per axis: who · what · outcome
+   - his point shifts → back to step 2
+5. Show, one question at a time:
+   - what would make a farmer see it without being told
+   - story, moment, before/after, numbers or mistake behind it
+   - whose real results back each one
+   - numbers: co-build; defaults in `post-outline/reference/numbers.md`
+6. List what we show, 2–4 items, one line each → he approves.
+7. Format, one question at a time:
+   - what the viewer should feel after
+   - what he has on hand to film
+8. Offer 2–3 formats that fit what we show, from: how-to · story · three reasons why · myth vs truth · numbers breakdown · a mistake I made.
+   - one line each: why it fits
+   - tag the best `(Recommended)`
+9. Output: intention · show · format, plus key answers.
+10. Save `**Intention:**`, `**Show:**` and `**Format:**` atop the outline's Idea section.
 
 ## Checks
 - Over 15 words → cut.
-- Two messages → keep one, park the other.
+- Two messages → keep one, park the other in `bank.md`.
 - Generic ("save time", "be efficient") → push for his number or story.
 - Short and punchy; aim ~10 words.
-- Numbers stay out of the sentence; they go in the post.
+- Numbers stay out of the intention; they go in the post.
 - Farmer wouldn't say it → reword in plain farm language.
 
 ## Rules
+- Nothing before the intention is approved.
 - No preaching: show what it takes, viewer decides.
   - "you should", "quit the job!" → reframe as what it takes
   - he says something preachy → ask, one at a time:
     - what makes him say that
     - how an interested viewer could check it themselves
+- Vague answer → ask for an example or a number.
+  - he asks for help → lay out his method as numbered steps, then ask
 - One question per message; no lists of questions.
 - Never answer for him; offer options only when he's stuck.
 - Each correction from Guillaume → append to `~/Documents/Random_Projects/claude-skills/_system/inbox.md`: `- [skill: post-idea-interview] [scope: <task>] <lesson>. Evidence: "<his words>"`. (ChatGPT: list corrections at the end instead.)

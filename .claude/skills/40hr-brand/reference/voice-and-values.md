@@ -14,6 +14,7 @@ Governs every piece of copy: landing page, emails, social, sales materials.
 - **Use contractions.** "We're," "you're," "don't," "it's," "they've." They keep the voice conversational and close to how the farmer actually talks. Reach for the unfolded form only when the sentence needs formal weight.
 - **Units: "ft²" over "sq. ft."** Cleaner and more modern when referencing greenhouse or field area. Applies to English copy; French copy uses "pi²".
 - **Concision is great, but not at the cost of clarity.** Don't trim meaning for brevity.
+- **Show, don't prescribe.** Give farmers what they need to see it for themselves, and let them decide. Never tell them what they should do. "You should quit your job" → "The greenhouse space you need to quit your off-farm job."
 - **Great narrative line beats clever phrases.** Copy should flow as a story, not a list of claims.
 - **The more story-driven, the better.** Lead with real situations, real farmers, real moments. Features come last, if at all.
 - Voice from the pitch deck is the reference. Example Guillaume endorsed: *"Farming is beautiful. But life is richer when you still have energy for the people in it."*

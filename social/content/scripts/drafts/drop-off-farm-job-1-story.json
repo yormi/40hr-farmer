@@ -180,17 +180,90 @@
   ],
   "stage": "outline",
   "talk_notes": [
-    "Many farmers work off-farm jobs to pay bills but want to farm full-time instead.",
-    "If your off-farm job pays $20,000 a year, you need to replace that income with added farm profit.",
-    "By improving greenhouse tomato yields, growers can add about $10,000 profit per 30x96 ft bed, sometimes in the first year.",
-    "That means just 2 beds focused on higher yields can replace a $20K off-farm income.",
-    "Bonus: running expenses through the farm can save $1,500 in payroll taxes, improving your net income.",
-    "I’ve seen growers double or triple their greenhouse tomato sales to make the jump from part-time to full-time farming.",
-    "The new 40-Hour Farmer initiative helps small growers break free from needing off-farm jobs for a saner life.",
-    "If you want to see what profit is realistic for your farm, comment 'profit' and we’ll help you figure it out.",
-    "Keep Instagram post lines short and simple, written as casual spoken words from my experience.",
-    "Hook on screen needs to be 3 to 7 words for easy reading; \"Working off the farm to pay the mortgage?\" is 8 words—slightly long but works.",
-    "Example calculation: off-farm job income ÷ $10,000 = number of greenhouse beds to focus on."
+    {
+      "group": "Off-farm income problem",
+      "text": "How much more farm profit would you need to make to do that?"
+    },
+    {
+      "group": "Story transitions",
+      "text": "Here's something I keep seeing with tomato growers…"
+    },
+    {
+      "group": "Story transitions",
+      "text": "But I've seen it go the other way too"
+    },
+    {
+      "group": "Story transitions",
+      "text": "So here's how I think about it."
+    },
+    {
+      "group": "Story transitions",
+      "text": "So what would it take for you?"
+    },
+    {
+      "group": "Drew's farm story",
+      "text": "Drew grows tomatoes at Ghost House Farm"
+    },
+    {
+      "group": "Drew's farm story",
+      "text": "Drew's wife quit her job to farm with him."
+    },
+    {
+      "group": "On-screen hook options",
+      "text": "One greenhouse replaced her off-farm job"
+    },
+    {
+      "group": "On-screen hook options",
+      "text": "Your off-farm job vs. one greenhouse"
+    },
+    {
+      "group": "On-screen hook options",
+      "text": "Quit your off-farm job with one greenhouse?"
+    },
+    {
+      "group": "On-screen hook options",
+      "text": "Off-farm job paying the mortgage?"
+    },
+    {
+      "group": "Simple $30K example",
+      "text": "Your job pays $30,000? One 30 by 96 greenhouse, grown for top yield, can probably replace it."
+    },
+    {
+      "group": "Drop-the-job opener",
+      "text": "Want to drop your off-farm job"
+    },
+    {
+      "group": "Instagram writing style",
+      "text": "Hook should be readable in under 2 seconds."
+    },
+    {
+      "group": "Farmer conversations",
+      "text": "I was talking with a few farmers lately."
+    },
+    {
+      "group": "Farmer conversations",
+      "text": "Many of them had a farm job they hated, because they needed it to make ends meet."
+    },
+    {
+      "group": "Focus, not a second job",
+      "text": "A second job splits your focus and complicates your life."
+    },
+    {
+      "group": "Focus, not a second job",
+      "text": "Grow more tomato yield and sell more to the same customers."
+    },
+    {
+      "group": "Focus, not a second job",
+      "text": "Get the money they need without the second job."
+    },
+    {
+      "group": "Farmer conversations",
+      "text": "Helping farmers ditch the job they hate."
+    },
+    {
+      "group": "Realistic yield outcomes",
+      "text": "If you increase your yields, what's possible for you?"
+    }
   ],
   "talk_transcript": [
     {
@@ -291,7 +364,23 @@
     },
     {
       "role": "claude",
-      "text": "We were talking about showing a simple calculation to compare farm income with an off-farm job. Now, can you walk me through what that calculation would look like?"
+      "text": "Which idea feels interesting for you to share today?"
+    },
+    {
+      "role": "claude",
+      "text": "What sparked that idea for you?"
+    },
+    {
+      "role": "you",
+      "text": "The fact that many people have to work enough farm job to make ends meet, while if they were focusing on their farm, they could increase their tomato yield, increase those sales that they can do with the same customer most likely, and get the money they need without having to take enough farm job that split their focus and complicify their life."
+    },
+    {
+      "role": "you",
+      "text": "I was talking with a few farmers lately, and many of them told me that they had, they were working on a farm job, even though they hated it, because they needed it to make ends meet. So I wanted to see what if, like if we're trying to help farmers, how what we do can help them."
+    },
+    {
+      "role": "claude",
+      "text": "What’s the key interesting part for those farmers in this?"
     },
     {
       "role": "you",
@@ -299,7 +388,15 @@
     },
     {
       "role": "claude",
-      "text": "For example, how much does the off-farm job pay per year, and how do we translate that into a number of greenhouse beds or yield to match that income?"
+      "text": "Is it that they could replace their off-farm income just by boosting a couple of tomato beds?"
+    },
+    {
+      "role": "you",
+      "text": "Interesting part is then what is possible for them in terms of like, hey, if you increase your yields, what is, where can you get? What is realistic for you?"
+    },
+    {
+      "role": "claude",
+      "text": "So what’s a realistic outcome a grower could see from increasing their yields?"
     }
   ]
 }

@@ -126,3 +126,15 @@ Format: `post-outline/reference/bank-format.md`.
   - per extra hour: ~$90 · ~$230 · ~$370 vs ~$30/h off-farm job
   - reframe: that farm $/h is the bar an off-farm job has to beat
   - pairs with "Profit per hour"
+
+## Myth vs truth: more land to quit your off-farm job?
+- added: 2026-12-14
+- spark: Growers think quitting the off-farm job takes more land. From what we see, under half a greenhouse of tomatoes can do it.
+- notes:
+  - $20K job, 1.6 to 6 lb/ft² at $4.50/lb, $5K extra costs, about 1,250 ft² of a 30 × 96 greenhouse.
+
+## Myth vs truth: more land to quit your off-farm job
+- added: 2026-12-14
+- spark: Growers think quitting the off-farm job takes more land. It's under half a 30 × 96 tomato greenhouse.
+- notes:
+  - $20K job, 1.6 to 6 lb/ft², $4.50/lb, about 1,250 ft².

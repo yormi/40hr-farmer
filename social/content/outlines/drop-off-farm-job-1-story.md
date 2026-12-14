@@ -4,6 +4,8 @@ Status: draft, awaiting approval
 Series: drop your off-farm job (1 story video, 2 price-ladder video, 3 math carousel)
 
 ## Idea
+**Core:** The greenhouse space you need to quit your off-farm job and farm full-time.
+
 - Want to drop your off-farm job
     - How much more farm profit would you need to make to do that ?
     - You make 20k$ with off-farm job ?

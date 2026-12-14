@@ -38,8 +38,6 @@ description: Turn one idea from the PROFIT post idea bank into an Instagram post
 - One message per post; more → split into a series. Side ideas → `bank.md`.
 - Load voice skill if it exists.
 - Each correction from Guillaume → append to `~/Documents/Random_Projects/claude-skills/_system/inbox.md`: `- [skill: post-outline] [scope: <task>] <lesson>. Evidence: "<his words>"`. Weekly curator turns them into proposals → `/review-skills`.
-- [2026-12-14] [scope: voice talk] Keep it simple and casual when telling stories about farmers’ lives, no complicated details.
-- [2026-12-14] [scope: voice talk] Start fresh when asked, clear all previous notes, and begin the post outline conversation from scratch.
 
 ## Files
 - `reference/numbers.md`: default numbers + proof

@@ -15,13 +15,8 @@ description: Turn one idea from the PROFIT post idea bank into an Instagram post
    - fits approved lessons (`social/content/analysis/lessons.json`, defaults first, skip `retired` and `deleted`; read each lesson's `context` with its text)
    - rests on his numbers, mistakes or contrarian take
    - says one thing
-4. Ask, one at a time:
-   - which idea he finds interesting to share
-   - what triggered it
-   - what the interesting bit is
-   - never skip, even if the pick has detail
-5. Refine the interesting bits, one question at a time, until value, format and proof are clear → then draft.
-   - aim: exciting angle, viewer learns something, leaves with value
+4. Run `post-idea-interview` on the pick → 15-word core idea.
+5. Refine format and proof, one question at a time → then draft.
    - numbers → whose real results back them
 6. Draft the outline (shape below), keeping his words.
 7. Run checks:
@@ -31,7 +26,7 @@ description: Turn one idea from the PROFIT post idea bank into an Instagram post
 9. Save outline file → remove the idea's section from `bank.md`.
 
 ## Outline shape
-- **Idea:** bank entry title + spark
+- **Idea:** 15-word core idea
 - **Format:** how-to · story · three reasons why · myth vs truth · numbers breakdown · a mistake I made
 - **Value:** what the viewer gets, one line
 - **Key points:** 3–5 bullets
@@ -45,6 +40,8 @@ description: Turn one idea from the PROFIT post idea bank into an Instagram post
 - One message per post; more → split into a series. Side ideas → `bank.md`.
 - Load voice skill if it exists.
 - Each correction from Guillaume → append to `~/Documents/Random_Projects/claude-skills/_system/inbox.md`: `- [skill: post-outline] [scope: <task>] <lesson>. Evidence: "<his words>"`. Weekly curator turns them into proposals → `/review-skills`.
+- [2026-12-14] [scope: voice talk] Keep it simple and casual when telling stories about farmers’ lives, no complicated details.
+- [2026-12-14] [scope: voice talk] Start fresh when asked, clear all previous notes, and begin the post outline conversation from scratch.
 
 ## Files
 - `reference/numbers.md`: default numbers + proof

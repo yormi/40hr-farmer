@@ -29,7 +29,7 @@ description: Interview Guillaume on one picked Instagram post idea, in order: in
    - numbers: co-build; defaults in `post-outline/reference/numbers.md`
    - several ways to show it (e.g. a story + a logic) → one post each:
      - he picks one to continue
-     - each other → new `bank.md` section (`post-outline/reference/bank-format.md`), spark = same intention, notes = its show
+     - each other → new `bank.md` section (`post-pick/reference/bank-format.md`), spark = same intention, notes = its show
 6. List what we show, 2–4 items, one line each → he approves.
 7. Format, one question at a time:
    - what the viewer should feel after
@@ -43,13 +43,14 @@ description: Interview Guillaume on one picked Instagram post idea, in order: in
 ## Checks
 - Over 15 words → cut.
 - Two messages → keep one, park the other in `bank.md`.
-- Side idea or bank request → draft its entry per `post-outline/reference/bank-format.md`, worded for him reading it cold in a month → ask if he'll understand it later → yes → add to `bank.md`.
+- Side idea or bank request → draft its entry per `post-pick/reference/bank-format.md`, worded for him reading it cold in a month → ask if he'll understand it later → yes → add to `bank.md`.
 - Generic ("save time", "be efficient") → push for his number or story.
 - Short and punchy; aim ~10 words.
 - Numbers stay out of the intention; they go in the post.
 - Farmer wouldn't say it → reword in plain farm language.
 
 ## Rules
+- Every answer and option → run `post-outline/reference/takeaway-test.md`; challenge per its rules.
 - Nothing before the intention is approved.
 - No preaching: show what it takes, viewer decides.
   - "you should", "quit the job!" → reframe as what it takes

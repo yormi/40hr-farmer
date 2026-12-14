@@ -816,5 +816,11 @@
       "format": "numbers breakdown"
     }
   },
-  "core": "The greenhouse space it takes to replace your off-farm income."
+  "core": "The greenhouse space it takes to replace your off-farm income.",
+  "outline_transcript": [
+    {
+      "role": "claude",
+      "text": "Gaps: why now (the current fields still hold the old Story draft, and the interview gave no trigger). The cost to the farmer and the bridge numbers are already covered.\n> Conversations with growers who took off-farm jobs to pay the mortgage (Recommended)\n> The season: winter planning\n> A grower's result\nWhy now?"
+    }
+  ]
 }

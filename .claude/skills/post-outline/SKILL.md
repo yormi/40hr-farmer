@@ -15,9 +15,12 @@ description: Turn one idea from the PROFIT post idea bank into an Instagram post
    - fits approved lessons (`social/content/analysis/lessons.json`, defaults first, skip `retired` and `deleted`; read each lesson's `context` with its text)
    - rests on his numbers, mistakes or contrarian take
    - says one thing
-4. Ask for a 30-second voice memo on the pick: farm moment, surprise, or belief most growers don't share.
+4. Ask, one at a time:
+   - which idea he finds interesting to share
+   - what triggered it
+   - what the interesting bit is
    - never skip, even if the pick has detail
-5. Ask refining questions, one at a time, until value, format and proof are clear → then draft.
+5. Refine the interesting bits, one question at a time, until value, format and proof are clear → then draft.
    - aim: exciting angle, viewer learns something, leaves with value
    - numbers → whose real results back them
 6. Draft the outline (shape below), keeping his words.

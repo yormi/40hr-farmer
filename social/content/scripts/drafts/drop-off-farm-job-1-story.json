@@ -180,12 +180,126 @@
   ],
   "stage": "outline",
   "talk_notes": [
-    "Talking with farmers, many said they have to have an off-farm job to make ends meet.",
-    "They'd rather be farming full-time.",
-    "It's a lot of stress to juggle two jobs.",
-    "They can't be fully focused on their own farm business that needs attention.",
-    "I understood it's something they care about and we need to solve.",
-    "They think it's easier to make money from an off-farm job than by anything they can do on their farm.",
-    "One grower increased by 3 times the sales they were doing with their tomatoes."
+    "Many farmers work off-farm jobs to pay bills but want to farm full-time instead.",
+    "If your off-farm job pays $20,000 a year, you need to replace that income with added farm profit.",
+    "By improving greenhouse tomato yields, growers can add about $10,000 profit per 30x96 ft bed, sometimes in the first year.",
+    "That means just 2 beds focused on higher yields can replace a $20K off-farm income.",
+    "Bonus: running expenses through the farm can save $1,500 in payroll taxes, improving your net income.",
+    "I’ve seen growers double or triple their greenhouse tomato sales to make the jump from part-time to full-time farming.",
+    "The new 40-Hour Farmer initiative helps small growers break free from needing off-farm jobs for a saner life.",
+    "If you want to see what profit is realistic for your farm, comment 'profit' and we’ll help you figure it out.",
+    "Keep Instagram post lines short and simple, written as casual spoken words from my experience.",
+    "Hook on screen needs to be 3 to 7 words for easy reading; \"Working off the farm to pay the mortgage?\" is 8 words—slightly long but works.",
+    "Example calculation: off-farm job income ÷ $10,000 = number of greenhouse beds to focus on."
+  ],
+  "talk_transcript": [
+    {
+      "role": "you",
+      "text": "[about 4 · Math] there are too many numbers in that section I like it simpler way to show people like if you have a job and if you need enough pays 30,000 a year well then you need then with half of 30 by 96 Greenhouse of tomato by focusing on that Greenhouse yields you can probably replace your phone income"
+    },
+    {
+      "role": "claude",
+      "text": "- Added **3 simpler versions**: only **$30,000 job** and **one 30 by 96 greenhouse**.\n- Took out **pounds per square foot** and **price per pound**.\n- Example: \"Your job pays **$30,000**? One 30 by 96 greenhouse, grown for top yield, can probably replace it.\"\n- Did you say **\"half of\"** a greenhouse, or just **one**?"
+    },
+    {
+      "role": "you",
+      "text": "Reread the full current draft out loud in your head. Check it flows as spoken words and gives enough context for a grower who's never heard of us to understand each line. For each beat that needs it, add a fixed version. Then list what you changed and why."
+    },
+    {
+      "role": "claude",
+      "text": "- **Ghost House** fixed: now opens with **\"Drew grows tomatoes at Ghost House Farm\"**. Strangers didn't know the farm or Drew.\n- **Math** fixed: \"pushed for yield\" is now **\"run for high yields, can bring in that much\"**, which is plainer spoken.\n- **Hook, Growers, Quote, CTA** read fine out loud, so I left them unchanged.\n- Is Drew's **farm location** worth adding for context, like the state or region?"
+    },
+    {
+      "role": "you",
+      "text": "it feels like the current draft is very poorly written like there's no link between the paragraphs"
+    },
+    {
+      "role": "claude",
+      "text": "- Rewrote **five beats** as one **story**, each leading into the next: **mortgage → \"Drew made that jump\" → \"what that changed for his family\" → \"So what would it take for you?\" → CTA**.\n- Hook unchanged; it sets up the **\"So what would it take\"** callback in the math beat.\n- Every old version is **still there** to switch back to.\n- Is **\"Drew made that jump\"** accurate? His **wife** quit her job, not Drew."
+    },
+    {
+      "role": "you",
+      "text": "I don't want to quote I want a script to be me talking telling my experience sharing my experience I don't want to go through quotes and explaining the quotes I want to be more casual saying hey here's what I've been seeing working in the market here's my experience can you make the draft more in that direction"
+    },
+    {
+      "role": "claude",
+      "text": "- Rewrote **all six beats** in **your voice**: \"Here's something **I keep seeing** with tomato growers…\"\n- **No more quote**: you just say Drew's wife **quit her job to farm with him**.\n- Linked beats with spoken transitions like **\"But I've seen it go the other way too\"** and **\"So here's how I think about it.\"**\n- Can you say **\"I work with Drew,\"** or keep it as just **\"Drew, at Ghost House Farm\"**?"
+    },
+    {
+      "role": "you",
+      "text": "[about Hook] whay better"
+    },
+    {
+      "role": "claude",
+      "text": "- Great, **Hook stays as is**.\n- Want me to tighten the **next beat** to match its tone?"
+    },
+    {
+      "role": "you",
+      "text": "the whole script is way better"
+    },
+    {
+      "role": "claude",
+      "text": "- Great, **every beat stays as picked**.\n- Your voice, \"**what I keep seeing**,\" is what made the difference.\n- One open question: can you say **\"I work with Drew\"**, or just **\"Drew, at Ghost House Farm\"**?"
+    },
+    {
+      "role": "you",
+      "text": "I want the on-screen hook to be as sharp as possible can you improve them the suggestions that you made"
+    },
+    {
+      "role": "claude",
+      "text": "- Added **3 sharper on-screen hooks**:  \n**\"One greenhouse replaced her off-farm job\"** (picked),  \n**\"Your off-farm job vs. one greenhouse\"**,  \n**\"Quit your off-farm job with one greenhouse?\"**\n- I picked the first one because it's a **real outcome** (Drew's wife), not just a promise.\n- Your old three are **still there** to switch back to.\n- Is **\"replaced\"** fair, since Drew's greenhouse growth is what let her quit?"
+    },
+    {
+      "role": "you",
+      "text": "the one I like the most is still \"Working off the farm to pay the mortgage?\""
+    },
+    {
+      "role": "claude",
+      "text": "- ✅ On-screen hook is now **\"Working off the farm to pay the mortgage?\"**\n- Took out **\"Still\"** so it's shorter.\n- Want **\"Still\"** back?"
+    },
+    {
+      "role": "you",
+      "text": "how long is a good hook on screen hook on an Instagram post"
+    },
+    {
+      "role": "claude",
+      "text": "Could not reach Claude."
+    },
+    {
+      "role": "you",
+      "text": "try again"
+    },
+    {
+      "role": "claude",
+      "text": "Could not reach Claude."
+    },
+    {
+      "role": "you",
+      "text": "why not"
+    },
+    {
+      "role": "claude",
+      "text": "Could not reach Claude."
+    },
+    {
+      "role": "you",
+      "text": "again"
+    },
+    {
+      "role": "claude",
+      "text": "- **3–7 words** is the sweet spot; it should be readable in **under 2 seconds**.\n- Yours, \"Working off the farm to pay the mortgage?\", is **8 words**: slightly long, but it works.\n- A shorter option would be **\"Off-farm job paying the mortgage?\"** (**6 words**).\n- Want me to add that as a version?"
+    },
+    {
+      "role": "claude",
+      "text": "We were talking about showing a simple calculation to compare farm income with an off-farm job. Now, can you walk me through what that calculation would look like?"
+    },
+    {
+      "role": "you",
+      "text": ""
+    },
+    {
+      "role": "claude",
+      "text": "For example, how much does the off-farm job pay per year, and how do we translate that into a number of greenhouse beds or yield to match that income?"
+    }
   ]
 }

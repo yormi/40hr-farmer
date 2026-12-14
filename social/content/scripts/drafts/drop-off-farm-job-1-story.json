@@ -147,7 +147,7 @@
     }
   ],
   "chosen": 0,
-  "step": 3,
+  "step": 2,
   "reviewed": "check",
   "hook_options": [
     "Working off-farm to pay the mortgage?",
@@ -178,5 +178,14 @@
       "text": "\"Want to see what the numbers look like on your farm? Comment PROFIT. You'll get a few questions in your DMs to sharpen the picture.\""
     }
   ],
-  "stage": "outline"
+  "stage": "outline",
+  "talk_notes": [
+    "Talking with farmers, many said they have to have an off-farm job to make ends meet.",
+    "They'd rather be farming full-time.",
+    "It's a lot of stress to juggle two jobs.",
+    "They can't be fully focused on their own farm business that needs attention.",
+    "I understood it's something they care about and we need to solve.",
+    "They think it's easier to make money from an off-farm job than by anything they can do on their farm.",
+    "One grower increased by 3 times the sales they were doing with their tomatoes."
+  ]
 }

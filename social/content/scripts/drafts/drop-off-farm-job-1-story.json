@@ -160,37 +160,39 @@
     {
       "name": "Opening",
       "why_now": "Growers I've talked with lately took off-farm jobs to pay the mortgage.",
-      "why_it_matters": "The job takes their energy for the farm, family time, and pushes farm projects back.",
+      "why_it_matters": "I can relate. I work full time at Orisha.Tomato yields, lettuce yields, designing and building a system to automate seedling irrigation, reviewing soil tests and , soil plan, financial model, training the team, building systems to support them. It's hard to prioritize everything. It's stressful to forget important details. Things don't go as fast as I'd like.",
       "who": "Growers already growing greenhouse tomatoes, with an off-farm job."
     },
     {
       "name": "Job income",
-      "point": "Take a $20K off-farm job as the reference.",
+      "point": "Say you have a $20K off-farm job.",
       "bullets": [
-        "$20K a year to replace to quit and farm full time"
+        "To quit that job, we need to replace that income with farm profit"
       ]
     },
     {
       "name": "Yield gap",
       "point": "From what we've seen, there's a lot of room in greenhouse tomatoes.",
       "bullets": [
-        "Average 1.6 lb/ft², 6 possible in year one, at $4.50/lb.",
-        "About $5K extra costs to grow more, so $25K more sales to keep $20K."
+        "Average between 1 and 2 lb/ft²",
+        "The best grower we work with do 9 lb/ft²",
+        "From what I've seen working with growers, I believe we can go from 1 to 6 in one year"
       ]
     },
     {
       "name": "Greenhouse space",
-      "point": "Under half a greenhouse can replace a $20K job.",
+      "point": "Going from 1 to 6 lb/ft² at $5/lb, about a third of a greenhouse can replace a $20K job.",
       "bullets": [
-        "About 1,250 ft² of a 30 × 96 greenhouse."
+        "About 1,000 ft² of a 30 × 96 greenhouse.",
+        "About $5K extra costs to grow more, so $25K more sales to keep $20K."
       ]
     },
     {
       "name": "Bridge",
       "point": "Your price and your yield today move that number.",
       "bullets": [
-        "Sell at $6/lb instead of $4.50: about 950 ft².",
-        "Already at 3 lb/ft² instead of 1.6: about 1,850 ft², because there's less room to gain."
+        "Sell at $6/lb instead of $5: about 830 ft².",
+        "Already at 3 lb/ft² instead of 1: about 1,670 ft², because there's less room to gain."
       ]
     },
     {
@@ -918,6 +920,62 @@
     {
       "role": "claude",
       "text": "> Approve and save (Recommended)\n> Sharper\n> More personal\n\nDoes the outline work for you now?"
+    },
+    {
+      "role": "you",
+      "text": "[about Job income] Adeline saying describing how simpler their life is going to be without the job if they make the the profit from the farm instead of having to have an extra job"
+    },
+    {
+      "role": "claude",
+      "text": "With your new numbers, 1 to 6 lb/ft² at $5/lb, the space comes out to 1,000 ft², about a third of a 30 × 96. The outline still says 1,250.\n\n> Use 1,000 ft² and update the bridge (Recommended)\n> Go back to $4.50/lb and 1,250 ft²\n\nWhich numbers do you want?"
+    },
+    {
+      "role": "you",
+      "text": "[about Job income] Adeline saying describing how simpler their life is going to be without the job if they make the the profit from the farm instead of having to have an extra job"
+    },
+    {
+      "role": "claude",
+      "text": "At 1 to 6 lb/ft² and $5/lb, the space is 1,000 ft², about a third of a 30 × 96, not 1,250.\n\n> Use 1,000 ft² and update the bridge (Recommended)\n> Go back to $4.50/lb and 1,250 ft²\n\nWhich numbers do you want?"
+    },
+    {
+      "role": "you",
+      "text": "I pick: Use 1,000 ft² and update the bridge"
+    },
+    {
+      "role": "claude",
+      "text": "> Approve and save (Recommended)\n> Sharper\n> More personal\n\nDoes this outline work for you?"
+    },
+    {
+      "role": "you",
+      "text": "[about Job income] can we turn it as my experience that working with doreisha full time it's hard on the farm because all the projects have to to take so much space in my mind and take so much time and it's hard to stay focused and get shit don"
+    },
+    {
+      "role": "claude",
+      "text": "I read \"doreisha\" as Orisha, your full-time job next to the farm. One real project would make growers feel it.\n\nWhat's one farm project that dragged on because your head was at work?"
+    },
+    {
+      "role": "you",
+      "text": "[about Job income] I'm working at improving the yellowtail with tomatoes improving the yields of our lettuce and I'm building a building flood table and flooding racks but also last year I built a cold room Cold Storage and I don't have time to do everything I'll have time to analyze the soil test and figure a plan to overcome sore problems my struggle to get the financial model to track our results to train the team to build system to support the team all of that"
+    },
+    {
+      "role": "claude",
+      "text": "That long list is the point: growers will recognize their own. On camera, three would land faster than all of them.\n\n> Flood tables, soil tests, training the team (Recommended)\n> Tomato yields, lettuce yields, cold storage\n> Say the whole list, fast, so it feels heavy\n\nWhich ones do you want to say?"
+    },
+    {
+      "role": "you",
+      "text": "I pick: Say the whole list, fast, so it feels heavy"
+    },
+    {
+      "role": "claude",
+      "text": "> Approve and save (Recommended)\n> Sharper\n> More personal\n\nDoes this outline work for you?"
+    },
+    {
+      "role": "you",
+      "text": "[about Job income] okay can we move if I could just added in the white matters part"
+    },
+    {
+      "role": "claude",
+      "text": "The full list makes the opening long, and viewers decide in the first seconds.\n\n> Keep three: tomato yields, soil tests, training the team (Recommended)\n> Keep the whole list, said fast\n\nHow much of the list should open the video?"
     }
   ]
 }

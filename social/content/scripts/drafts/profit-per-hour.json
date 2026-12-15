@@ -29,6 +29,12 @@
   ],
   "idea": "## Profit per hour\n- added: 2026-12-11\n- spark: profit per hour, not profit per year\n- notes:\n  - use past data for this post",
   "title": "Profit per hour",
-  "step": 2,
-  "outline": "social/content/outlines/profit-per-hour.md"
+  "step": 3,
+  "outline": "social/content/outlines/profit-per-hour.md",
+  "outline_transcript": [
+    {
+      "role": "claude",
+      "text": "I see three gaps: why now, how many hours your past data shows, and the hours behind the typical 1.6 lb/ft² house.\n\n> A conversation with a farmer\n> End of season, yearly totals are in (Recommended)\n> A result from your own past data\nWhy now?"
+    }
+  ]
 }

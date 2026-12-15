@@ -167,14 +167,15 @@
       "name": "Job income",
       "point": "Take a $20K off-farm job as the reference.",
       "bullets": [
-        "$20K a year, plus about $5K extra costs, so $25K more sales."
+        "$20K a year to replace to quit and farm full time"
       ]
     },
     {
       "name": "Yield gap",
       "point": "From what we've seen, there's a lot of room in greenhouse tomatoes.",
       "bullets": [
-        "Average 1.6 lb/ft², 6 possible in year one, at $4.50/lb."
+        "Average 1.6 lb/ft², 6 possible in year one, at $4.50/lb.",
+        "About $5K extra costs to grow more, so $25K more sales to keep $20K."
       ]
     },
     {
@@ -186,7 +187,7 @@
     },
     {
       "name": "Bridge",
-      "point": "Your price and your yield today move that number. So what's yours?",
+      "point": "Your price and your yield today move that number.",
       "bullets": [
         "Sell at $6/lb instead of $4.50: about 950 ft².",
         "Already at 3 lb/ft² instead of 1.6: about 1,850 ft², because there's less room to gain."
@@ -194,7 +195,8 @@
     },
     {
       "name": "CTA",
-      "point": "Comment PROFIT. You'll get a few questions in your DMs, and we'll work it out with you."
+      "point": "You'd like to help to figure out how much income you can replace with your tomatoes. Comment PROFIT. You'll get a few questions in your DMs, and we'll work it out with you.",
+      "bullets": []
     }
   ],
   "stage": "outline",
@@ -892,6 +894,30 @@
     {
       "role": "claude",
       "text": "The bridge should open the question, and only the CTA should say PROFIT.\n\n> End on the open question: \"So what's your number?\" (Recommended)\n> End on the two examples, no question\n> Merge bridge and CTA into one beat\n\nHow should the bridge end?"
+    },
+    {
+      "role": "you",
+      "text": "I pick: End on the two examples, no question"
+    },
+    {
+      "role": "claude",
+      "text": "> Approve and save (Recommended)\n> Sharper\n> More personal\n\nDoes this outline work for you?"
+    },
+    {
+      "role": "you",
+      "text": "[about Job income] move the 5K of extra cost and the second date"
+    },
+    {
+      "role": "claude",
+      "text": "I read \"second date\" as \"second bullet\", so the $5K sits on its own line under the $20K.\n\n> Yes, second bullet (Recommended)\n> Move it to the Yield gap beat\n> Remove it\n\nIs that where you want the $5K?"
+    },
+    {
+      "role": "you",
+      "text": "I pick: Move it to the Yield gap beat"
+    },
+    {
+      "role": "claude",
+      "text": "> Approve and save (Recommended)\n> Sharper\n> More personal\n\nDoes the outline work for you now?"
     }
   ]
 }

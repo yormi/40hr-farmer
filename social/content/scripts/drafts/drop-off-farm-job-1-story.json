@@ -147,7 +147,7 @@
     }
   ],
   "chosen": 0,
-  "step": 5,
+  "step": 2,
   "reviewed": "check",
   "hook_options": [
     "Working off-farm to pay the mortgage?",
@@ -178,7 +178,7 @@
       "text": "\"Want to see what the numbers look like on your farm? Comment PROFIT. You'll get a few questions in your DMs to sharpen the picture.\""
     }
   ],
-  "stage": "script",
+  "stage": "outline",
   "talk_notes": [
     {
       "group": "Off-farm income problem",

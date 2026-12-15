@@ -66,24 +66,44 @@
   ],
   "fields": [
     {
-      "name": "Idea",
-      "text": "Crop capacity: light isn't much of an issue; 12 months a year at the farm in Quebec."
+      "name": "Opening",
+      "why_now": "",
+      "why_it_matters": "",
+      "who": ""
     },
     {
-      "name": "Format",
-      "text": "Myth vs truth"
+      "name": "Beat 1",
+      "point": "Myth: northern winter light is too low to grow tomatoes year round.",
+      "proof": "",
+      "bullets": []
     },
     {
-      "name": "Value",
-      "text": "See that winter light may not be what stops your greenhouse tomatoes, even this far north."
+      "name": "Beat 2",
+      "point": "Truth: at the farm in Quebec, we grow 12 months, and light hasn't been the main issue. [Guillaume: your real moment or numbers here]",
+      "proof": "",
+      "bullets": []
     },
     {
-      "name": "Key points",
-      "text": "• Myth: northern winter light is too low to grow tomatoes year round.\n• Truth: at the farm in Quebec, we grow 12 months, and light hasn't been the main issue. [Guillaume: your real moment or numbers here]\n• What actually sets crop capacity instead. [Guillaume: name the one real limit from your voice memo]\n• Reference point: if we can do it here, check what really limits your own greenhouse before blaming the light."
+      "name": "Beat 3",
+      "point": "What actually sets crop capacity instead. [Guillaume: name the one real limit from your voice memo]",
+      "proof": "",
+      "bullets": []
+    },
+    {
+      "name": "Beat 4",
+      "point": "Reference point: if we can do it here, check what really limits your own greenhouse before blaming the light.",
+      "proof": "",
+      "bullets": []
+    },
+    {
+      "name": "Bridge",
+      "point": "",
+      "proof": "",
+      "bullets": []
     },
     {
       "name": "CTA",
-      "text": "\"Comment PROFIT and I'll DM you a few quick questions to show you what's possible with your greenhouse tomatoes.\""
+      "point": "Comment PROFIT and I'll DM you a few quick questions to show you what's possible with your greenhouse tomatoes."
     }
   ],
   "idea": "Crop capacity\n    - Light = not much of an issue\n    - 12 months at the farm in Quebec",

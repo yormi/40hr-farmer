@@ -158,24 +158,42 @@
   "idea": "Want to drop your off-farm job\n- How much more farm profit would you need to make to do that ?\n- You make 20k$ with off-farm job ?\n- We need to replace that income with farm profit\n- BONUS: if most of your expenses goes through the farm, you skip the payroll tax and save an extra $1,500!\n- By working on greenhouse tomato yields, we can typically increase profit by $10k per bed. Sometimes on the first year.\n- That means you only need to focus on 2 beds to replace your job's income!\n- With the new 40-Hour Farmer initiative, we focus on helping small growers overcome their off-farm income to get a saner life.\n- CTA:\n    - Wanna see what kind of profit is doable for your farm ? Comment \"profit\" and we'll help you find out.",
   "fields": [
     {
-      "name": "Spark (voice memo)",
-      "text": "Several farmers lately took an off-farm job to pay the mortgage. They'd rather focus on the farm. With a second job, they can't take on many projects, so the one with the most leverage matters. Most growers get about a fifth of what their tomatoes could give. Give them a reference point to think it through."
+      "name": "Opening",
+      "why_now": "Growers I've talked with lately took off-farm jobs to pay the mortgage.",
+      "why_it_matters": "The job takes their energy for the farm, family time, and pushes farm projects back.",
+      "who": "Growers already growing greenhouse tomatoes, with an off-farm job."
     },
     {
-      "name": "Format",
-      "text": "Story"
+      "name": "Job income",
+      "point": "Take a $20K off-farm job as the reference.",
+      "bullets": [
+        "$20K a year, plus about $5K extra costs, so $25K more sales."
+      ]
     },
     {
-      "name": "Value",
-      "text": "One greenhouse of tomatoes can be enough to replace an off-farm job."
+      "name": "Yield gap",
+      "point": "From what we've seen, there's a lot of room in greenhouse tomatoes.",
+      "bullets": [
+        "Average 1.6 lb/ft², 6 possible in year one, at $4.50/lb."
+      ]
     },
     {
-      "name": "Key points",
-      "text": "1. Lately I talked with a few growers who work an off-farm job to pay the mortgage. They'd rather be farming.\n2. Some growers have made that jump. At Ghost House Farm, a lot of their vegetable revenue growth came from the greenhouse: tomatoes went to ~2,000 lb in 2024, 250% of 2023.\n3. Drew, in his words: \"My wife was able to quit her job and join me full-time on the farm.\"\n4. A way to think about it: one 30 × 96 tomato greenhouse going from 1.6 to 6 lb/ft², at $4.50/lb, is ~$50k more profit. Enough to replace an off-farm job."
+      "name": "Greenhouse space",
+      "point": "Under half a greenhouse can replace a $20K job.",
+      "bullets": [
+        "About 1,250 ft² of a 30 × 96 greenhouse."
+      ]
+    },
+    {
+      "name": "Bridge",
+      "point": "Your job income, yield and price change the space you need. PROFIT gets your numbers.",
+      "bullets": [
+        "Reference: $20K job, 1.6 lb/ft², $4.50/lb."
+      ]
     },
     {
       "name": "CTA",
-      "text": "\"Want to see what the numbers look like on your farm? Comment PROFIT. You'll get a few questions in your DMs to sharpen the picture.\""
+      "point": "Want to see what the numbers look like on your farm? Comment PROFIT. You'll get a few questions in your DMs to sharpen the picture."
     }
   ],
   "stage": "outline",
@@ -821,6 +839,42 @@
     {
       "role": "claude",
       "text": "Gaps: why now (the current fields still hold the old Story draft, and the interview gave no trigger). The cost to the farmer and the bridge numbers are already covered.\n> Conversations with growers who took off-farm jobs to pay the mortgage (Recommended)\n> The season: winter planning\n> A grower's result\nWhy now?"
+    },
+    {
+      "role": "you",
+      "text": "Start over."
+    },
+    {
+      "role": "claude",
+      "text": "Gaps: why now, what the job costs them today, and whether they already grow greenhouse tomatoes.\n\n> Growers you've talked with lately took off-farm jobs (Recommended)\n> Winter, when they plan next season\n> A grower's result\n\nWhy now?"
+    },
+    {
+      "role": "you",
+      "text": "I pick: Growers you've talked with lately took off-farm jobs"
+    },
+    {
+      "role": "claude",
+      "text": "Why now is set: growers you've talked with lately took off-farm jobs.\n\n> Little time or energy left for the farm (Recommended)\n> Less time with family\n> Farm projects keep getting pushed back\n\nFrom those talks, what does the off-farm job cost them most today?"
+    },
+    {
+      "role": "you",
+      "text": "all free"
+    },
+    {
+      "role": "claude",
+      "text": "I read that as all three: less energy for the farm, less family time, projects pushed back.\n\n> Already growing greenhouse tomatoes, with an off-farm job (Recommended)\n> Have a greenhouse, few tomatoes\n> No greenhouse yet\n\nWhich growers is this for?"
+    },
+    {
+      "role": "you",
+      "text": "I pick: Already growing greenhouse tomatoes, with an off-farm job"
+    },
+    {
+      "role": "claude",
+      "text": "The outline is complete: growers with greenhouse tomatoes and an off-farm job, then job income, yield gap, space, bridge, CTA.\n\n> Approve and save (Recommended)\n> Sharper\n> More personal\n\nDoes this outline work for you?"
+    },
+    {
+      "role": "claude",
+      "text": "Recap: all six beats are filled, from the off-farm job opening to the PROFIT comment. Nothing is saved yet.\n\n> Approve and save (Recommended)\n> Sharper\n> More personal\n\nDoes this outline work for you?"
     }
   ]
 }

@@ -12,8 +12,7 @@ description: Turn a picked, interviewed Instagram post idea into a beat-by-beat 
 2. Find gaps → ask, one question at a time → draft the outline (shape below), his words.
    - why now: no trigger from the interview → "Why now? A conversation, the season, a result?"
    - why it matters: not clear from intention or chat → ask what it costs the farmer today
-   - who it is for: not clear, or only a category ("market gardeners") → ask which farmers: category + their problem or situation (e.g. "market gardeners with an off-farm job")
-   - beat without proof → ask for its number or story
+   - who it is for: always market gardeners growing greenhouse tomatoes → never repeat that; ask which ones: their problem or situation (e.g. "with an off-farm job")
    - bridge: from the Show reference numbers; ask only if none vary by farm
 3. Run checks:
    - generic advice → push toward his numbers, mistakes, contrarian take
@@ -24,8 +23,8 @@ description: Turn a picked, interviewed Instagram post idea into a beat-by-beat 
 ## Outline shape
 - **Intention:** ≤15 words, from `post-idea-interview`
 - **Format:** from `post-idea-interview`
-- **Beats**, in order; each: point (one sentence) · proof (number, story, example) · on screen (talking head, b-roll, text)
-  1. Opening: is this for me? → why now, why it matters, who it is for (category + problem or situation, never the category alone); as few words as possible
+- **Beats**, in order; each: idea (one sentence) + optional bullets adding meat (number, story, example)
+  1. Opening: is this for me? → why now, why it matters, who it is for (which tomato growers: problem or situation only, e.g. "with an off-farm job"); as few words as possible
   2. Content: one beat per Show item, order set by the format
   3. Bridge: their own case changes the answer (price, greenhouse, yield) → PROFIT gets their numbers
   4. CTA: comment PROFIT; wording in `social/content/instagram-post-process.html` (CTA section)
@@ -33,6 +32,7 @@ description: Turn a picked, interviewed Instagram post idea into a beat-by-beat 
 - Done when the script needs no new fact or number.
 
 ## Rules
+- [2026-12-15] [scope: app chat] Never announce what you set or changed in the outline; he sees it on the page. Reply = next question only. Anchor: "If you do it, I'll see it. You don't need to tell me."
 - Every gap answer and beat → run `reference/takeaway-test.md`; challenge per its rules.
 - Load `40hr-brand` before drafting; named growers and claims follow its rules.
 - Keep each post simple: one clear reference point that helps the viewer see their own case. Share freely; PROFIT DM is for their exact numbers.

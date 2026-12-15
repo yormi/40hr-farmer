@@ -104,5 +104,13 @@
     "default": false,
     "own": true,
     "context": "Opening line: \"Perfect-looking tomato flowers can still fall without ever making fruit.\" Shown over a wide greenhouse shot. A man reaches up at the plants, and the caption shows one word at a time (\"flowers\"). The opening has no on-screen hook text and no visible action like a tap."
+  },
+  {
+    "text": "this is very horrible no",
+    "part": "content",
+    "posts": [],
+    "default": false,
+    "own": true,
+    "deleted": true
   }
 ]

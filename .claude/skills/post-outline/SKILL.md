@@ -26,13 +26,13 @@ description: Turn a picked, interviewed Instagram post idea into a beat-by-beat 
 - **Beats**, in order; each: idea (one sentence) + optional bullets adding meat (number, story, example)
   1. Opening: is this for me? → why now, why it matters, who it is for (which tomato growers: problem or situation only, e.g. "with an off-farm job"); as few words as possible
   2. Content: one beat per Show item, order set by the format
-  3. Bridge: their own case changes the answer (price, greenhouse, yield) → PROFIT gets their numbers
+  3. Bridge: their own case changes the answer (price, greenhouse, yield) → PROFIT gets their numbers; promise only what the DM does (`40hr-brand/reference/profit-dm.md`)
   4. CTA: comment PROFIT; wording in `social/content/instagram-post-process.html` (CTA section)
 - **Lessons:** 1–2 approved, non-default lessons applied, as `#<index> (<beat>)`; defaults followed without listing
 - Done when the script needs no new fact or number.
 
 ## Rules
-- [2026-12-15] [scope: app chat] Never announce what you set or changed in the outline; he sees it on the page. Reply = next question only. Anchor: "If you do it, I'll see it. You don't need to tell me."
+- [2026-12-15] [scope: app chat] Never state what was done, set or completed (no recaps, no "the outline is complete"); he sees it on the page. Reply = next question only. Anchor: "If you do it, I'll see it. You don't need to tell me." · "remove that kind of line from the chat that's just stating what has been done."
 - Every gap answer and beat → run `reference/takeaway-test.md`; challenge per its rules.
 - Load `40hr-brand` before drafting; named growers and claims follow its rules.
 - Keep each post simple: one clear reference point that helps the viewer see their own case. Share freely; PROFIT DM is for their exact numbers.

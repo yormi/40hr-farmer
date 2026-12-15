@@ -186,14 +186,15 @@
     },
     {
       "name": "Bridge",
-      "point": "Your job income, yield and price change the space you need. PROFIT gets your numbers.",
+      "point": "Your price and your yield today move that number. So what's yours?",
       "bullets": [
-        "Reference: $20K job, 1.6 lb/ft², $4.50/lb."
+        "Sell at $6/lb instead of $4.50: about 950 ft².",
+        "Already at 3 lb/ft² instead of 1.6: about 1,850 ft², because there's less room to gain."
       ]
     },
     {
       "name": "CTA",
-      "point": "Want to see what the numbers look like on your farm? Comment PROFIT. You'll get a few questions in your DMs to sharpen the picture."
+      "point": "Comment PROFIT. You'll get a few questions in your DMs, and we'll work it out with you."
     }
   ],
   "stage": "outline",
@@ -875,6 +876,22 @@
     {
       "role": "claude",
       "text": "Recap: all six beats are filled, from the off-farm job opening to the PROFIT comment. Nothing is saved yet.\n\n> Approve and save (Recommended)\n> Sharper\n> More personal\n\nDoes this outline work for you?"
+    },
+    {
+      "role": "you",
+      "text": "[about Bridge] can you like this is this is not a very good Bridge can you improve it"
+    },
+    {
+      "role": "claude",
+      "text": "The reference only helps once they see their own farm move it: a better price shrinks the space, a better starting yield grows it.\n\n> Price and current yield (Recommended)\n> Price only, simpler\n> Size of the job income\n\nWhich difference should the bridge show?"
+    },
+    {
+      "role": "you",
+      "text": "[about Bridge] it seems like the bridge in the city overlap each other how can we do better than that"
+    },
+    {
+      "role": "claude",
+      "text": "The bridge should open the question, and only the CTA should say PROFIT.\n\n> End on the open question: \"So what's your number?\" (Recommended)\n> End on the two examples, no question\n> Merge bridge and CTA into one beat\n\nHow should the bridge end?"
     }
   ]
 }

@@ -10,3 +10,4 @@ Use unless Guillaume gives others.
 - Owner's own time: profit, not labor cost
 - Hired labor: 2 → 3 h/bed/week at $23/h
 - Proof: Drew, Ghost House Farm, ~1 → 4.8 lb/ft² over a few emails, short season · Orisha farm ~7.3 lb/ft² ($90k on 7 beds at $3.50/lb)
+- [2026-12-14] [scope: off-farm pay → greenhouse space] Convert pay to greenhouse space with profit, never sales. Anchor: "it has to be not sales but profit"

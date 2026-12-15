@@ -58,12 +58,11 @@
   {
     "text": "there is no hook on that post",
     "part": "hook",
-    "posts": [
-      "https://www.instagram.com/reel/DgyEgZgSomc/"
-    ],
+    "posts": [],
     "default": false,
     "own": true,
-    "context": "Opened on \"Snapping every starter could be keeping your plants weak\" over greenhouse footage of tomato plants with wilted leaves. The caption also opened soft: \"Prune them, keep them, too many, too few, Its tough to know.\""
+    "context": "Opened on \"Snapping every starter could be keeping your plants weak\" over greenhouse footage of tomato plants with wilted leaves. The caption also opened soft: \"Prune them, keep them, too many, too few, Its tough to know.\"",
+    "deleted": true
   },
   {
     "text": "using subtitle  with one word at a time it's pretty hard to read if we're not  listening with the sound",
@@ -113,5 +112,14 @@
     "own": true,
     "deleted": true,
     "context": "Reel on tomato sucker pruning: weak plants → keep one sucker. Test: leaf along your forearm; if it doesn't reach the elbow, grow next sucker one leaf, pinch before cluster (\"flat leaf\" = extra solar panel). Ends: weekly spotting = partner's job; CTA garbled."
+  },
+  {
+    "text": "there's no hook visual hook on the screen",
+    "part": "hook",
+    "posts": [
+      "https://www.instagram.com/reel/DgyEgZgSomc/"
+    ],
+    "default": false,
+    "own": true
   }
 ]

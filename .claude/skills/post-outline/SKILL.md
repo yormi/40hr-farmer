@@ -12,6 +12,7 @@ description: Turn a picked, interviewed Instagram post idea into a beat-by-beat 
 2. Find gaps → ask, one question at a time → draft the outline (shape below), his words.
    - why now: no trigger from the interview → "Why now? A conversation, the season, a result?"
    - why it matters: not clear from intention or chat → ask what it costs the farmer today
+   - who it is for: not clear, or only a category ("market gardeners") → ask which farmers: category + their problem or situation (e.g. "market gardeners with an off-farm job")
    - beat without proof → ask for its number or story
    - bridge: from the Show reference numbers; ask only if none vary by farm
 3. Run checks:
@@ -24,7 +25,7 @@ description: Turn a picked, interviewed Instagram post idea into a beat-by-beat 
 - **Intention:** ≤15 words, from `post-idea-interview`
 - **Format:** from `post-idea-interview`
 - **Beats**, in order; each: point (one sentence) · proof (number, story, example) · on screen (talking head, b-roll, text)
-  1. Opening: why now + why it matters to the farmer
+  1. Opening: is this for me? → why now, why it matters, who it is for (category + problem or situation, never the category alone); as few words as possible
   2. Content: one beat per Show item, order set by the format
   3. Bridge: their own case changes the answer (price, greenhouse, yield) → PROFIT gets their numbers
   4. CTA: comment PROFIT; wording in `social/content/instagram-post-process.html` (CTA section)

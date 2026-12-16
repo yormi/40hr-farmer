@@ -65,7 +65,8 @@
       "farmers see": "same farm, same revenue can lose or make money",
       "what decides": "how productive each hour of work is",
       "trigger": "years of seeing farmers add products for same customers",
-      "why interesting": "farmers who succeed often do less, with less stress"
+      "why interesting": "farmers who succeed often do less, with less stress",
+      "inspiration": "Ben Hartman's lean farm idea, which their farm was based on"
     },
     "Show": {
       "comparison": "profit per hour, tomatoes versus field crops"
@@ -87,6 +88,14 @@
     {
       "role": "claude",
       "text": "\"Doing less\" is the surprising part, and it needs a real farm behind it.\n\nWhich grower comes to mind who dropped crops or activities and ended up making more, and what did they drop?"
+    },
+    {
+      "role": "you",
+      "text": "Ben Hartman when they leave Farm idea is the ultimate example of that I also that's the idea we based our farm on"
+    },
+    {
+      "role": "claude",
+      "text": "Your own farm is the stronger example, because you lived it and know the numbers.\n\nWhat did you drop or refuse to grow on your farm because of that idea, and what did it change in hours or dollars?"
     }
   ]
 }

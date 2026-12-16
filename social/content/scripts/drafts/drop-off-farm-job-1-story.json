@@ -1,5 +1,5 @@
 {
-  "step": 1,
+  "step": 2,
   "reviewed": "check",
   "stage": "script",
   "talk_notes": [
@@ -871,12 +871,13 @@
     {
       "id": "opening",
       "name": "Opening",
-      "picked": 3,
+      "picked": 4,
       "versions": [
         "Growers I've talked with lately took an off-farm job to pay the mortgage. I can relate. I work full time at Orisha, on top of our farm. This year I want to finish the cold storage, automate seedling irrigation, and figure out aphids in our winter lettuce. It all goes slower than I'd like. Farming is already a lot to keep track of, before you add a second job.",
         "A third of a greenhouse. That's the space I'd need to replace a $20,000 off-farm job with tomatoes. I ran the numbers because growers I've talked with lately took a job like that to pay the mortgage. I work full time off our farm too, so I know how fast the farm work piles up.",
         "Working off the farm to pay the mortgage? A lot of growers I've talked with lately are. I work two jobs too, and the farm always waits.",
-        "Growers I've talked with lately took an off-farm job to pay the mortgage. I can relate. I work full time at Orisha, on top of our farm. This year I want to finish the cold storage, automate seedling irrigation, and figure out aphids in our winter lettuce. It all goes slower than I'd like. Farming is already a lot, before you add a second job."
+        "Growers I've talked with lately took an off-farm job to pay the mortgage. I can relate. I work full time at Orisha, on top of our farm. This year I want to finish the cold storage, automate seedling irrigation, and figure out aphids in our winter lettuce. It all goes slower than I'd like. Farming is already a lot, before you add a second job.",
+        "Growers I've talked with lately took an off-farm job to pay the mortgage. I can relate. I work full time at Orisha, on top of our farm. This year I want to review our soil tests and plan our fertility, automate seedling irrigation, and figure out aphids in our winter lettuce. It all goes slower than I'd like. Farming is already a lot, before you add a second job."
       ]
     },
     {
@@ -966,7 +967,8 @@
       "bets": {
         "content": "Giving the answer first, then a numbers breakdown, keeps growers watching to check the math: % watched above median.",
         "cta": "Offering \"your number\" beats offering \"a few questions\": more completers per PROFIT comment."
-      }
+      },
+      "kept": "drop-off-farm-job-1-story--answer-first-then-the-math"
     },
     {
       "name": "3 · Short and simple",
@@ -981,7 +983,8 @@
       "bets": {
         "content": "The same idea cut to its shortest version, under a minute, beats the longer scripts: higher average % watched.",
         "cta": "Starting with \"Comment PROFIT\" beats starting with a question: the ask is clear right away, so more completers per comment."
-      }
+      },
+      "kept": "drop-off-farm-job-1-story--short-and-simple"
     }
   ],
   "proposals": [

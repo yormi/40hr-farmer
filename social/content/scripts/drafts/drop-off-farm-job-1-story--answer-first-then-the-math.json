@@ -1,0 +1,1008 @@
+{
+  "step": 1,
+  "stage": "script",
+  "talk_notes": [
+    {
+      "group": "Off-farm income problem",
+      "text": "How much more farm profit would you need to make to do that?"
+    },
+    {
+      "group": "Story transitions",
+      "text": "Here's something I keep seeing with tomato growers…"
+    },
+    {
+      "group": "Story transitions",
+      "text": "But I've seen it go the other way too"
+    },
+    {
+      "group": "Story transitions",
+      "text": "So here's how I think about it."
+    },
+    {
+      "group": "Story transitions",
+      "text": "So what would it take for you?"
+    },
+    {
+      "group": "Drew's farm story",
+      "text": "Drew grows tomatoes at Ghost House Farm"
+    },
+    {
+      "group": "Drew's farm story",
+      "text": "Drew's wife quit her job to farm with him."
+    },
+    {
+      "group": "On-screen hook options",
+      "text": "One greenhouse replaced her off-farm job"
+    },
+    {
+      "group": "On-screen hook options",
+      "text": "Your off-farm job vs. one greenhouse"
+    },
+    {
+      "group": "On-screen hook options",
+      "text": "Quit your off-farm job with one greenhouse?"
+    },
+    {
+      "group": "On-screen hook options",
+      "text": "Off-farm job paying the mortgage?"
+    },
+    {
+      "group": "Simple $30K example",
+      "text": "Your job pays $30,000? One 30 by 96 greenhouse, grown for top yield, can probably replace it."
+    },
+    {
+      "group": "Drop-the-job opener",
+      "text": "Want to drop your off-farm job"
+    },
+    {
+      "group": "Instagram writing style",
+      "text": "Hook should be readable in under 2 seconds."
+    },
+    {
+      "group": "Farmer conversations",
+      "text": "I was talking with a few farmers lately."
+    },
+    {
+      "group": "Farmer conversations",
+      "text": "Many of them had a farm job they hated, because they needed it to make ends meet."
+    },
+    {
+      "group": "Focus, not a second job",
+      "text": "A second job splits your focus and complicates your life."
+    },
+    {
+      "group": "Focus, not a second job",
+      "text": "Grow more tomato yield and sell more to the same customers."
+    },
+    {
+      "group": "Focus, not a second job",
+      "text": "Get the money they need without the second job."
+    },
+    {
+      "group": "Farmer conversations",
+      "text": "Helping farmers ditch the job they hate."
+    },
+    {
+      "group": "Realistic yield outcomes",
+      "text": "If you increase your yields, what's possible for you?"
+    }
+  ],
+  "talk_transcript": [
+    {
+      "role": "you",
+      "text": "[about 4 · Math] there are too many numbers in that section I like it simpler way to show people like if you have a job and if you need enough pays 30,000 a year well then you need then with half of 30 by 96 Greenhouse of tomato by focusing on that Greenhouse yields you can probably replace your phone income"
+    },
+    {
+      "role": "claude",
+      "text": "- Added **3 simpler versions**: only **$30,000 job** and **one 30 by 96 greenhouse**.\n- Took out **pounds per square foot** and **price per pound**.\n- Example: \"Your job pays **$30,000**? One 30 by 96 greenhouse, grown for top yield, can probably replace it.\"\n- Did you say **\"half of\"** a greenhouse, or just **one**?"
+    },
+    {
+      "role": "you",
+      "text": "Reread the full current draft out loud in your head. Check it flows as spoken words and gives enough context for a grower who's never heard of us to understand each line. For each beat that needs it, add a fixed version. Then list what you changed and why."
+    },
+    {
+      "role": "claude",
+      "text": "- **Ghost House** fixed: now opens with **\"Drew grows tomatoes at Ghost House Farm\"**. Strangers didn't know the farm or Drew.\n- **Math** fixed: \"pushed for yield\" is now **\"run for high yields, can bring in that much\"**, which is plainer spoken.\n- **Hook, Growers, Quote, CTA** read fine out loud, so I left them unchanged.\n- Is Drew's **farm location** worth adding for context, like the state or region?"
+    },
+    {
+      "role": "you",
+      "text": "it feels like the current draft is very poorly written like there's no link between the paragraphs"
+    },
+    {
+      "role": "claude",
+      "text": "- Rewrote **five beats** as one **story**, each leading into the next: **mortgage → \"Drew made that jump\" → \"what that changed for his family\" → \"So what would it take for you?\" → CTA**.\n- Hook unchanged; it sets up the **\"So what would it take\"** callback in the math beat.\n- Every old version is **still there** to switch back to.\n- Is **\"Drew made that jump\"** accurate? His **wife** quit her job, not Drew."
+    },
+    {
+      "role": "you",
+      "text": "I don't want to quote I want a script to be me talking telling my experience sharing my experience I don't want to go through quotes and explaining the quotes I want to be more casual saying hey here's what I've been seeing working in the market here's my experience can you make the draft more in that direction"
+    },
+    {
+      "role": "claude",
+      "text": "- Rewrote **all six beats** in **your voice**: \"Here's something **I keep seeing** with tomato growers…\"\n- **No more quote**: you just say Drew's wife **quit her job to farm with him**.\n- Linked beats with spoken transitions like **\"But I've seen it go the other way too\"** and **\"So here's how I think about it.\"**\n- Can you say **\"I work with Drew,\"** or keep it as just **\"Drew, at Ghost House Farm\"**?"
+    },
+    {
+      "role": "you",
+      "text": "[about Hook] whay better"
+    },
+    {
+      "role": "claude",
+      "text": "- Great, **Hook stays as is**.\n- Want me to tighten the **next beat** to match its tone?"
+    },
+    {
+      "role": "you",
+      "text": "the whole script is way better"
+    },
+    {
+      "role": "claude",
+      "text": "- Great, **every beat stays as picked**.\n- Your voice, \"**what I keep seeing**,\" is what made the difference.\n- One open question: can you say **\"I work with Drew\"**, or just **\"Drew, at Ghost House Farm\"**?"
+    },
+    {
+      "role": "you",
+      "text": "I want the on-screen hook to be as sharp as possible can you improve them the suggestions that you made"
+    },
+    {
+      "role": "claude",
+      "text": "- Added **3 sharper on-screen hooks**:  \n**\"One greenhouse replaced her off-farm job\"** (picked),  \n**\"Your off-farm job vs. one greenhouse\"**,  \n**\"Quit your off-farm job with one greenhouse?\"**\n- I picked the first one because it's a **real outcome** (Drew's wife), not just a promise.\n- Your old three are **still there** to switch back to.\n- Is **\"replaced\"** fair, since Drew's greenhouse growth is what let her quit?"
+    },
+    {
+      "role": "you",
+      "text": "the one I like the most is still \"Working off the farm to pay the mortgage?\""
+    },
+    {
+      "role": "claude",
+      "text": "- ✅ On-screen hook is now **\"Working off the farm to pay the mortgage?\"**\n- Took out **\"Still\"** so it's shorter.\n- Want **\"Still\"** back?"
+    },
+    {
+      "role": "you",
+      "text": "how long is a good hook on screen hook on an Instagram post"
+    },
+    {
+      "role": "claude",
+      "text": "Could not reach Claude."
+    },
+    {
+      "role": "you",
+      "text": "try again"
+    },
+    {
+      "role": "claude",
+      "text": "Could not reach Claude."
+    },
+    {
+      "role": "you",
+      "text": "why not"
+    },
+    {
+      "role": "claude",
+      "text": "Could not reach Claude."
+    },
+    {
+      "role": "you",
+      "text": "again"
+    },
+    {
+      "role": "claude",
+      "text": "- **3–7 words** is the sweet spot; it should be readable in **under 2 seconds**.\n- Yours, \"Working off the farm to pay the mortgage?\", is **8 words**: slightly long, but it works.\n- A shorter option would be **\"Off-farm job paying the mortgage?\"** (**6 words**).\n- Want me to add that as a version?"
+    },
+    {
+      "role": "claude",
+      "text": "Last time, we ended with your on-screen hook: \"Working off the farm to pay the mortgage?\" Now, let's refine the next beat.\n\nWhat’s the simplest way you can tell the story of Drew’s wife quitting her job to farm with him? Something that feels natural for you to say."
+    },
+    {
+      "role": "claude",
+      "text": "Last time we had a solid on-screen hook: “Working off the farm to pay the mortgage?” Now, let’s shape how you tell the story of Drew’s wife quitting her job to farm with him. What’s the simplest way you’d say it?"
+    },
+    {
+      "role": "you",
+      "text": ""
+    },
+    {
+      "role": "claude",
+      "text": "Got it. Keep it simple and casual for stories about farmers’ lives, no complicated details. Now, let’s try again: how would you naturally say that Drew’s wife quit her off-farm job to farm with him?"
+    },
+    {
+      "role": "claude",
+      "text": "Quick recap: we’re shaping how you’ll share Drew’s wife’s story casually. How would you naturally say that Drew’s wife quit her off-farm job to farm with him? Something short and simple in your own words."
+    },
+    {
+      "role": "you",
+      "text": "Let's start over, like, remove all the notes that you have and let's start over."
+    },
+    {
+      "role": "claude",
+      "text": "Alright, first up: how much more farm profit would you need to replace that off-farm job?"
+    },
+    {
+      "role": "you",
+      "text": "Why is it marked as ready to post if we just started over?"
+    },
+    {
+      "role": "claude",
+      "text": "Good catch, that was a misunderstanding. We’re starting fresh now. \n\nLet me ask again: how much more farm profit would you need to drop your off-farm job?"
+    },
+    {
+      "role": "you",
+      "text": "It's not about my or farm job."
+    },
+    {
+      "role": "claude",
+      "text": "Got it. Let's focus on the farmers you work with. For a typical grower you talk to, how much off-farm income are they trying to replace?"
+    },
+    {
+      "role": "you",
+      "text": "I don't know exactly, I think it's between like $20,000 and $30,000, maybe between $10,000 and $30,000."
+    },
+    {
+      "role": "claude",
+      "text": "Would you say $20,000 or $30,000 feels like a good typical number, just to keep it simple?"
+    },
+    {
+      "role": "you",
+      "text": "Yeah, let's go for 20K."
+    },
+    {
+      "role": "claude",
+      "text": "Great, we’ve got $20K. Now, what’s a quick way to show how many beds or greenhouses it takes to replace that $20,000?"
+    },
+    {
+      "role": "you",
+      "text": "I'm not sure exactly. What I know is that someone like Drew went from like one pounds per square foot to almost five pounds per square foot. So that could be, that depends on the price. For him, he sells them, I think, $6 per pound. That gives you an idea."
+    },
+    {
+      "role": "claude",
+      "text": "So if Drew went from 1 to almost 5 pounds per square foot, at $6 per pound, what’s the total profit from that greenhouse area?"
+    },
+    {
+      "role": "you",
+      "text": "The idea is that it takes about 18 hours per week on a 30 by 100 foot greenhouse to take care of that, but like labor is basically..."
+    },
+    {
+      "role": "claude",
+      "text": "Alright, let's break it down. If that 30 by 100 foot greenhouse is yielding close to 5 pounds per square foot at $6 per pound,"
+    },
+    {
+      "role": "you",
+      "text": "They could be the labor that does it instead of putting their labor in a farm job. Also, it costs about, let's say, $7,000 of propane, let's say $1,000 for the rest."
+    },
+    {
+      "role": "claude",
+      "text": "So if we factor in about $7,000 for propane and $1,000 for the rest, what’s the net profit from that greenhouse’s yield?"
+    },
+    {
+      "role": "you",
+      "text": "You tell me, I gave you the number. You're the computer."
+    },
+    {
+      "role": "claude",
+      "text": "Fair enough! Let's confirm: a 30 by 100 foot greenhouse is 3,000 square feet, right?"
+    },
+    {
+      "role": "you",
+      "text": "Ja."
+    },
+    {
+      "role": "claude",
+      "text": "So at 5 pounds per square foot, that’s 15,000 pounds total. What’s the total revenue at $6 per pound?"
+    },
+    {
+      "role": "you",
+      "text": "Again, you tell me."
+    },
+    {
+      "role": "claude",
+      "text": "You're right, let me handle the number crunching. 15,000 pounds times $6 per pound is $90,000 in total revenue."
+    },
+    {
+      "role": "you",
+      "text": "Yes."
+    },
+    {
+      "role": "claude",
+      "text": "Now, let’s subtract the $7,000 for propane and $1,000 for other costs from that $90,000 revenue. What’s the net profit?"
+    },
+    {
+      "role": "you",
+      "text": "Why do you ask me? Why don't you make the calculation?"
+    },
+    {
+      "role": "claude",
+      "text": "You’re absolutely right, I can go ahead and calculate that. \n\n$90,000 minus $8,000 gives us a net profit of about $82,000."
+    },
+    {
+      "role": "you",
+      "text": "OK."
+    },
+    {
+      "role": "claude",
+      "text": "So that greenhouse could bring about $82,000 net. How does that compare to the $20,000 off-farm income they’re looking to replace?"
+    },
+    {
+      "role": "you",
+      "text": "Well, they were doing about one pound per square foot before, so one pound per square foot is 3,000 pounds times six bucks. That's $18,000. So let's remove $18,000 from that."
+    },
+    {
+      "role": "claude",
+      "text": "Good point. So we remove that $18,000 baseline from the $82,000 net, and that shows about $64,000 in increased profit."
+    },
+    {
+      "role": "you",
+      "text": "So that's three times more than the off-farm job."
+    },
+    {
+      "role": "claude",
+      "text": "Does that help show how just part of a greenhouse could replace a $20,000 off-farm job?"
+    },
+    {
+      "role": "you",
+      "text": "Feels like it."
+    },
+    {
+      "role": "claude",
+      "text": "What’s a simple way you’d say that to growers? Maybe something like: “You might only need a fraction of a greenhouse to replace that income.”"
+    },
+    {
+      "role": "you",
+      "text": "I'd like to help them make the calculation for themselves instead of telling them."
+    },
+    {
+      "role": "you",
+      "text": ""
+    },
+    {
+      "role": "claude",
+      "text": "How would you guide them to figure out how much of their greenhouse they’d need to match their off-farm income?"
+    },
+    {
+      "role": "you",
+      "text": "Can you help me do that?"
+    },
+    {
+      "role": "claude",
+      "text": "Sure, let’s walk through it. For their off-farm income, let’s say $20,000. And we know a full 30 by 100 greenhouse brings about $82,000 net. So what fraction of that greenhouse would cover $20,000?"
+    },
+    {
+      "role": "you",
+      "text": "how much greenhouse space it takes to replace your off-farm income, at the results our growers get."
+    },
+    {
+      "role": "claude",
+      "text": "So we show the space it takes, based on what your growers actually get. With Drew's numbers, about 1,000 ft² of tomatoes replaces $20K.\n\nShould we back it with Drew's results, or another grower's?"
+    },
+    {
+      "role": "you",
+      "text": "someone told me wise people don't justify themselves if we bring some valuable information people will trust us I think people are really trust us so I don't want to prove it I just want to help them see it from them for themselves what that it's possible so I was thinking more like numbers reference numbers that we help them see for their situation"
+    },
+    {
+      "role": "claude",
+      "text": "Got it: no proof, just reference numbers so growers can work it out for their own farm.\n\nWhich numbers would they need for that: yield per ft², price per pound, costs, or something else?"
+    },
+    {
+      "role": "you",
+      "text": "I was thinking something like hey from what we're seeing people do if you you're a off farm job is paying you 20 grand a year you need with x square foot of tomatoes of greenhouse tomatoes you can probably replace that on Year One"
+    },
+    {
+      "role": "claude",
+      "text": "Nice, that's a clear reference line. To fill in X, I need the year-one yield.\n\nWhat yield per ft² do your growers usually reach in their first year?"
+    },
+    {
+      "role": "you",
+      "text": "what do you think like challenge me first is that a good line is that the line of thought to show people that they can probably replace their their job off the farm"
+    },
+    {
+      "role": "claude",
+      "text": "It's simple and strong. Two risks: \"year one\" sounds like a promise, and space alone skips the hours, about 18 a week, which is what they'd trade the job for.\n\nShould the line show hours next to space?"
+    },
+    {
+      "role": "you",
+      "text": "I'm okay if you want sounds like a promise if we don't make it too promising and for that post I want to focus on Space not on the time"
+    },
+    {
+      "role": "claude",
+      "text": "Got it: space only, with year one kept soft, like \"often in the first year.\"\n\nTo fill in X, what yield per ft² do your growers usually reach in their first year?"
+    },
+    {
+      "role": "you",
+      "text": "we think it's possible to reach 6 lbs per square foot on the first year and the average is 1.6 right now"
+    },
+    {
+      "role": "claude",
+      "text": "From 1.6 to 6 lb/ft² is 4.4 extra pounds per ft². At $4.50/lb, that's about $20 per ft², so roughly 1,000 ft², a third of a 30 × 96 greenhouse.\n\nIs $4.50/lb the right reference price?"
+    },
+    {
+      "role": "you",
+      "text": "yes let's go for for it and a half"
+    },
+    {
+      "role": "claude",
+      "text": "Here's what we show:\n> $20K off-farm job as the reference\n> Average 1.6 lb/ft², 6 lb/ft² possible in year one, at $4.50/lb\n> About 1,000 ft², a third of a 30 × 96 greenhouse\n\nDoes that list work?"
+    },
+    {
+      "role": "you",
+      "text": "if you do them after the number I gave you is it giving you what the Third line says"
+    },
+    {
+      "role": "claude",
+      "text": "Yes: 6 − 1.6 = 4.4 lb/ft², × $4.50 = $19.80 per ft². $20,000 ÷ $19.80 ≈ 1,010 ft², about 35% of 2,880 ft². This leaves out extra heating costs.\n\nDoes the list work as is?"
+    },
+    {
+      "role": "you",
+      "text": "I want to approach it as hey if that's something that you want to do like quitting your your job here's with what we see what is possible like from what we've seen with talking with farmers and working with Farmers here's what is possible so it's kind of sharing my experience not preaching not promising just sharing my experience"
+    },
+    {
+      "role": "claude",
+      "text": "Got it: you're sharing what you've seen working with farmers, not promising or preaching. The three numbers sit inside that.\n\nWith that framing, does the list work?"
+    },
+    {
+      "role": "you",
+      "text": "it has to be not sales but profit so I I'd like I don't know $5,000 of extra cost so we need to do 25,000 of sales"
+    },
+    {
+      "role": "claude",
+      "text": "Right. $25,000 ÷ $19.80 ≈ 1,260 ft², a bit under half a 30 × 96 greenhouse.\n> $20K off-farm job as the reference\n> Average 1.6 lb/ft², 6 possible in year one, at $4.50/lb\n> About $5K extra costs, so $25K more sales\n> About 1,250 ft², under half a 30 × 96 greenhouse\n\nDoes that list work?"
+    },
+    {
+      "role": "you",
+      "text": "yeah that sounds about right"
+    },
+    {
+      "role": "claude",
+      "text": "Show is set. Now the format.\n\nWhat do you want a grower to feel right after watching?"
+    },
+    {
+      "role": "you",
+      "text": "I want him to feel hope hope that he he can quit his job he can improve his farm so that it's providing for the family financially"
+    },
+    {
+      "role": "claude",
+      "text": "Hope, then: his farm could provide for the family.\n\nWhat do you have on hand to film, like the greenhouse, tomatoes, or just you talking?"
+    },
+    {
+      "role": "you",
+      "text": "all the videos are me talking maybe we can add some b-rolls and from the farm in the greenhouse and we can add Maybe some motion with Cloud motion but let's not go there yet like let's just think me talking as a talking head and b rolls"
+    },
+    {
+      "role": "claude",
+      "text": "Talking head with farm b-roll works for all of these:\n> Numbers breakdown: walks through the four numbers, step by step (Recommended)\n> Story: what farmers tell you, then the math as your experience\n> Myth vs truth: \"you need more land\" vs. under half a greenhouse\n\nWhich one fits?"
+    },
+    {
+      "role": "you",
+      "text": "can we add another idea to the bank as a methane truth like that idea of myth versus truth like other ideas the idea bank please"
+    },
+    {
+      "role": "claude",
+      "text": "I couldn't add it: the idea bank is outside the folder I'm allowed to open, so it's not saved yet. Here's the entry to paste in:\n> Myth vs truth: \"you need more land to quit your off-farm job\" vs. under half a greenhouse of tomatoes\n\nWhich format do you pick for this post?"
+    },
+    {
+      "role": "you",
+      "text": "what do we need to change that you can add it"
+    },
+    {
+      "role": "claude",
+      "text": "That folder is the only one this session lets me into. Either restart Claude Code from your `40hr-farmer` folder, or run `/add-dir` with the folder that holds `bank.md`.\n\nMeanwhile, which format do you pick?"
+    },
+    {
+      "role": "you",
+      "text": "can you update the skill to understand that talking head plus Greenhouse b-rolls is all we have on hand for the reels"
+    },
+    {
+      "role": "claude",
+      "text": "I couldn't change the skill. This session can only open the drafts folder, and the skill file lives outside it. For now I'll treat talking head plus greenhouse b-roll as your only footage for reels.\n\nHere's a fix you can paste into step 7 of the skill:\n> Footage: reels are talking head plus greenhouse b-roll only. Don't ask what he has to film.\n\nTo save it yourself, either restart Claude Code from your `40hr-farmer` folder, or run `/add-dir` with the skills folder.\n\nAll three formats I offered work with that footage:\n> Numbers breakdown (Recommended)\n> Story\n> Myth vs truth\n\nWhich format do you pick for this post?"
+    },
+    {
+      "role": "you",
+      "text": "can you add my myth versus truth idea to the idea Bank"
+    },
+    {
+      "role": "claude",
+      "text": "Here's the entry, written so it makes sense when you read it cold:\n\nTitle: Myth vs truth: more land to quit your off-farm job\nSpark: Growers think quitting the off-farm job takes more land. It's under half a 30 × 96 tomato greenhouse.\nNotes: $20K job, 1.6 to 6 lb/ft², $4.50/lb, about 1,250 ft².\n\nWill you understand this in a month?"
+    },
+    {
+      "role": "you",
+      "text": "I think so"
+    },
+    {
+      "role": "claude",
+      "text": "I've sent the myth vs truth idea to the bank.\n\n> Numbers breakdown (Recommended)\n> Story\n> Myth vs truth\n\nWhich format do you pick for this post?"
+    },
+    {
+      "role": "you",
+      "text": "I pick: Numbers breakdown"
+    },
+    {
+      "role": "claude",
+      "text": "You picked numbers breakdown. Here's the full plan:\n\n**Intention:** The greenhouse space it takes to replace your off-farm income.\n\n**Show:**\n- A $20K off-farm job as the reference\n- Today's average is 1.6 lb/ft², and 6 is possible in year one, at $4.50/lb\n- About $5K in extra costs, so $25K more in sales\n- About 1,250 ft², under half a 30 × 96 greenhouse\n\n**Format:** Numbers breakdown, you on camera with greenhouse b-roll\n\n**Key answers:** You're sharing what you've seen with growers, no promises. The viewer should feel hope that the farm can provide for the family.\n\nI haven't saved these three lines to the outline yet. Should I save them to the outline?"
+    },
+    {
+      "role": "you",
+      "text": "can you update the skill to understand that talking head plus Greenhouse b-rolls is all we have on hand for the reels"
+    },
+    {
+      "role": "claude",
+      "text": "Added to the skill: reels are talking head plus greenhouse b-roll only, so I won't ask what you have to film.\n\n> Numbers breakdown (Recommended)\n> Story\n> Myth vs truth\n\nWhich format do you pick for this post?"
+    },
+    {
+      "role": "you",
+      "text": "also add this to this to the skill: You're sharing what you've seen with growers, no promises."
+    },
+    {
+      "role": "claude",
+      "text": "Added to the skill: share what you've seen with growers, no promises.\n\nThe plan is set: numbers breakdown, talking head with greenhouse b-roll.\n\nShould I save intention, show and format to the outline?"
+    }
+  ],
+  "talk_branches": [
+    {
+      "name": "realistic outcome",
+      "status": "open",
+      "notes": []
+    },
+    {
+      "name": "Ghost House intro",
+      "status": "open",
+      "notes": [
+        "Drew grows tomatoes at Ghost House Farm"
+      ]
+    },
+    {
+      "name": "Drew's wife's story",
+      "status": "open",
+      "notes": [
+        "Drew's wife quit her job to farm with him"
+      ]
+    },
+    {
+      "name": "On-screen text hook",
+      "status": "open",
+      "notes": [
+        "Working off the farm to pay the mortgage?"
+      ]
+    },
+    {
+      "name": "Spoken opener voice",
+      "status": "open",
+      "notes": [
+        "Here's something I keep seeing with tomato growers"
+      ]
+    },
+    {
+      "name": "Spoken transitions",
+      "status": "open",
+      "notes": [
+        "But I've seen it go the other way too",
+        "So here's how I think about it"
+      ]
+    },
+    {
+      "name": "Callback question",
+      "status": "open",
+      "notes": [
+        "So what would it take for you?"
+      ]
+    },
+    {
+      "name": "Greenhouse size math",
+      "status": "open",
+      "notes": [
+        "One 30 by 96 greenhouse, run for high yields, can bring in that much"
+      ]
+    }
+  ],
+  "talk_removed": [
+    "Off-farm income problem",
+    "Story transitions",
+    "Drew's farm story",
+    "On-screen hook options",
+    "Simple $30K example",
+    "Drop-the-job opener",
+    "Instagram writing style",
+    "Farmer conversations",
+    "Focus, not a second job",
+    "Realistic yield outcomes"
+  ],
+  "talk_question": {
+    "question": "How would you guide them to figure out how much of their greenhouse they’d need to match their off-farm income?",
+    "hint": "Think of a simple step-by-step or question you’d ask them."
+  },
+  "talk_summary": {
+    "raw": [
+      "Typical grower's off-farm income is somewhere between $10,000 and $30,000; we settled on $20K.",
+      "Drew went from about 1 to almost 5 pounds per square foot in his greenhouse.",
+      "Drew sells at about $6 per pound.",
+      "The greenhouse is 30 by 100 feet, about 3,000 square feet.",
+      "Growing takes about 18 hours per week of labor, which the grower can use instead of an off-farm job.",
+      "Costs: about $7,000 for propane and about $1,000 for everything else.",
+      "Old baseline at 1 pound per square foot is about $18,000 in sales, which gets subtracted from the increase.",
+      "Increased profit comes out to about three times the $20K off-farm income.",
+      "Earlier facts still in the draft: Drew's wife quit her off-farm job to farm with him; on-screen hook \"Working off the farm to pay the mortgage?\"."
+    ],
+    "intent": [
+      "Start over: remove the old notes and build the post fresh.",
+      "Keep it about the growers Guillaume works with, not about his own off-farm job.",
+      "Help growers work out the numbers for themselves instead of telling them the answer.",
+      "Sound like Guillaume talking casually about what he's seen in the market, in simple spoken words.",
+      "Keep the on-screen hook sharp and short, and lead to the CTA: comment \"profit\" to see what their farm can make."
+    ]
+  },
+  "talk_ready": true,
+  "talk_stage": "Format",
+  "talk_answers": {
+    "Show": {
+      "framing": "shared grower reference numbers, no promise, no preaching",
+      "math": "$20K job + $5K costs → ~1,250 ft² tomatoes",
+      "yield": "1.6 lb/ft² average, up to 6 year one",
+      "price": "$4.50/lb",
+      "focus": "space only, not time; year one stays soft"
+    },
+    "Format": {
+      "feeling": "hope the farm can provide for the family",
+      "footage": "talking head plus greenhouse b-roll only",
+      "format": "numbers breakdown"
+    }
+  },
+  "outline_transcript": [
+    {
+      "role": "claude",
+      "text": "Gaps: why now (the current fields still hold the old Story draft, and the interview gave no trigger). The cost to the farmer and the bridge numbers are already covered.\n> Conversations with growers who took off-farm jobs to pay the mortgage (Recommended)\n> The season: winter planning\n> A grower's result\nWhy now?"
+    },
+    {
+      "role": "you",
+      "text": "Start over."
+    },
+    {
+      "role": "claude",
+      "text": "Gaps: why now, what the job costs them today, and whether they already grow greenhouse tomatoes.\n\n> Growers you've talked with lately took off-farm jobs (Recommended)\n> Winter, when they plan next season\n> A grower's result\n\nWhy now?"
+    },
+    {
+      "role": "you",
+      "text": "I pick: Growers you've talked with lately took off-farm jobs"
+    },
+    {
+      "role": "claude",
+      "text": "Why now is set: growers you've talked with lately took off-farm jobs.\n\n> Little time or energy left for the farm (Recommended)\n> Less time with family\n> Farm projects keep getting pushed back\n\nFrom those talks, what does the off-farm job cost them most today?"
+    },
+    {
+      "role": "you",
+      "text": "all free"
+    },
+    {
+      "role": "claude",
+      "text": "I read that as all three: less energy for the farm, less family time, projects pushed back.\n\n> Already growing greenhouse tomatoes, with an off-farm job (Recommended)\n> Have a greenhouse, few tomatoes\n> No greenhouse yet\n\nWhich growers is this for?"
+    },
+    {
+      "role": "you",
+      "text": "I pick: Already growing greenhouse tomatoes, with an off-farm job"
+    },
+    {
+      "role": "claude",
+      "text": "The outline is complete: growers with greenhouse tomatoes and an off-farm job, then job income, yield gap, space, bridge, CTA.\n\n> Approve and save (Recommended)\n> Sharper\n> More personal\n\nDoes this outline work for you?"
+    },
+    {
+      "role": "claude",
+      "text": "Recap: all six beats are filled, from the off-farm job opening to the PROFIT comment. Nothing is saved yet.\n\n> Approve and save (Recommended)\n> Sharper\n> More personal\n\nDoes this outline work for you?"
+    },
+    {
+      "role": "you",
+      "text": "[about Bridge] can you like this is this is not a very good Bridge can you improve it"
+    },
+    {
+      "role": "claude",
+      "text": "The reference only helps once they see their own farm move it: a better price shrinks the space, a better starting yield grows it.\n\n> Price and current yield (Recommended)\n> Price only, simpler\n> Size of the job income\n\nWhich difference should the bridge show?"
+    },
+    {
+      "role": "you",
+      "text": "[about Bridge] it seems like the bridge in the city overlap each other how can we do better than that"
+    },
+    {
+      "role": "claude",
+      "text": "The bridge should open the question, and only the CTA should say PROFIT.\n\n> End on the open question: \"So what's your number?\" (Recommended)\n> End on the two examples, no question\n> Merge bridge and CTA into one beat\n\nHow should the bridge end?"
+    },
+    {
+      "role": "you",
+      "text": "I pick: End on the two examples, no question"
+    },
+    {
+      "role": "claude",
+      "text": "> Approve and save (Recommended)\n> Sharper\n> More personal\n\nDoes this outline work for you?"
+    },
+    {
+      "role": "you",
+      "text": "[about Job income] move the 5K of extra cost and the second date"
+    },
+    {
+      "role": "claude",
+      "text": "I read \"second date\" as \"second bullet\", so the $5K sits on its own line under the $20K.\n\n> Yes, second bullet (Recommended)\n> Move it to the Yield gap beat\n> Remove it\n\nIs that where you want the $5K?"
+    },
+    {
+      "role": "you",
+      "text": "I pick: Move it to the Yield gap beat"
+    },
+    {
+      "role": "claude",
+      "text": "> Approve and save (Recommended)\n> Sharper\n> More personal\n\nDoes the outline work for you now?"
+    },
+    {
+      "role": "you",
+      "text": "[about Job income] Adeline saying describing how simpler their life is going to be without the job if they make the the profit from the farm instead of having to have an extra job"
+    },
+    {
+      "role": "claude",
+      "text": "With your new numbers, 1 to 6 lb/ft² at $5/lb, the space comes out to 1,000 ft², about a third of a 30 × 96. The outline still says 1,250.\n\n> Use 1,000 ft² and update the bridge (Recommended)\n> Go back to $4.50/lb and 1,250 ft²\n\nWhich numbers do you want?"
+    },
+    {
+      "role": "you",
+      "text": "[about Job income] Adeline saying describing how simpler their life is going to be without the job if they make the the profit from the farm instead of having to have an extra job"
+    },
+    {
+      "role": "claude",
+      "text": "At 1 to 6 lb/ft² and $5/lb, the space is 1,000 ft², about a third of a 30 × 96, not 1,250.\n\n> Use 1,000 ft² and update the bridge (Recommended)\n> Go back to $4.50/lb and 1,250 ft²\n\nWhich numbers do you want?"
+    },
+    {
+      "role": "you",
+      "text": "I pick: Use 1,000 ft² and update the bridge"
+    },
+    {
+      "role": "claude",
+      "text": "> Approve and save (Recommended)\n> Sharper\n> More personal\n\nDoes this outline work for you?"
+    },
+    {
+      "role": "you",
+      "text": "[about Job income] can we turn it as my experience that working with doreisha full time it's hard on the farm because all the projects have to to take so much space in my mind and take so much time and it's hard to stay focused and get shit don"
+    },
+    {
+      "role": "claude",
+      "text": "I read \"doreisha\" as Orisha, your full-time job next to the farm. One real project would make growers feel it.\n\nWhat's one farm project that dragged on because your head was at work?"
+    },
+    {
+      "role": "you",
+      "text": "[about Job income] I'm working at improving the yellowtail with tomatoes improving the yields of our lettuce and I'm building a building flood table and flooding racks but also last year I built a cold room Cold Storage and I don't have time to do everything I'll have time to analyze the soil test and figure a plan to overcome sore problems my struggle to get the financial model to track our results to train the team to build system to support the team all of that"
+    },
+    {
+      "role": "claude",
+      "text": "That long list is the point: growers will recognize their own. On camera, three would land faster than all of them.\n\n> Flood tables, soil tests, training the team (Recommended)\n> Tomato yields, lettuce yields, cold storage\n> Say the whole list, fast, so it feels heavy\n\nWhich ones do you want to say?"
+    },
+    {
+      "role": "you",
+      "text": "I pick: Say the whole list, fast, so it feels heavy"
+    },
+    {
+      "role": "claude",
+      "text": "> Approve and save (Recommended)\n> Sharper\n> More personal\n\nDoes this outline work for you?"
+    },
+    {
+      "role": "you",
+      "text": "[about Job income] okay can we move if I could just added in the white matters part"
+    },
+    {
+      "role": "claude",
+      "text": "The full list makes the opening long, and viewers decide in the first seconds.\n\n> Keep three: tomato yields, soil tests, training the team (Recommended)\n> Keep the whole list, said fast\n\nHow much of the list should open the video?"
+    },
+    {
+      "role": "you",
+      "text": "[about Greenhouse space] okay so can you help me see what is the margin that we make on the yield increase typically people need to increase propane cost by I'd say 5,000 and they need to put it's 5,000 for 30x100 Greenhouse six more hours per week for that same Greenhouse and let's say the increase from one to six pounds per square foot what's the profit margin if we set at five bucks Opera phones per pounds"
+    },
+    {
+      "role": "claude",
+      "text": "On 3,000 ft², 5 more lb/ft² at $5/lb:\n- Extra sales: $75,000\n- Propane: $5,000\n- Labor: about $4,000 (my guess: 35 weeks at $20/hour)\n- **Extra profit: about $66,000, an 88% margin**\n\nThat's $22/ft², so about 900 ft² replaces $20K."
+    },
+    {
+      "role": "you",
+      "text": "[about Greenhouse space] okay so can you help me see what is the margin that we make on the yield increase typically people need to increase propane cost by I'd say 5,000 and they need to put it's 5,000 for 30x100 Greenhouse six more hours per week for that same Greenhouse and let's say the increase from one to six pounds per square foot what's the profit margin if we set at five bucks Opera phones per pounds"
+    },
+    {
+      "role": "claude",
+      "text": "About **88%**. Each extra pound sells for $5 and costs about $0.60 to grow:\n- Propane: $0.33\n- Labor: $0.28 (assuming 35 weeks at $20/hour)\n\nSo you keep about $4.40 per pound, or $66,000 on the full 30 × 100."
+    },
+    {
+      "role": "you",
+      "text": "[about Yield gap] Okay so let's say it's from early April to late November how much dollar per square foot do the the cost amount to"
+    },
+    {
+      "role": "claude",
+      "text": "About **$3/ft²**, over 34 weeks:\n- Propane: $1.67\n- Labor: $1.36 (at $20/hour)\n\nExtra sales are $25/ft², so costs are about 12%. Your 20% means $5/ft², a safer number that still fits the 1,000 ft²."
+    },
+    {
+      "role": "you",
+      "text": "[about Greenhouse space] let's say we keep three bucks per pound per square foot sorry how much square feet do I need to get 20K profit"
+    },
+    {
+      "role": "claude",
+      "text": "About **910 ft²**, just under a third of a 30 × 96:\n- Extra sales: 5 lb × $5 = $25/ft²\n- Minus $3 cost = $22/ft² profit\n- $20,000 ÷ $22 = 910 ft²\n\nAt $3/ft², extra costs are about $2,700, not $5K. At $6/lb, it's 740 ft²."
+    },
+    {
+      "role": "you",
+      "text": "don't Hedge if it's about 1,000 ft say 1,000 ft remove the about or the up to or the approximately in all of that can you remember that"
+    },
+    {
+      "role": "claude",
+      "text": "Added to the skill: say the number straight, no \"about\", \"up to\" or \"approximately\".\n\nAt $3/ft², 1,000 ft² costs $3K, not $5K: $25K more sales leaves $22K profit.\n\n> Use $3K costs and $22K profit, and update the bridge (Recommended)\n> Keep $5K costs and $20K profit\n\nWhich numbers do you want?"
+    },
+    {
+      "role": "you",
+      "text": "I pick: Use $3K costs and $22K profit, and update the bridge"
+    },
+    {
+      "role": "claude",
+      "text": "> Approve and save (Recommended)\n> Sharper\n> More personal\n\nDoes this outline work for you?"
+    },
+    {
+      "role": "you",
+      "text": "[about Bridge] can you update it with what is in the scale about the DM automation like what we're sending people with the CTA"
+    },
+    {
+      "role": "claude",
+      "text": "> Approve and save (Recommended)\n> Keep only price and season in the bridge, simpler\n> More personal\n\nDoes this bridge fit what they'll get in the DM?"
+    },
+    {
+      "role": "you",
+      "text": "[about Bridge] okay what about asking saying to people but obviously it depends on your price your season and if your customer can buy the extra production and then moving to the CTA and maybe we can make it more concrete by saying obviously depends if you're selling at six bucks per pound instead of five you need less space if you your season is short or you're going to need more space and and so on so and if if you cannot if you don't want to find new customer that's something else also and then moving on to the CTA what would you recommend putting for both bridge and CTA"
+    },
+    {
+      "role": "claude",
+      "text": "I'd let the bridge say what changes the answer, and the CTA offer to work it out. Your customer point is the strongest: 1,000 ft² means 5,000 more pounds to sell.\n\n> Approve and save (Recommended)\n> Sharper\n> More personal\n\nDoes this version work for you?"
+    },
+    {
+      "role": "you",
+      "text": "never imply that we are the one sending the question in the ends DMs it's it's a button we don't want to imply it's us want to be open with that so can you remember that change it and I'll take the skill"
+    },
+    {
+      "role": "claude",
+      "text": "Added to the skill: say it's a bot in the DMs, never imply it's us.\n\n> Approve and save (Recommended)\n> Sharper\n> More personal\n\nDoes this outline work for you?"
+    },
+    {
+      "role": "you",
+      "text": "maybe not say our butt but say hey we're going to go over a few questions and your DM and give you about ballpark from your own numbers"
+    },
+    {
+      "role": "claude",
+      "text": "\"We're going to go over\" sounds like it's us in the DMs, which you wanted to avoid.\n\n> \"You'll go over a few quick questions in your DMs\" (Recommended)\n> \"We're going to go over a few questions in your DMs\"\n\nWhich one do you want to say?"
+    },
+    {
+      "role": "you",
+      "text": "[about Opening: why it matters] can you use this outline of the good example of what I'm looking for for the skill"
+    },
+    {
+      "role": "claude",
+      "text": "Added to the skill: use this outline as the model, especially \"why it matters\": your own experience, real farm projects, then the honest strain.\n\n> Approve and save (Recommended)\n> Sharper\n> More personal\n\nDoes this outline work for you?"
+    }
+  ],
+  "title": "Drop your off-farm job · Answer first, then the math",
+  "outline": "social/content/outlines/drop-off-farm-job-1-story--answer-first-then-the-math.md",
+  "sections": [
+    {
+      "id": "opening",
+      "name": "Opening",
+      "picked": null,
+      "versions": [
+        "A third of a greenhouse. That's the space I'd need to replace a $20,000 off-farm job with tomatoes. I ran the numbers because growers I've talked with lately took a job like that to pay the mortgage. I work full time off our farm too, so I know how fast the farm work piles up."
+      ]
+    },
+    {
+      "id": "job-income",
+      "name": "Job income",
+      "picked": null,
+      "versions": [
+        "Here's how I got there. The job pays $20,000, so I need $20,000 more in farm profit. Not sales, profit. I'd get it from greenhouse tomatoes, because a few beds can make a big difference. I don't have to fix the whole farm."
+      ]
+    },
+    {
+      "id": "yield-gap",
+      "name": "Yield gap",
+      "picked": null,
+      "versions": [
+        "Next, the yield. Most growers I see get 1 to 2 pounds per square foot. The best grower we work with gets 9. I'd aim for the middle. I believe we can go from 1 to 6 in one year, and it costs $3 more per square foot."
+      ]
+    },
+    {
+      "id": "greenhouse-space",
+      "name": "Greenhouse space",
+      "picked": null,
+      "versions": [
+        "Now the price. At $5 a pound, those 5 extra pounds bring in $25 per square foot. Take off the $3, and I keep $22. To make $20,000, I need a third of a 30 by 96 foot greenhouse."
+      ]
+    },
+    {
+      "id": "bridge",
+      "name": "Bridge",
+      "picked": null,
+      "versions": [
+        "Obviously, change one number and the answer moves. Sell at $6 a pound, and you need less space. Have a short season, and you need more. And if your customers can't buy 5,000 extra pounds, that changes the plan too."
+      ]
+    },
+    {
+      "id": "cta",
+      "name": "CTA",
+      "picked": null,
+      "versions": [
+        "So what's your number? Comment PROFIT. We'll go over your space, your price and your season in your DMs, and get a ballpark of the profit your own tomatoes could make."
+      ]
+    }
+  ],
+  "options": [
+    {
+      "name": "2 · Answer first, then the math",
+      "lines": {
+        "opening": "A third of a greenhouse. That's the space I'd need to replace a $20,000 off-farm job with tomatoes. I ran the numbers because growers I've talked with lately took a job like that to pay the mortgage. I work full time off our farm too, so I know how fast the farm work piles up.",
+        "job-income": "Here's how I got there. The job pays $20,000, so I need $20,000 more in farm profit. Not sales, profit. I'd get it from greenhouse tomatoes, because a few beds can make a big difference. I don't have to fix the whole farm.",
+        "yield-gap": "Next, the yield. Most growers I see get 1 to 2 pounds per square foot. The best grower we work with gets 9. I'd aim for the middle. I believe we can go from 1 to 6 in one year, and it costs $3 more per square foot.",
+        "greenhouse-space": "Now the price. At $5 a pound, those 5 extra pounds bring in $25 per square foot. Take off the $3, and I keep $22. To make $20,000, I need a third of a 30 by 96 foot greenhouse.",
+        "bridge": "Obviously, change one number and the answer moves. Sell at $6 a pound, and you need less space. Have a short season, and you need more. And if your customers can't buy 5,000 extra pounds, that changes the plan too.",
+        "cta": "So what's your number? Comment PROFIT. We'll go over your space, your price and your season in your DMs, and get a ballpark of the profit your own tomatoes could make."
+      },
+      "bets": {
+        "content": "Giving the answer first, then a numbers breakdown, keeps growers watching to check the math: % watched above median.",
+        "cta": "Offering \"your number\" beats offering \"a few questions\": more completers per PROFIT comment."
+      }
+    }
+  ],
+  "proposals": [
+    {
+      "section": "ghost-house",
+      "after": "Drew runs Ghost House Farm. He put his focus on his greenhouse tomatoes. In 2024, he grew two and a half times more than the year before.",
+      "why": "\"Other way\" doesn't follow; nothing to contrast",
+      "kind": "check",
+      "before": "But I've seen it go the other way too. Drew runs Ghost House Farm. He focused on his greenhouse tomatoes. In 2024, he grew two and a half times more than the year before."
+    },
+    {
+      "section": "quote",
+      "after": "In his words: \"My wife was able to quit her job and join me full-time on the farm.\"",
+      "why": "Quote beat should be Drew's real words",
+      "kind": "check",
+      "before": "That was enough for his wife to quit her job and farm with him full time."
+    },
+    {
+      "section": "math",
+      "after": "Here's how I think about it. Say your off-farm job pays $30,000 a year. One 30 by 96 foot tomato greenhouse, grown for high yields, can bring in that much.",
+      "why": "\"30 by 96\" needs units for new viewers",
+      "kind": "check",
+      "before": "Here's how I think about it. Say your off-farm job pays $30,000 a year. One 30 by 96 tomato greenhouse, run for high yields, can bring in that much."
+    }
+  ],
+  "idea": "Want to drop your off-farm job\n- How much more farm profit would you need to make to do that ?\n- You make 20k$ with off-farm job ?\n- We need to replace that income with farm profit\n- BONUS: if most of your expenses goes through the farm, you skip the payroll tax and save an extra $1,500!\n- By working on greenhouse tomato yields, we can typically increase profit by $10k per bed. Sometimes on the first year.\n- That means you only need to focus on 2 beds to replace your job's income!\n- With the new 40-Hour Farmer initiative, we focus on helping small growers overcome their off-farm income to get a saner life.\n- CTA:\n    - Wanna see what kind of profit is doable for your farm ? Comment \"profit\" and we'll help you find out.",
+  "fields": [
+    {
+      "name": "Opening",
+      "why_now": "Growers I've talked with lately took off-farm jobs to pay the mortgage.",
+      "why_it_matters": "I can relate. Working full time on Orisha. Things don't go as fast as I'd like on the farm.\n- Building the cold storage\n- Optimizing our tomato yields up\n- Develop a new turbo intensive lettuce production model\n- Design an IPM solution for aphids in winter lettuce\n- Design and build a system to automate seedling irrigation, \n- Review soil tests and plan the fertility plan\n- Building procedure to support the team\nPrioritizing is already hard. Time is already short. Stress is already high. Tracking everything I need to know is hard... all that before adding that extra job.",
+      "who": "Growers already growing greenhouse tomatoes, with an off-farm job."
+    },
+    {
+      "name": "Job income",
+      "point": "Say I want to quit that job but need the $20K off-farm income. Here's what I'd do :",
+      "bullets": [
+        "I'd look at at what I need to replace that income with farm profit",
+        "Increasing greenhouse tomatoes yields is probably the way I'll get that extra profit since I can get a lot improving only ONE system. Focusing only on A FEW beds rather than the whole farm."
+      ]
+    },
+    {
+      "name": "Yield gap",
+      "point": "Ok so looking at my experience with growers,",
+      "bullets": [
+        "most growers grow for 1 to 2 lb/ft²",
+        "The best grower we work with do 9 lb/ft²",
+        "I believe we can go from 1 to 6 lb/ft² in one year",
+        "Doing that cost $3/ft² in propane and labor"
+      ]
+    },
+    {
+      "name": "Greenhouse space",
+      "point": "If I get $5/lb for my tomatoes, I need a third of a 30 x 96 greenhouse to replace my $20k income with farm profit",
+      "bullets": []
+    },
+    {
+      "name": "Bridge",
+      "point": "Obviously, it depends on your price, your season, and if your customers can buy the extra tomatoes.",
+      "bullets": [
+        "Sell at $6/lb instead of $5, you need less space.",
+        "If your season is short, you need more space.",
+        "Customers: if you can't sell the extra 5,000 pounds to sell. That also changes the plan."
+      ]
+    },
+    {
+      "name": "CTA",
+      "point": "Want to see how much income your own tomatoes can replace? Comment PROFIT. We'll go over a few quick questions in your DMs and get a ballpark for your farm.",
+      "bullets": []
+    }
+  ],
+  "core": "The greenhouse space it takes to replace your off-farm income.",
+  "scripts_from": "[{\"name\":\"Opening\",\"why_now\":\"Growers I've talked with lately took off-farm jobs to pay the mortgage.\",\"why_it_matters\":\"I can relate. Working full time on Orisha. Things don't go as fast as I'd like on the farm.\\n- Building the cold storage\\n- Optimizing our tomato yields up\\n- Develop a new turbo intensive lettuce production model\\n- Design an IPM solution for aphids in winter lettuce\\n- Design and build a system to automate seedling irrigation, \\n- Review soil tests and plan the fertility plan\\n- Building procedure to support the team\\nPrioritizing is already hard. Time is already short. Stress is already high. Tracking everything I need to know is hard... all that before adding that extra job.\",\"who\":\"Growers already growing greenhouse tomatoes, with an off-farm job.\"},{\"name\":\"Job income\",\"point\":\"Say I want to quit that job but need the $20K off-farm income. Here's what I'd do :\",\"bullets\":[\"I'd look at at what I need to replace that income with farm profit\",\"Increasing greenhouse tomatoes yields is probably the way I'll get that extra profit since I can get a lot improving only ONE system. Focusing only on A FEW beds rather than the whole farm.\"]},{\"name\":\"Yield gap\",\"point\":\"Ok so looking at my experience with growers,\",\"bullets\":[\"most growers grow for 1 to 2 lb/ft²\",\"The best grower we work with do 9 lb/ft²\",\"I believe we can go from 1 to 6 lb/ft² in one year\",\"Doing that cost $3/ft²\"]},{\"name\":\"Greenhouse space\",\"point\":\"If I get $5/lb for my tomatoes, I need a third of a 30 x 96 greenhouse to replace my $20k income with farm profit\",\"bullets\":[]},{\"name\":\"Bridge\",\"point\":\"Obviously, it depends on your price, your season, and if your customers can buy the extra tomatoes.\",\"bullets\":[\"Sell at $6/lb instead of $5, you need less space.\",\"If your season is short, you need more space.\",\"Customers: if you can't sell the extra 5,000 pounds to sell. That also changes the plan.\"]},{\"name\":\"CTA\",\"point\":\"Want to see how much income your own tomatoes can replace? Comment PROFIT. We'll go over a few quick questions in your DMs and get a ballpark for your farm.\",\"bullets\":[]}]",
+  "kept_from": "drop-off-farm-job-1-story"
+}

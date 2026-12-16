@@ -63,18 +63,18 @@
   "talk_answers": {
     "Intention": {
       "trigger": "Pasa report: efficiency is one path to higher income",
-      "why interesting": "\"be more efficient\" is hard to act on; seeing why helps"
+      "why": "\"be more efficient\" is hard to act on; seeing why helps"
     },
     "Show": {
-      "decision": "went all in on tomatoes, dropped spinach",
-      "costs removed": "seeds, propane, all inputs; labor not counted",
-      "proof": "real numbers from their own farm this year",
-      "comparison": "gross profit per hour: tomatoes $75, spinach $30",
-      "after wages": "at $25/hour: tomatoes leave $50, spinach $5, for mortgage"
+      "moment": "overwhelmed, everything halfway; spinach harvest took too long",
+      "comparison": "this year, after inputs, before labor: tomatoes $75/hour, spinach $30",
+      "after wages": "at $25/hour labor: tomatoes leave $50, spinach $5, for mortgage",
+      "decision": "dropped spinach, gave its space to tomatoes",
+      "ending": "can now afford tomato help"
     },
     "Format": {
-      "feeling": "has a new tool to reach his goal",
-      "format": "story: dropping spinach, with the math as turning point"
+      "format": "story: dropping spinach, with the math as turning point",
+      "feeling": "has a new tool to reach his goal"
     }
   },
   "talk_transcript": [
@@ -261,6 +261,46 @@
     {
       "role": "claude",
       "text": "A story needs a moment the farmer can picture, and the math lands harder when it surprises you.\n\nWhat was happening on the farm when you ran the numbers and decided to drop spinach?"
+    },
+    {
+      "role": "you",
+      "text": "we didn't have time to do everything well and we were feeling over well overwhelmed and we knew we couldn't get everything done that we needed to do and we we needed more bandwidth because we're doing everything halfway instead of doing them well so we looked at what we could cut"
+    },
+    {
+      "role": "claude",
+      "text": "That's an opening many growers will recognize: overwhelmed, everything done halfway, looking for what to cut. Then the math gives you the answer.\n\nBefore you ran the numbers, which crop did you expect to cut?"
+    },
+    {
+      "role": "you",
+      "text": "we need the spinach was taking way too much Harvest Time"
+    },
+    {
+      "role": "claude",
+      "text": "So you already suspected spinach, and the math confirmed it. That's honest, and it beats a forced surprise.\n\nThe story just needs its ending: what changed on the farm once spinach was gone?"
+    },
+    {
+      "role": "you",
+      "text": "the farm is simpler: we didn't have to buy the jang we borrowed and it frees our nursery space to maximize our year-round lettuces production, we saved a lot of harvest time so we manage to increase our sales capacity actually and we converted to Greenhouse space to more tomatoes since we realized we had a market for it"
+    },
+    {
+      "role": "claude",
+      "text": "That ending closes the loop: the spinach space went to more tomatoes, and the saved harvest hours went into selling more. I'd lead with those two and keep the Jang seeder and lettuce nursery as quick extras, so the story stays on what an hour earns.\n\nThat's everything the outline needs."
+    },
+    {
+      "role": "you",
+      "text": "and now we know that if we need more help for the tomatoes we can afford"
+    },
+    {
+      "role": "claude",
+      "text": "That's your strongest closing line: with $50 left after a $25 wage, hiring help for tomatoes pays for itself. It also answers the worry you open with, that tomatoes take too many hours."
+    },
+    {
+      "role": "you",
+      "text": "and it's less training to do because I don't have to learn the Spanish production spinach"
+    },
+    {
+      "role": "claude",
+      "text": "True, and it fits your five-crop start: fewer crops to learn, so you and your help get good at each one. I'd keep it to a quick mention beside \"the farm is simpler\", so the ending stays on affording help for tomatoes."
     }
   ],
   "core": "People see the hours tomatoes take, but not how much those hours earn."

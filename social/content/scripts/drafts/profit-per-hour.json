@@ -351,7 +351,7 @@
     {
       "id": "opening",
       "name": "Opening",
-      "picked": 9,
+      "picked": 10,
       "versions": [
         "We were growing a bit of everything, and doing all of it halfway.",
         "Here's how to find out what one hour in a crop earns you.",
@@ -362,7 +362,8 @@
         "Many growers tell me tomatoes take too much of their time. True or false? I believe it's false. Every hours get us 10 times more than spinach to pay the mortgage.",
         "Many growers tell me tomatoes take too much of their time. True or false? True. But it's worth it. Every hour we put on tomatoes leaves us 10 times more than other crop to pay the mortgage.",
         "Many growers tell me tomatoes take too much of their time. True or false? True. But they're worth it. Every hour we put on tomatoes leaves us 10 times more than spinach to pay the mortgage.",
-        "Many growers tell me tomatoes take too much time. True or false? True. But they're worth it. Every hour on tomatoes leaves us 10 times more than spinach to pay the mortgage."
+        "Many growers tell me tomatoes take too much time. True or false? True. But they're worth it. Every hour on tomatoes leaves us 10 times more than spinach to pay the mortgage.",
+        "Many growers tell me tomatoes take too much time. True or false? True. But they're worth it."
       ]
     },
     {
@@ -610,5 +611,6 @@
     "What's your hour on tomatoes worth?",
     "Are your tomatoes worth the hours?"
   ],
-  "screen_hook": "Are your tomatoes worth the hours?"
+  "screen_hook": "Time on tomatoes = waste of time ?",
+  "finished": "2026-12-16"
 }

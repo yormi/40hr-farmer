@@ -593,18 +593,22 @@
   "chosen": 2,
   "bets": {
     "content": "Myth vs truth beats story: a true or false question answered by the numbers keeps average % watched above median.",
-    "cta": "lesson #0: Restating our real $50 an hour right before the ask makes PROFIT feel earned: more comments per completer."
+    "cta": "lesson #0: Restating our real $50 an hour right before the ask makes PROFIT feel earned: more comments per completer.",
+    "hook": "Question about the grower's own tomatoes beats a statement about our farm: hold above median."
   },
   "proposals": [],
   "reviewed": "sharpen",
   "hook_bets": {
-    "Why we dropped spinach for tomatoes": "Naming the crop we gave up beats a general time complaint: hold above median.",
-    "1 tomato bed = 120 hours": "lesson #4: One short number the grower can parse at a glance beats a full-sentence hook: hold above median.",
-    "Are your tomatoes worth the hours?": "Question about the grower's own tomatoes beats a statement about our farm: hold above median."
+    "Why we dropped spinach for tomatoes": "Naming the crop we gave up beats a tomato-only hook: hold above median.",
+    "1 tomato bed = 120 hours": "lesson #2: One short number line, read in a second, beats our long two-part hooks: hold above median.",
+    "Are your tomatoes worth the hours?": "Question about the grower's own tomatoes beats a statement about our farm: hold above median.",
+    "What's your hour on tomatoes worth?": "Question about the grower's own farm beats a statement about ours: hold above median."
   },
   "hook_options": [
     "Why we dropped spinach for tomatoes",
     "1 tomato bed = 120 hours",
+    "What's your hour on tomatoes worth?",
     "Are your tomatoes worth the hours?"
-  ]
+  ],
+  "screen_hook": "Are your tomatoes worth the hours?"
 }

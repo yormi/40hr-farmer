@@ -889,11 +889,12 @@
     {
       "id": "job-income",
       "name": "Job income",
-      "picked": 2,
+      "picked": 3,
       "versions": [
         "Here's how I got there. The job pays $20,000, so I need $20,000 more in farm profit. Not sales, profit. I'd get it from greenhouse tomatoes, because a few beds can make a big difference. I don't have to fix the whole farm.",
         "Here's how I got there. The job pays $20,000, so we need to replace it with farm profit. Not sales, profit. I'd get it from greenhouse tomatoes. Focusing on a few bed yields can get us A LOT in extra profit. And I don't need to change ANYTHING on the rest of the farm.",
-        "Here's how I got there. The job pays $20,000, so we need to replace it with farm profit. Not sales, profit. I'd get it from greenhouse tomatoes. Focusing on a few bed can get us A LOT more in profit. And I don't need to change ANYTHING on the rest of the farm."
+        "Here's how I got there. The job pays $20,000, so we need to replace it with farm profit. Not sales, profit. I'd get it from greenhouse tomatoes. Focusing on a few bed can get us A LOT more in profit. And I don't need to change ANYTHING on the rest of the farm.",
+        "Here's how I got there. The job pays $20,000, so the farm needs to make $20,000 more. Not in sales, in profit. I'd get it from greenhouse tomatoes, because a few beds grown really well can bring in a lot more profit. And the rest of the farm can stay just the way it is."
       ]
     },
     {
@@ -958,39 +959,25 @@
   ],
   "proposals": [
     {
-      "section": "job-income",
-      "after": "Here's how I got there. The job pays $20,000, so the farm needs to make $20,000 more. Not in sales, in profit. I'd get it from greenhouse tomatoes, because a few beds grown really well can bring in a lot more profit. And the rest of the farm can stay just the way it is.",
-      "why": "Fixes grammar, links tomatoes to the profit goal.",
-      "kind": "check",
-      "before": "Here's how I got there. The job pays $20,000, so we need to replace it with farm profit. Not sales, profit. I'd get it from greenhouse tomatoes. Focusing on a few bed can get us A LOT more in profit. And I don't need to change ANYTHING on the rest of the farm."
-    },
-    {
       "section": "yield-gap",
-      "after": "So how much more can those beds grow? From what I see, most growers get 1 to 2 pounds of tomatoes per square foot a year. The best small growers get 9. I'd aim for the middle: say you're at 1, I'd plan to get to 6 in one year. That's 5 extra pounds per square foot. Growing more costs more too, so I'd set aside 3 dollars per square foot for extra propane and labor.",
-      "why": "Adds lead-in, defines yield, shows the 5 pound gain.",
+      "after": "So how much more can those beds grow? Based on what I see, most growers get 1 to 2 pounds of tomatoes per square foot, while the best gets 9. I'd aim for the middle: going from 1 to 6 in one year. To get there, I'd plan for $3 more per square foot in propane and labor.",
+      "why": "Links from beds, fixes fragment, explains the $3.",
       "kind": "check",
       "before": "Based on what I see, most growers get 1 to 2 pounds per square foot while the best gets 9. I'd aim for the middle. Aiming to go from 1 to 6 in one year. I'd plan for 3 dollars more per square foot for propane and labor."
     },
     {
       "section": "greenhouse-space",
-      "after": "Now say you sell at $5 a pound. 5 extra pounds is $25 more per square foot. Take off the $3 in costs, and you keep about $22. To make $20,000, that takes a bit over 900 square feet. That's about a third of a 30 by 96 foot greenhouse.",
-      "why": "Shows the missing math behind the answer.",
+      "after": "That's 5 extra pounds per square foot. At $5 a pound, and after paying for the propane and labor, I only need a third of a 30 by 96 foot greenhouse to replace my $20,000 off-farm income.",
+      "why": "Connects yield and costs to the answer.",
       "kind": "check",
       "before": "At $5 a pound, I only need a third of a 30 by 96 foot greenhouse to replace my $20,000 off-farm income."
     },
     {
       "section": "bridge",
-      "after": "Your numbers will be different. If you sell for more, you need less space. If your season is shorter, you need more. And you'd have close to 5,000 extra pounds to sell, so if your customers can't buy that much, the plan changes too.",
-      "why": "Fixes broken logic, explains the 5,000 pounds.",
+      "after": "Obviously, your farm will be different. If you sell for more, you need less space. If your season is shorter, you need more. And that third of a greenhouse grows 5,000 extra pounds, so if your customers can't buy them all, that changes the plan too.",
+      "why": "Fixes broken season line, explains the 5,000 pounds.",
       "kind": "check",
       "before": "Obviously, if you sell for more, you need less space. You have a shorter season, and you need more. And if your customers can't buy 5,000 extra pounds, that changes the plan too."
-    },
-    {
-      "section": "cta",
-      "after": "Want to see how much income your own tomatoes could replace? Comment PROFIT. I'll ask you a few quick questions in a DM, and you'll get a ballpark for your farm.",
-      "why": "Says what happens next, softens the promise.",
-      "kind": "check",
-      "before": "Want to see how much income your own tomatoes can replace? Comment PROFIT and get a ballpark for your farm."
     }
   ],
   "idea": "Want to drop your off-farm job\n- How much more farm profit would you need to make to do that ?\n- You make 20k$ with off-farm job ?\n- We need to replace that income with farm profit\n- BONUS: if most of your expenses goes through the farm, you skip the payroll tax and save an extra $1,500!\n- By working on greenhouse tomato yields, we can typically increase profit by $10k per bed. Sometimes on the first year.\n- That means you only need to focus on 2 beds to replace your job's income!\n- With the new 40-Hour Farmer initiative, we focus on helping small growers overcome their off-farm income to get a saner life.\n- CTA:\n    - Wanna see what kind of profit is doable for your farm ? Comment \"profit\" and we'll help you find out.",

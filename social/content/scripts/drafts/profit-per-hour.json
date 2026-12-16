@@ -1,6 +1,6 @@
 {
   "stage": "script",
-  "step": 4,
+  "step": 5,
   "outline_transcript": [
     {
       "role": "claude",
@@ -388,7 +388,7 @@
     {
       "id": "hourly-math",
       "name": "Hourly math",
-      "picked": 14,
+      "picked": 15,
       "versions": [
         "So we looked at what each hour earns, after inputs. Spinach, $30. Tomatoes, $75.",
         "Take the bed's sales, subtract inputs, everything but labor, and divide by your hours.\n\nTomatoes: $13,000 minus $4,000 is $9,000. Divide by 120. $75 an hour.\n\nSpinach: $660 after inputs. Divide by 22. $30 an hour.",
@@ -404,13 +404,14 @@
         "Like everybody, we're overwhelmed with everything we have to do. That's stressful.\n\nI like to look at how much we get for our efforts with different products.",
         "Like everybody, we're overwhelmed with everything we have to do. We always go back to what we have to say \"No\" to.",
         "One tomato bed took us 120 hours and got us $13,000 this year. But it also costs us $4,000 in inputs. Mostly propane.\n\nPutting it all together, that means every hour we put on tomatoes gets us $75.\n\nIn comparison, field spinach $30/hr.",
-        "One tomato bed took us 120 hours and got us $13,000 this year. But it also cost us $4,000 in inputs. Mostly propane.\n\nPutting it all together, that means every hour we put on tomatoes gets us $75.\n\nIn comparison, every hour on field spinach gets us $30."
+        "One tomato bed took us 120 hours and got us $13,000 this year. But it also cost us $4,000 in inputs. Mostly propane.\n\nPutting it all together, that means every hour we put on tomatoes gets us $75.\n\nIn comparison, every hour on field spinach gets us $30.",
+        "This year, one tomato bed took us 120 hours and made $13,000. It also cost us $4,000 in inputs. Mostly propane.\n\nSo every hour on tomatoes gets us $75.\n\nEvery hour on field spinach? $30."
       ]
     },
     {
       "id": "after-wages",
       "name": "After wages",
-      "picked": 12,
+      "picked": 13,
       "versions": [
         "Pay someone $25 an hour, and spinach leaves $5 for the mortgage. Tomatoes leave $50.",
         "Then subtract a wage. At $25 an hour, tomatoes leave $50. Spinach leaves $5.",
@@ -424,13 +425,14 @@
         "So, say I pay someone $25 an hour to work on tomatoes. I'm left with 50$.  That same hour on spinach makes only $5. 10 times more to pay the mortgage.",
         "So, say I pay someone $25 an hour to work on spinach. I'm left with $5.  That same hour on tomatoes makes $50. 10 times more to pay the mortgage.",
         "Now, say I pay someone $25 an hour. If they spend that hour on spinach, I'm left with $5. If they spend it on tomatoes, I'm left with $50. That's 10 times more to pay the mortgage.",
-        "Now, say I pay someone $25 an hour. One hour on spinach leaves me $5. One hour on tomatoes leaves me $50. That's 10 times more to pay the mortgage."
+        "Now, say I pay someone $25 an hour. One hour on spinach leaves me $5. One hour on tomatoes leaves me $50. That's 10 times more to pay the mortgage.",
+        "Now, say I pay someone $25 an hour. An hour on spinach leaves me $5. An hour on tomatoes leaves me $50. That's 10 times more to pay the mortgage."
       ]
     },
     {
       "id": "dropped-spinach",
       "name": "Dropped spinach",
-      "picked": 9,
+      "picked": 10,
       "versions": [
         "So we dropped spinach and gave its space to more tomatoes. Now we have one less crop to train people on, and more time to sell.",
         "That's why our spinach space now grows tomatoes. We had the market for them.",
@@ -441,7 +443,8 @@
         "So, say I pay someone, or myself, $25 an hour for those 2 jobs. Tomatoes leave us with 50$ an hour while spinach only $5 an hour. 10 times more to pay the mortgage.\n\nNo need to say spinach got off the crop plan when we needed to free some bandwith.",
         "No need to say spinach got off the crop plan when we needed to free some bandwith.",
         "No need to say spinach got off the crop plan when we needed to free up some time.",
-        "So when we needed to free up some time, spinach came off the crop plan."
+        "So when we needed to free up some time, spinach came off the crop plan.",
+        "So when we needed more time, we dropped spinach."
       ]
     },
     {
@@ -592,49 +595,16 @@
     "content": "Myth vs truth beats story: a true or false question answered by the numbers keeps average % watched above median.",
     "cta": "lesson #0: Restating our real $50 an hour right before the ask makes PROFIT feel earned: more comments per completer."
   },
-  "proposals": [
-    {
-      "section": "too-much",
-      "after": "I ran the numbers for our farm. We want to reach $700k with a crew of 3. So we have to know what to say \"No\" to.",
-      "why": "Placeholder",
-      "kind": "sharpen",
-      "before": "I ran the numbers for our farm. We want to reach $700k with a crew of 3. So we have to know what to say \"No\" to."
-    },
-    {
-      "section": "hourly-math",
-      "after": "This year, one tomato bed took us 120 hours and made $13,000. It also cost us $4,000 in inputs. Mostly propane.\n\nSo every hour on tomatoes gets us $75.\n\nEvery hour on field spinach? $30.",
-      "why": "Shorter sentences, numbers land faster.",
-      "kind": "sharpen",
-      "before": "One tomato bed took us 120 hours and got us $13,000 this year. But it also cost us $4,000 in inputs. Mostly propane.\n\nPutting it all together, that means every hour we put on tomatoes gets us $75.\n\nIn comparison, every hour on field spinach gets us $30."
-    },
-    {
-      "section": "after-wages",
-      "after": "Now, say I pay someone $25 an hour. An hour on spinach leaves me $5. An hour on tomatoes leaves me $50. That's 10 times more to pay the mortgage.",
-      "why": "Smoother to say out loud.",
-      "kind": "sharpen",
-      "before": "Now, say I pay someone $25 an hour. One hour on spinach leaves me $5. One hour on tomatoes leaves me $50. That's 10 times more to pay the mortgage."
-    },
-    {
-      "section": "dropped-spinach",
-      "after": "So when we needed more time, we dropped spinach.",
-      "why": "Plain, active, half the words.",
-      "kind": "sharpen",
-      "before": "So when we needed to free up some time, spinach came off the crop plan."
-    },
-    {
-      "section": "bridge",
-      "after": "Your numbers will be different from ours. And I know how daunting it is to run them. So we built a tool that does it with you. It's only for tomatoes. It shows you how profitable yours are, and how you compare to the best growers.",
-      "why": "Splits long sentences for easier breathing.",
-      "kind": "sharpen",
-      "before": "Your numbers will be different from ours, and I know how daunting it is to run them. So we built a tool that does it with you. It's only for tomatoes, but it shows you how profitable yours are and how you compare to the best growers."
-    },
-    {
-      "section": "cta",
-      "after": "Want to see yours? Comment PROFIT. Answer a few quick questions in the DMs, and we'll do the math for you.",
-      "why": "Placeholder",
-      "kind": "sharpen",
-      "before": "Want to see yours? Comment PROFIT. Answer a few quick questions in the DMs, and we'll do the math for you."
-    }
-  ],
-  "reviewed": "sharpen"
+  "proposals": [],
+  "reviewed": "sharpen",
+  "hook_bets": {
+    "Why we dropped spinach for tomatoes": "Naming the crop we gave up beats a general time complaint: hold above median.",
+    "1 tomato bed = 120 hours": "lesson #4: One short number the grower can parse at a glance beats a full-sentence hook: hold above median.",
+    "Are your tomatoes worth the hours?": "Question about the grower's own tomatoes beats a statement about our farm: hold above median."
+  },
+  "hook_options": [
+    "Why we dropped spinach for tomatoes",
+    "1 tomato bed = 120 hours",
+    "Are your tomatoes worth the hours?"
+  ]
 }

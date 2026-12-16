@@ -612,11 +612,11 @@
     "Are your tomatoes worth the hours?"
   ],
   "screen_hook": "Time on tomatoes = waste of time ?",
-  "finished": "2026-12-16",
-  "filmed": "2026-12-16",
   "bets_filmed": {
-    "hook": "Asking if time on tomatoes is a waste, a doubt growers already have, beats a statement about our farm: hold above median.",
-    "content": "Myth vs truth beats story: \"tomatoes take too much time\" answered true, but worth it, by our $50 vs $5 an hour against spinach, keeps average % watched above median.",
-    "cta": "Offering to do the daunting math for them and compare them to the best growers, without restating our $50 at the ask, makes PROFIT feel worth it: more comments per completer."
-  }
+    "hook": "True or false question on a belief growers share (tomatoes take too much time) beats a statement about our farm: hold above median.",
+    "content": "Myth vs truth beats story: a true or false question answered by the numbers keeps average % watched above median.",
+    "cta": "lesson #0: Showing our real $50 an hour before the ask, then offering to run theirs, makes PROFIT feel earned: more comments per completer."
+  },
+  "finished": "2026-12-16",
+  "filmed": "2026-12-16"
 }

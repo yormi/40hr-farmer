@@ -1069,8 +1069,10 @@
   ],
   "screen_hook": "Want to quit your off-farm job?",
   "bets_filmed": {
-    "hook": "Question hook naming the off-farm job, then the answer in the first spoken line (200 bed feet could replace $20,000), beats a statement hook: 3-second hold above median.",
-    "content": "Giving the answer first, then the numbers breakdown (1 to 6 pounds per square foot, $3 extra costs, $5 a pound), keeps growers watching to check the math: average % watched above median.",
-    "cta": "Offering a ballpark of how much income their own tomatoes can replace beats offering \"a few questions\": more completers per PROFIT comment."
-  }
+    "hook": "Off-farm job question on screen, answered by the first spoken line (200 bed feet could replace $20,000), beats a statement hook: 3-second hold above median.",
+    "content": "Giving the answer first, then a numbers breakdown, keeps growers watching to check the math: % watched above median.",
+    "cta": "Offering \"a ballpark for your farm\" beats offering \"a few questions\": more completers per PROFIT comment."
+  },
+  "finished": "2026-12-16",
+  "filmed": "2026-12-16"
 }

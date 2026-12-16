@@ -6,7 +6,8 @@ import { DatabaseSync } from "node:sqlite";
 
 const database = new DatabaseSync(process.env.DATABASE ?? "data/ideas.db");
 database.exec("CREATE TABLE IF NOT EXISTS ideas (id TEXT PRIMARY KEY, text TEXT NOT NULL, added TEXT NOT NULL, createdAt INTEGER NOT NULL, title TEXT, spark TEXT)");
-const page = readFileSync(new URL("index.html", import.meta.url));
+const FILES = Object.fromEntries([["", "index.html", "text/html; charset=utf-8"], ["manifest.json", "manifest.json", "application/manifest+json"], ["icon-192.png", "icon-192.png", "image/png"], ["icon-512.png", "icon-512.png", "image/png"]]
+  .map(([path, file, type]) => [path, { type, content: readFileSync(new URL(file, import.meta.url)) }]));
 
 const BASE = new URL(process.env.CAPTURE_URL).pathname; // /capture/<code>/
 
@@ -29,7 +30,8 @@ async function addTitle(id, text) {
 async function handle(request, response) {
   const send = (status, body) => response.writeHead(status, { "content-type": "application/json", "cache-control": "no-store" }).end(JSON.stringify(body));
   const { pathname } = new URL(request.url, "http://localhost");
-  if (request.method === "GET" && pathname === BASE) return response.writeHead(200, { "content-type": "text/html; charset=utf-8", "cache-control": "no-cache" }).end(page);
+  const file = request.method === "GET" && pathname.startsWith(BASE) && FILES[pathname.slice(BASE.length)];
+  if (file) return response.writeHead(200, { "content-type": file.type, "cache-control": "no-cache" }).end(file.content);
   if (request.method === "GET" && pathname === BASE + "ideas") return send(200, database.prepare("SELECT * FROM ideas ORDER BY createdAt DESC").all());
   if (request.method === "POST" && pathname === BASE + "ideas") {
     // JSON only: blocks cross-site form posts.

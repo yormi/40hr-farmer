@@ -878,7 +878,7 @@
     {
       "id": "opening",
       "name": "Opening",
-      "picked": 12,
+      "picked": 13,
       "versions": [
         "A third of a greenhouse. That's the space I'd need to replace a $20,000 off-farm job with tomatoes. I ran the numbers because growers I've talked with lately took a job like that to pay the mortgage. I work full time off our farm too, so I know how fast the farm work piles up.",
         "A third of a greenhouse. That's the tomato space needed to replace a $20,000 off-farm job. I ran the numbers because growers I've talked with lately told me they work a job they hate to pay the mortgage.",
@@ -892,13 +892,14 @@
         "200 bed feet of greenhouse tomatoes you already have, grown really well, could replace a $20,000 off-farm income. I ran the numbers because many growers told me lately they work a job they hate to pay their mortgage.",
         "200 bed feet of greenhouse tomatoes you already have, grown really well, could replace a $20,000 off-farm income. I ran the numbers because many growers have told me lately they work a job they hate to pay their mortgage.",
         "200 bed feet of greenhouse tomatoes you already have, grown really well, could replace a $20,000 off-farm income. I ran the numbers because growers keep telling me they took a job they hate just to pay the mortgage.",
-        "200 bed feet of greenhouse tomatoes you already have, grown really well, could replace a $20,000 off-farm income. I ran the numbers because many growers told me lately they work a job they hate to pay the mortgage."
+        "200 bed feet of greenhouse tomatoes you already have, grown really well, could replace a $20,000 off-farm income. I ran the numbers because many growers told me lately they work a job they hate to pay the mortgage.",
+        "200 bed feet of greenhouse tomatoes you already have, grown really well, could replace a 20 thousands off-farm income. I ran the numbers because many growers told me lately they work a job they hate to pay the mortgage."
       ]
     },
     {
       "id": "job-income",
       "name": "Job income",
-      "picked": 10,
+      "picked": 11,
       "versions": [
         "Here's how I got there. The job pays $20,000, so I need $20,000 more in farm profit. Not sales, profit. I'd get it from greenhouse tomatoes, because a few beds can make a big difference. I don't have to fix the whole farm.",
         "Here's how I got there. The job pays $20,000, so we need to replace it with farm profit. Not sales, profit. I'd get it from greenhouse tomatoes. Focusing on a few bed yields can get us A LOT in extra profit. And I don't need to change ANYTHING on the rest of the farm.",
@@ -910,7 +911,8 @@
         "Say I had that job. To quit, I'd need my farm to make $20,000 more. Not in sales, in profit. I'd get it from greenhouse tomatoes. A few beds grown really well can bring in a lot more profit than they probably do today. And the rest of the farm can stay just the way it is.",
         "Say I had that job. To quit, I'd need my farm to make $20,000 more. Not in sales, in profit. I'd get it from greenhouse tomatoes. A few beds grown really well could bring in a lot more profit than they probably do today. And the rest of the farm could stay just the way it is.",
         "Say I had that job. To quit, I'd need $20,000 more from my farm. Not in sales, in profit. I'd look for it in my greenhouse tomatoes, because I'd only have to improve a few beds. The rest of the farm could stay just the way it is.",
-        "Say I had that job. To quit, I'd need my farm to make $20,000 more. Not in sales, in profit. I'd get it from greenhouse tomatoes. A few beds grown really well could bring in a lot more profit than they probably do today. The rest of the farm could stay the same."
+        "Say I had that job. To quit, I'd need my farm to make $20,000 more. Not in sales, in profit. I'd get it from greenhouse tomatoes. A few beds grown really well could bring in a lot more profit than they probably do today. The rest of the farm could stay the same.",
+        "Say I had that job. To quit, I'd need my farm to make $20 thousands more. Not in sales, in profit. I'd get it from greenhouse tomatoes. A few beds grown really well could bring in a lot more profit than they probably do today. The rest of the farm could stay the same."
       ]
     },
     {
@@ -1066,5 +1068,11 @@
     "Growing tomatoes AND working a job?"
   ],
   "screen_hook": "Want to quit your off-farm job?",
-  "finished": "2026-12-16"
+  "finished": "2026-12-16",
+  "filmed": "2026-12-16",
+  "bets_filmed": {
+    "hook": "Question hook naming the off-farm job, then the answer in the first spoken line (200 bed feet could replace $20,000), beats a statement hook: 3-second hold above median.",
+    "content": "Giving the answer first, then the numbers breakdown (1 to 6 pounds per square foot, $3 extra costs, $5 a pound), keeps growers watching to check the math: average % watched above median.",
+    "cta": "Offering a ballpark of how much income their own tomatoes can replace beats offering \"a few questions\": more completers per PROFIT comment."
+  }
 }

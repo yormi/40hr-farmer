@@ -39,6 +39,8 @@ description: Turn a picked, interviewed Instagram post idea into a beat-by-beat 
 - One message per post; more → split into a series. Side ideas → `bank.md` per `post-pick/reference/bank-format.md`.
 - Load voice skill if it exists.
 - Each correction from Guillaume → append to `~/Documents/Random_Projects/claude-skills/_system/inbox.md`: `- [skill: post-outline] [scope: <task>] <lesson>. Evidence: "<his words>"`. Weekly curator turns them into proposals → `/review-skills`.
+- [2026-12-15] [scope: numbers in outlines] State numbers straight; drop hedges like "about", "up to", "approximately". Anchor: ""don't Hedge if it's about 1,000 ft say 1,000 ft remove the about or the up to or the approximately""
+- [2026-12-15] [scope: CTA and DM wording] Say openly that a bot asks the questions in the DMs; never imply Guillaume or the team sends them. Anchor: ""never imply that we are the one sending the question in the DMs, it's a bot, we don't want to imply it's us, want to be open with that""
 
 ## Files
 - `reference/numbers.md`: default numbers + proof

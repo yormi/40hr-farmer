@@ -1,7 +1,7 @@
 {
-  "step": 3,
+  "step": 1,
   "reviewed": "check",
-  "stage": "outline",
+  "stage": "script",
   "talk_notes": [
     {
       "group": "Off-farm income problem",
@@ -791,129 +791,180 @@
     {
       "role": "claude",
       "text": "About **88%**. Each extra pound sells for $5 and costs about $0.60 to grow:\n- Propane: $0.33\n- Labor: $0.28 (assuming 35 weeks at $20/hour)\n\nSo you keep about $4.40 per pound, or $66,000 on the full 30 × 100."
+    },
+    {
+      "role": "you",
+      "text": "[about Yield gap] Okay so let's say it's from early April to late November how much dollar per square foot do the the cost amount to"
+    },
+    {
+      "role": "claude",
+      "text": "About **$3/ft²**, over 34 weeks:\n- Propane: $1.67\n- Labor: $1.36 (at $20/hour)\n\nExtra sales are $25/ft², so costs are about 12%. Your 20% means $5/ft², a safer number that still fits the 1,000 ft²."
+    },
+    {
+      "role": "you",
+      "text": "[about Greenhouse space] let's say we keep three bucks per pound per square foot sorry how much square feet do I need to get 20K profit"
+    },
+    {
+      "role": "claude",
+      "text": "About **910 ft²**, just under a third of a 30 × 96:\n- Extra sales: 5 lb × $5 = $25/ft²\n- Minus $3 cost = $22/ft² profit\n- $20,000 ÷ $22 = 910 ft²\n\nAt $3/ft², extra costs are about $2,700, not $5K. At $6/lb, it's 740 ft²."
+    },
+    {
+      "role": "you",
+      "text": "don't Hedge if it's about 1,000 ft say 1,000 ft remove the about or the up to or the approximately in all of that can you remember that"
+    },
+    {
+      "role": "claude",
+      "text": "Added to the skill: say the number straight, no \"about\", \"up to\" or \"approximately\".\n\nAt $3/ft², 1,000 ft² costs $3K, not $5K: $25K more sales leaves $22K profit.\n\n> Use $3K costs and $22K profit, and update the bridge (Recommended)\n> Keep $5K costs and $20K profit\n\nWhich numbers do you want?"
+    },
+    {
+      "role": "you",
+      "text": "I pick: Use $3K costs and $22K profit, and update the bridge"
+    },
+    {
+      "role": "claude",
+      "text": "> Approve and save (Recommended)\n> Sharper\n> More personal\n\nDoes this outline work for you?"
+    },
+    {
+      "role": "you",
+      "text": "[about Bridge] can you update it with what is in the scale about the DM automation like what we're sending people with the CTA"
+    },
+    {
+      "role": "claude",
+      "text": "> Approve and save (Recommended)\n> Keep only price and season in the bridge, simpler\n> More personal\n\nDoes this bridge fit what they'll get in the DM?"
+    },
+    {
+      "role": "you",
+      "text": "[about Bridge] okay what about asking saying to people but obviously it depends on your price your season and if your customer can buy the extra production and then moving to the CTA and maybe we can make it more concrete by saying obviously depends if you're selling at six bucks per pound instead of five you need less space if you your season is short or you're going to need more space and and so on so and if if you cannot if you don't want to find new customer that's something else also and then moving on to the CTA what would you recommend putting for both bridge and CTA"
+    },
+    {
+      "role": "claude",
+      "text": "I'd let the bridge say what changes the answer, and the CTA offer to work it out. Your customer point is the strongest: 1,000 ft² means 5,000 more pounds to sell.\n\n> Approve and save (Recommended)\n> Sharper\n> More personal\n\nDoes this version work for you?"
+    },
+    {
+      "role": "you",
+      "text": "never imply that we are the one sending the question in the ends DMs it's it's a button we don't want to imply it's us want to be open with that so can you remember that change it and I'll take the skill"
+    },
+    {
+      "role": "claude",
+      "text": "Added to the skill: say it's a bot in the DMs, never imply it's us.\n\n> Approve and save (Recommended)\n> Sharper\n> More personal\n\nDoes this outline work for you?"
+    },
+    {
+      "role": "you",
+      "text": "maybe not say our butt but say hey we're going to go over a few questions and your DM and give you about ballpark from your own numbers"
+    },
+    {
+      "role": "claude",
+      "text": "\"We're going to go over\" sounds like it's us in the DMs, which you wanted to avoid.\n\n> \"You'll go over a few quick questions in your DMs\" (Recommended)\n> \"We're going to go over a few questions in your DMs\"\n\nWhich one do you want to say?"
     }
   ],
   "title": "Drop your off-farm job · 1 · Story reel",
   "outline": "social/content/outlines/drop-off-farm-job-1-story.md",
   "sections": [
     {
-      "id": "hook",
-      "name": "Hook",
-      "picked": 3,
+      "id": "opening",
+      "name": "Opening",
+      "picked": null,
       "versions": [
-        "What would it take to quit your off-farm job? Maybe one greenhouse.",
-        "Lately, a few growers told me the same thing: they'd rather be farming.",
-        "Drew's wife was able to quit her job. Here's what changed.",
-        "Here's something I keep seeing with tomato growers. One greenhouse can be enough to quit an off-farm job."
+        "Growers I've talked with lately took an off-farm job to pay the mortgage. I can relate. I work full time at Orisha, on top of our farm. This year I want to finish the cold storage, automate seedling irrigation, and figure out aphids in our winter lettuce. It all goes slower than I'd like. Farming is already a lot to keep track of, before you add a second job.",
+        "A third of a greenhouse. That's the space I'd need to replace a $20,000 off-farm job with tomatoes. I ran the numbers because growers I've talked with lately took a job like that to pay the mortgage. I work full time off our farm too, so I know how fast the farm work piles up.",
+        "Working off the farm to pay the mortgage? A lot of growers I've talked with lately are. I work two jobs too, and the farm always waits."
       ]
     },
     {
-      "id": "growers",
-      "name": "1 · Growers",
-      "picked": 7,
+      "id": "job-income",
+      "name": "Job income",
+      "picked": null,
       "versions": [
-        "They work off the farm to pay the mortgage. They'd rather be farming.",
-        "A few growers told me they took an off-farm job for the mortgage. Not by choice.",
-        "The mortgage needs paying, so they work off the farm. Their heart's on the farm.",
-        "Lately, a few growers told me they work off the farm to pay the mortgage. They'd rather be farming full-time.",
-        "A few growers told me they work off the farm to pay the mortgage. They'd rather farm full-time.",
-        "Lately, a few growers told me they work off the farm to pay the mortgage. They'd rather be farming full time.",
-        "A lot of growers I talk to work off the farm to pay the mortgage. They'd rather be farming full time.",
-        "Lots of growers I talk to work off the farm to pay the mortgage. They'd rather farm full time."
+        "So say I want to quit that job, but I need the $20,000 it pays. I'd look for that $20,000 in farm profit. And I'd start with my greenhouse tomatoes, because I only have to improve one system, on a few beds. Not the whole farm.",
+        "Here's how I got there. The job pays $20,000, so I need $20,000 more in farm profit. Not sales, profit. I'd get it from greenhouse tomatoes, because a few beds can make a big difference. I don't have to fix the whole farm.",
+        "Say I need $20,000 to quit. I'd get it from a few beds of greenhouse tomatoes, not the whole farm."
       ]
     },
     {
-      "id": "ghost-house",
-      "name": "2 · Ghost House",
-      "picked": 8,
+      "id": "yield-gap",
+      "name": "Yield gap",
+      "picked": null,
       "versions": [
-        "At Ghost House Farm, a lot of their growth came from the greenhouse. Tomatoes hit 2,000 pounds in 2024.",
-        "Ghost House Farm grew two and a half times more tomatoes in 2024 than the year before.",
-        "Drew at Ghost House Farm focused on his greenhouse tomatoes. In 2024, he harvested two and a half times more.",
-        "Drew grows tomatoes at Ghost House Farm. In 2024, his greenhouse grew two and a half times more tomatoes than the year before.",
-        "Drew, who grows tomatoes at Ghost House Farm, made that jump. He focused on his greenhouse, and in 2024 it grew two and a half times more tomatoes than the year before.",
-        "Drew grows tomatoes at Ghost House Farm. He made that jump. He focused on his greenhouse. In 2024, it grew two and a half times more tomatoes than the year before.",
-        "Drew, at Ghost House Farm, put his energy into his greenhouse tomatoes. In 2024, he grew two and a half times more than the year before.",
-        "But I've seen it go the other way too. Drew, at Ghost House Farm, focused on his greenhouse tomatoes. In 2024, he grew two and a half times more than the year before.",
-        "But I've seen it go the other way too. Drew runs Ghost House Farm. He focused on his greenhouse tomatoes. In 2024, he grew two and a half times more than the year before."
+        "Here's why. Most growers I see get 1 to 2 pounds per square foot. The best grower we work with gets 9. I believe we can go from 1 to 6 in one year. The extra cost to do that is $3 per square foot.",
+        "Next, the yield. Most growers I see get 1 to 2 pounds per square foot. The best grower we work with gets 9. I'd aim for the middle. I believe we can go from 1 to 6 in one year, and it costs $3 more per square foot.",
+        "Most growers I see get 1 to 2 pounds per square foot. I believe we can go from 1 to 6 in one year, for $3 more per square foot."
       ]
     },
     {
-      "id": "quote",
-      "name": "3 · Quote",
-      "picked": 5,
+      "id": "greenhouse-space",
+      "name": "Greenhouse space",
+      "picked": null,
       "versions": [
-        "Drew: \"My wife was able to quit her job and join me full-time on the farm.\"",
-        "And Drew told me: \"My wife was able to quit her job and join me full-time on the farm.\"",
-        "Then Drew shared this: \"My wife was able to quit her job and join me full-time on the farm.\"",
-        "Here's what that changed for his family, in his words: \"My wife was able to quit her job and join me full-time on the farm.\"",
-        "Here's what it changed for his family, in his words: \"My wife was able to quit her job and join me full-time on the farm.\"",
-        "That was enough for his wife to quit her job and farm with him full time."
+        "So if I sell my tomatoes at $5 a pound, I need a third of a 30 by 96 foot greenhouse. That third makes the same $20,000 as the job.",
+        "Now the price. At $5 a pound, those 5 extra pounds bring in $25 per square foot. Take off the $3, and I keep $22. To make $20,000, I need a third of a 30 by 96 foot greenhouse.",
+        "At $5 a pound, that's a third of a 30 by 96 foot greenhouse to replace the job."
       ]
     },
     {
-      "id": "math",
-      "name": "4 · Math",
-      "picked": 10,
+      "id": "bridge",
+      "name": "Bridge",
+      "picked": null,
       "versions": [
-        "Here's a way to think about it. One 30 by 96 greenhouse, from 1.6 to 6 pounds per square foot, at $4.50 a pound. About $50,000 more profit.",
-        "One greenhouse. Most growers get 1.6 pounds per square foot. Get to 6, sell at $4.50, and that's about $50,000 more a year.",
-        "Picture one 30 by 96 tomato house. From 1.6 to 6 pounds per square foot at $4.50 a pound: about $50,000 more profit. More than many off-farm jobs pay.",
-        "Say your off-farm job pays $30,000 a year. One 30 by 96 tomato greenhouse, pushed for yield, can replace that.",
-        "Your job pays $30,000? One 30 by 96 greenhouse of tomatoes, grown for top yield, can probably replace it.",
-        "If you need $30,000 a year, you don't need more land. You need one 30 by 96 tomato greenhouse, focused on yield.",
-        "Say your off-farm job pays $30,000 a year. One 30 by 96 tomato greenhouse, run for high yields, can bring in that much.",
-        "So what would it take for you? Say your off-farm job pays $30,000 a year. One 30 by 96 tomato greenhouse, run for high yields, can bring in that much.",
-        "So what would it take for you? Say your job pays $30,000. One 30 by 96 tomato greenhouse, going from 1.6 to 6 pounds per square foot at $4.50 a pound, adds about $50,000 of profit.",
-        "So here's how I think about it. Say your off-farm job pays $30,000 a year. One 30 by 96 tomato greenhouse, run for high yields, can bring in that much.",
-        "Here's how I think about it. Say your off-farm job pays $30,000 a year. One 30 by 96 tomato greenhouse, run for high yields, can bring in that much."
+        "Obviously, your farm will be different. If you sell at $6 a pound, you need less space. If your season is short, you need more. And you need customers for 5,000 extra pounds of tomatoes. If you can't sell them, the plan changes.",
+        "Obviously, change one number and the answer moves. Sell at $6 a pound, and you need less space. Have a short season, and you need more. And if your customers can't buy 5,000 extra pounds, that changes the plan too.",
+        "Obviously, it depends on your price, your season, and if your customers can buy 5,000 more pounds."
       ]
     },
     {
       "id": "cta",
       "name": "CTA",
-      "picked": 5,
+      "picked": null,
       "versions": [
-        "Want to see what the numbers look like on your farm? Comment PROFIT. I'll send you a few questions in your DMs.",
-        "Curious what this looks like for your farm? Comment PROFIT and I'll DM you a few quick questions.",
-        "Comment PROFIT. I'll send you a few questions to sharpen your own numbers.",
-        "Want to see what that looks like on your farm? Comment PROFIT. I'll send you a few questions in your DMs.",
-        "Want to see what that looks like on your farm? Comment PROFIT. I'll DM you a few questions.",
-        "Want me to look at what that could be on your farm? Comment PROFIT. I'll DM you a few questions."
+        "For me, it's a third of a greenhouse for $20,000 of profit. Want to see how much income your own tomatoes can replace? Comment PROFIT. We'll go over a few quick questions in your DMs and get a ballpark for your farm.",
+        "So what's your number? Comment PROFIT. We'll go over your space, your price and your season in your DMs, and get a ballpark of the profit your own tomatoes could make.",
+        "Comment PROFIT to see how much income your own tomatoes can replace. It's a few quick questions in your DMs, for a ballpark on your farm."
       ]
     }
   ],
   "options": [
     {
-      "name": "1 · Question first",
+      "name": "1 · My own two jobs",
       "lines": {
-        "hook": "What would it take to quit your off-farm job? Maybe one greenhouse.",
-        "growers": "Lately, a few growers told me they work off the farm to pay the mortgage. They'd rather be farming full time.",
-        "ghost-house": "Drew, at Ghost House Farm, put his energy into his greenhouse tomatoes. In 2024, he grew two and a half times more than the year before.",
-        "quote": "Here's what that changed for his family, in his words: \"My wife was able to quit her job and join me full-time on the farm.\"",
-        "math": "So what would it take for you? Say your job pays $30,000. One 30 by 96 tomato greenhouse, going from 1.6 to 6 pounds per square foot at $4.50 a pound, adds about $50,000 of profit.",
-        "cta": "Want to see what that looks like on your farm? Comment PROFIT. I'll send you a few questions in your DMs."
+        "opening": "Growers I've talked with lately took an off-farm job to pay the mortgage. I can relate. I work full time at Orisha, on top of our farm. This year I want to finish the cold storage, automate seedling irrigation, and figure out aphids in our winter lettuce. It all goes slower than I'd like. Farming is already a lot to keep track of, before you add a second job.",
+        "job-income": "So say I want to quit that job, but I need the $20,000 it pays. I'd look for that $20,000 in farm profit. And I'd start with my greenhouse tomatoes, because I only have to improve one system, on a few beds. Not the whole farm.",
+        "yield-gap": "Here's why. Most growers I see get 1 to 2 pounds per square foot. The best grower we work with gets 9. I believe we can go from 1 to 6 in one year. The extra cost to do that is $3 per square foot.",
+        "greenhouse-space": "So if I sell my tomatoes at $5 a pound, I need a third of a 30 by 96 foot greenhouse. That third makes the same $20,000 as the job.",
+        "bridge": "Obviously, your farm will be different. If you sell at $6 a pound, you need less space. If your season is short, you need more. And you need customers for 5,000 extra pounds of tomatoes. If you can't sell them, the plan changes.",
+        "cta": "For me, it's a third of a greenhouse for $20,000 of profit. Want to see how much income your own tomatoes can replace? Comment PROFIT. We'll go over a few quick questions in your DMs and get a ballpark for your farm."
+      },
+      "bets": {
+        "content": "Story from my own two jobs beats a straight numbers breakdown: % watched above median.",
+        "cta": "Approved lesson: repeating the $20,000 profit result right before PROFIT makes the ask feel earned: more completers per comment."
       }
     },
     {
-      "name": "2 · Quote first",
+      "name": "2 · Answer first, then the math",
       "lines": {
-        "hook": "\"My wife was able to quit her job and join me full-time on the farm.\" That's Drew, from Ghost House Farm.",
-        "growers": "I hear the opposite a lot. Growers working off the farm to pay the mortgage, wishing they could farm full time.",
-        "ghost-house": "Drew put his energy into one thing: his greenhouse tomatoes. In 2024, he grew two and a half times more than the year before.",
-        "math": "Here's what one 30 by 96 greenhouse can do. Most growers get 1.6 pounds per square foot. Get to 6, sell at $4.50, and that's about $50,000 more profit. More than most off-farm jobs pay.",
-        "cta": "Curious what your greenhouse could do? Comment PROFIT and I'll DM you a few quick questions."
+        "opening": "A third of a greenhouse. That's the space I'd need to replace a $20,000 off-farm job with tomatoes. I ran the numbers because growers I've talked with lately took a job like that to pay the mortgage. I work full time off our farm too, so I know how fast the farm work piles up.",
+        "job-income": "Here's how I got there. The job pays $20,000, so I need $20,000 more in farm profit. Not sales, profit. I'd get it from greenhouse tomatoes, because a few beds can make a big difference. I don't have to fix the whole farm.",
+        "yield-gap": "Next, the yield. Most growers I see get 1 to 2 pounds per square foot. The best grower we work with gets 9. I'd aim for the middle. I believe we can go from 1 to 6 in one year, and it costs $3 more per square foot.",
+        "greenhouse-space": "Now the price. At $5 a pound, those 5 extra pounds bring in $25 per square foot. Take off the $3, and I keep $22. To make $20,000, I need a third of a 30 by 96 foot greenhouse.",
+        "bridge": "Obviously, change one number and the answer moves. Sell at $6 a pound, and you need less space. Have a short season, and you need more. And if your customers can't buy 5,000 extra pounds, that changes the plan too.",
+        "cta": "So what's your number? Comment PROFIT. We'll go over your space, your price and your season in your DMs, and get a ballpark of the profit your own tomatoes could make."
+      },
+      "bets": {
+        "content": "Giving the answer first, then a numbers breakdown, keeps growers watching to check the math: % watched above median.",
+        "cta": "Offering \"your number\" beats offering \"a few questions\": more completers per PROFIT comment."
       }
     },
     {
-      "name": "3 · Numbers first",
+      "name": "3 · Short and simple",
       "lines": {
-        "hook": "Your off-farm job pays $30,000 a year. How many greenhouses would it take to replace it?",
-        "growers": "A few growers asked me this lately. They work off the farm for the mortgage, and they'd rather be farming.",
-        "ghost-house": "Most growers get 1.6 pounds of tomatoes per square foot. Drew, at Ghost House Farm, got to 4.8.",
-        "quote": "In his words: \"My wife was able to quit her job and join me full-time on the farm.\"",
-        "math": "At 6 pounds and $4.50 a pound, one 30 by 96 greenhouse adds about $50,000 of profit. For many growers, one house is enough.",
-        "cta": "Want to run the numbers for your farm? Comment PROFIT. I'll send you a few questions in your DMs."
+        "opening": "Working off the farm to pay the mortgage? A lot of growers I've talked with lately are. I work two jobs too, and the farm always waits.",
+        "job-income": "Say I need $20,000 to quit. I'd get it from a few beds of greenhouse tomatoes, not the whole farm.",
+        "yield-gap": "Most growers I see get 1 to 2 pounds per square foot. I believe we can go from 1 to 6 in one year, for $3 more per square foot.",
+        "greenhouse-space": "At $5 a pound, that's a third of a 30 by 96 foot greenhouse to replace the job.",
+        "bridge": "Obviously, it depends on your price, your season, and if your customers can buy 5,000 more pounds.",
+        "cta": "Comment PROFIT to see how much income your own tomatoes can replace. It's a few quick questions in your DMs, for a ballpark on your farm."
+      },
+      "bets": {
+        "content": "The same idea cut to its shortest version, under a minute, beats the longer scripts: higher average % watched.",
+        "cta": "Starting with \"Comment PROFIT\" beats starting with a question: the ask is clear right away, so more completers per comment."
       }
     }
   ],
@@ -952,7 +1003,7 @@
     {
       "name": "Opening",
       "why_now": "Growers I've talked with lately took off-farm jobs to pay the mortgage.",
-      "why_it_matters": "I can relate. I work full time at Orisha. I love it things don't go as fast as I'd like on the farm.\n- Building the cold storage\n- Optimizing our tomato yields up\n- Develop a new turbo intensive lettuce production model\n- Design an IPM solution for aphids in winter lettuce\n- Design and build a system to automate seedling irrigation, \n- Review soil tests and plan the fertility plan\n- Building procedure to support the team\nPrioritizing is already hard. Time is already short. Stress is already high. Tracking everything I need to know is hard... all that before adding that extra job.",
+      "why_it_matters": "I can relate. Working full time on Orisha. Things don't go as fast as I'd like on the farm.\n- Building the cold storage\n- Optimizing our tomato yields up\n- Develop a new turbo intensive lettuce production model\n- Design an IPM solution for aphids in winter lettuce\n- Design and build a system to automate seedling irrigation, \n- Review soil tests and plan the fertility plan\n- Building procedure to support the team\nPrioritizing is already hard. Time is already short. Stress is already high. Tracking everything I need to know is hard... all that before adding that extra job.",
       "who": "Growers already growing greenhouse tomatoes, with an off-farm job."
     },
     {
@@ -965,34 +1016,34 @@
     },
     {
       "name": "Yield gap",
-      "point": "First, I'd calculate getting the more tomato",
+      "point": "Ok so looking at my experience with growers,",
       "bullets": [
-        "Average between 1 and 2 lb/ft²",
+        "most growers grow for 1 to 2 lb/ft²",
         "The best grower we work with do 9 lb/ft²",
-        "From what I've seen working with growers, I believe we can go from 1 to 6 in one year"
+        "I believe we can go from 1 to 6 lb/ft² in one year",
+        "Doing that cost $3/ft²"
       ]
     },
     {
       "name": "Greenhouse space",
-      "point": "Going from 1 to 6 lb/ft² at $5/lb, about a third of a greenhouse can replace a $20K job.",
-      "bullets": [
-        "About 1,000 ft² of a 30 × 96 greenhouse.",
-        "About $5K extra costs to grow more, so $25K more sales to keep $20K."
-      ]
+      "point": "If I get $5/lb for my tomatoes, I need a third of a 30 x 96 greenhouse to replace my $20k income with farm profit",
+      "bullets": []
     },
     {
       "name": "Bridge",
-      "point": "Your price and your yield today move that number.",
+      "point": "Obviously, it depends on your price, your season, and if your customers can buy the extra tomatoes.",
       "bullets": [
-        "Sell at $6/lb instead of $5: about 830 ft².",
-        "Already at 3 lb/ft² instead of 1: about 1,670 ft², because there's less room to gain."
+        "Sell at $6/lb instead of $5, you need less space.",
+        "If your season is short, you need more space.",
+        "Customers: if you can't sell the extra 5,000 pounds to sell. That also changes the plan."
       ]
     },
     {
       "name": "CTA",
-      "point": "You'd like to help to figure out how much income you can replace with your tomatoes. Comment PROFIT. You'll get a few questions in your DMs, and we'll work it out with you.",
+      "point": "Want to see how much income your own tomatoes can replace? Comment PROFIT. We'll go over a few quick questions in your DMs and get a ballpark for your farm.",
       "bullets": []
     }
   ],
-  "core": "The greenhouse space it takes to replace your off-farm income."
+  "core": "The greenhouse space it takes to replace your off-farm income.",
+  "scripts_from": "[{\"name\":\"Opening\",\"why_now\":\"Growers I've talked with lately took off-farm jobs to pay the mortgage.\",\"why_it_matters\":\"I can relate. Working full time on Orisha. Things don't go as fast as I'd like on the farm.\\n- Building the cold storage\\n- Optimizing our tomato yields up\\n- Develop a new turbo intensive lettuce production model\\n- Design an IPM solution for aphids in winter lettuce\\n- Design and build a system to automate seedling irrigation, \\n- Review soil tests and plan the fertility plan\\n- Building procedure to support the team\\nPrioritizing is already hard. Time is already short. Stress is already high. Tracking everything I need to know is hard... all that before adding that extra job.\",\"who\":\"Growers already growing greenhouse tomatoes, with an off-farm job.\"},{\"name\":\"Job income\",\"point\":\"Say I want to quit that job but need the $20K off-farm income. Here's what I'd do :\",\"bullets\":[\"I'd look at at what I need to replace that income with farm profit\",\"Increasing greenhouse tomatoes yields is probably the way I'll get that extra profit since I can get a lot improving only ONE system. Focusing only on A FEW beds rather than the whole farm.\"]},{\"name\":\"Yield gap\",\"point\":\"Ok so looking at my experience with growers,\",\"bullets\":[\"most growers grow for 1 to 2 lb/ft²\",\"The best grower we work with do 9 lb/ft²\",\"I believe we can go from 1 to 6 lb/ft² in one year\",\"Doing that cost $3/ft²\"]},{\"name\":\"Greenhouse space\",\"point\":\"If I get $5/lb for my tomatoes, I need a third of a 30 x 96 greenhouse to replace my $20k income with farm profit\",\"bullets\":[]},{\"name\":\"Bridge\",\"point\":\"Obviously, it depends on your price, your season, and if your customers can buy the extra tomatoes.\",\"bullets\":[\"Sell at $6/lb instead of $5, you need less space.\",\"If your season is short, you need more space.\",\"Customers: if you can't sell the extra 5,000 pounds to sell. That also changes the plan.\"]},{\"name\":\"CTA\",\"point\":\"Want to see how much income your own tomatoes can replace? Comment PROFIT. We'll go over a few quick questions in your DMs and get a ballpark for your farm.\",\"bullets\":[]}]"
 }

@@ -411,7 +411,8 @@
         "subject": "Re: Partnership help request",
         "date": "2026-12-16"
       }
-    ]
+    ],
+    "topic": "Lighting"
   },
   {
     "id": "q15",
@@ -425,7 +426,8 @@
         "subject": "Re: Partnership help request",
         "date": "2026-12-16"
       }
-    ]
+    ],
+    "topic": "Compost"
   },
   {
     "id": "q16",
@@ -439,7 +441,8 @@
         "subject": "Re: Partnership help request",
         "date": "2026-12-16"
       }
-    ]
+    ],
+    "topic": "Course"
   },
   {
     "id": "q17",
@@ -460,7 +463,8 @@
         "subject": "Re: Partnership help request",
         "date": "2026-12-15"
       }
-    ]
+    ],
+    "topic": "Ventilation"
   },
   {
     "id": "q18",
@@ -474,7 +478,8 @@
         "subject": "Re: 🍅 Time to work on Tomatoes",
         "date": "2026-12-16"
       }
-    ]
+    ],
+    "topic": "Planting"
   },
   {
     "id": "q19",
@@ -488,7 +493,8 @@
         "subject": "Re: 🍅 Time to work on Tomatoes",
         "date": "2026-12-16"
       }
-    ]
+    ],
+    "topic": "Planting"
   },
   {
     "id": "q20",
@@ -502,7 +508,8 @@
         "subject": "Re: 🍅 Time to work on Tomatoes",
         "date": "2026-12-16"
       }
-    ]
+    ],
+    "topic": "Trellising"
   },
   {
     "id": "q21",
@@ -516,7 +523,8 @@
         "subject": "Re: Partnership help request",
         "date": "2026-12-16"
       }
-    ]
+    ],
+    "topic": "Heating"
   },
   {
     "id": "q22",
@@ -530,7 +538,8 @@
         "subject": "Re: Partnership help request",
         "date": "2026-12-16"
       }
-    ]
+    ],
+    "topic": "Heating"
   },
   {
     "id": "q23",
@@ -544,6 +553,7 @@
         "subject": "Re: Fertigation",
         "date": "2026-12-14"
       }
-    ]
+    ],
+    "topic": "Irrigation"
   }
 ]

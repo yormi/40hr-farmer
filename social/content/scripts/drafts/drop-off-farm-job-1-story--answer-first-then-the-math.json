@@ -878,13 +878,16 @@
     {
       "id": "opening",
       "name": "Opening",
-      "picked": 4,
+      "picked": 7,
       "versions": [
         "A third of a greenhouse. That's the space I'd need to replace a $20,000 off-farm job with tomatoes. I ran the numbers because growers I've talked with lately took a job like that to pay the mortgage. I work full time off our farm too, so I know how fast the farm work piles up.",
         "A third of a greenhouse. That's the tomato space needed to replace a $20,000 off-farm job. I ran the numbers because growers I've talked with lately told me they work a job they hate to pay the mortgage.",
         "A third of a 30x96 greenhouse. That's the tomato space needed to replace a $20,000 off-farm job. I ran the numbers because growers I've talked with lately told me they work a job they hate to pay the mortgage.",
         "A third of a 30x96 greenhouse. That's the tomato space needed to replace a $20,000 off-farm job. I ran the numbers because growers I've talked with lately told me they work a job they hate to pay their mortgage.",
-        "A third of a 30x96 greenhouse. That's the tomato space needed to replace a $20,000 off-farm job. I ran the numbers because many growers told me lately they work a job they hate to pay their mortgage."
+        "A third of a 30x96 greenhouse. That's the tomato space needed to replace a $20,000 off-farm job. I ran the numbers because many growers told me lately they work a job they hate to pay their mortgage.",
+        "A third of a 30x96 greenhouse. You already have that much in tomato production ? That's what you need to replace a $20,000 off-farm income. I ran the numbers because many growers told me lately they work a job they hate to pay their mortgage.",
+        "Growing more in a third of a 30x96 you already have could replace a $20,000 off-farm income. I ran the numbers because many growers told me lately they work a job they hate to pay their mortgage.",
+        "Growing more tomatoes in a third of a 30x96 greenhouse you already have could replace a $20,000 off-farm income. I ran the numbers because many growers told me lately they work a job they hate to pay their mortgage."
       ]
     },
     {
@@ -905,38 +908,42 @@
     {
       "id": "yield-gap",
       "name": "Yield gap",
-      "picked": 4,
+      "picked": 5,
       "versions": [
         "Next, the yield. Most growers I see get 1 to 2 pounds per square foot. The best grower we work with gets 9. I'd aim for the middle. I believe we can go from 1 to 6 in one year, and it costs $3 more per square foot.",
         "Next, the yield. Based on what I see, most growers get 1 to 2 pounds per square foot while the best gets 9. I'd aim for the middle. We can probably go from 1 to 6 in one year. I'd plan for 3 dollars more per square foot for propane and labor.",
         "Based on what I see, most growers get 1 to 2 pounds per square foot while the best gets 9. I'd aim for the middle. We can probably go from 1 to 6 in one year. I'd plan for 3 dollars more per square foot for propane and labor.",
         "Based on what I see, most growers get 1 to 2 pounds per square foot while the best gets 9. I'd aim for the middle. Aiming to go from 1 to 6 in one year. I'd plan for 3 dollars more per square foot for propane and labor.",
-        "Based on what I see, most growers get 1 to 2 pounds of tomatoes per square foot, while the best gets 9. I'd aim for the middle: going from 1 to 6 in one year. To get there, I'd plan for $3 per square foot in extra \npropane and labor."
+        "Based on what I see, most growers get 1 to 2 pounds of tomatoes per square foot, while the best gets 9. I'd aim for the middle: going from 1 to 6 in one year. To get there, I'd plan for $3 per square foot in extra \npropane and labor.",
+        "From what I see, most growers get 1 to 2 pounds of tomatoes per square foot. The best gets 9. I'd aim for the middle: from 1 to 6 in one year. To get there, I'd plan for $3 more per square foot in propane and labor."
       ]
     },
     {
       "id": "greenhouse-space",
       "name": "Greenhouse space",
-      "picked": 5,
+      "picked": 7,
       "versions": [
         "Now the price. At $5 a pound, those 5 extra pounds bring in $25 per square foot. Take off the $3, and I keep $22. To make $20,000, I need a third of a 30 by 96 foot greenhouse.",
         "Now the price. At $5 a pound, I need a third of a 30 by 96 foot greenhouse to replace my $20,000 off-farm income.",
         "At $5 a pound, I need a third of a 30 by 96 foot greenhouse to replace my $20,000 off-farm income.",
         "At $5 a pound, I only need a third of a 30 by 96 foot greenhouse to replace my $20,000 off-farm income.",
         "At $5 a pound, I only need a third of a 30 by 96 foot greenhouse to cover the extra costs AND replace my $20,000 off-farm income.",
-        "At $5 a pound, that's about $22 more profit per square foot. So I only need a third of a 30 by 96 foot greenhouse to cover the extra costs AND replace my $20,000 off-farm income."
+        "At $5 a pound, that's about $22 more profit per square foot. So I only need a third of a 30 by 96 foot greenhouse to cover the extra costs AND replace my $20,000 off-farm income.",
+        "At $5 a pound, that's about $22 more profit per square foot, after the extra costs. So a third of a 30 by 96 foot greenhouse is all I need to replace my $20,000 off-farm income.",
+        "At $5 a pound, that's about $22 more profit per square foot, after the extra costs. So growing more in a third of a 30 by 96 foot greenhouse I already have could replace my $20,000 off-farm income."
       ]
     },
     {
       "id": "bridge",
       "name": "Bridge",
-      "picked": 4,
+      "picked": 5,
       "versions": [
         "Obviously, change one number and the answer moves. Sell at $6 a pound, and you need less space. Have a short season, and you need more. And if your customers can't buy 5,000 extra pounds, that changes the plan too.",
         "Obviously, if you sell for more, you need less space.Have a short season, and you need more. And if your customers can't buy 5,000 extra pounds, that changes the plan too.",
         "Obviously, if you sell for more, you need less space. You have a shorter season, and you need more. And if your customers can't buy 5,000 extra pounds, that changes the plan too.",
         "Obviously, if you get more per pound, you need less space. If your season is shorter, you need more. And if your customers can't buy all the extra harvest, that changes the plan too.",
-        "Your numbers will be different. If you get more per pound, you need less space. If your season is shorter, you need more. And if your customers can't buy all the extra harvest, that changes things."
+        "Your numbers will be different. If you get more per pound, you need less space. If your season is shorter, you need more. And if your customers can't buy all the extra harvest, that changes things.",
+        "Your numbers will be different. Get more per pound, you need less space. Shorter season, you need more. And if your customers can't buy all the extra harvest, that changes things."
       ]
     },
     {
@@ -967,29 +974,7 @@
       }
     }
   ],
-  "proposals": [
-    {
-      "section": "yield-gap",
-      "after": "From what I see, most growers get 1 to 2 pounds of tomatoes per square foot. The best gets 9. I'd aim for the middle: from 1 to 6 in one year. To get there, I'd plan for $3 more per square foot in propane and labor.",
-      "why": "Shorter sentences, clearer contrast, stray line break gone.",
-      "kind": "sharpen",
-      "before": "Based on what I see, most growers get 1 to 2 pounds of tomatoes per square foot, while the best gets 9. I'd aim for the middle: going from 1 to 6 in one year. To get there, I'd plan for $3 per square foot in extra \npropane and labor."
-    },
-    {
-      "section": "greenhouse-space",
-      "after": "At $5 a pound, that's about $22 more profit per square foot, after the extra costs. So a third of a 30 by 96 foot greenhouse is all I need to replace my $20,000 off-farm income.",
-      "why": "Says once that $22 already covers costs.",
-      "kind": "sharpen",
-      "before": "At $5 a pound, that's about $22 more profit per square foot. So I only need a third of a 30 by 96 foot greenhouse to cover the extra costs AND replace my $20,000 off-farm income."
-    },
-    {
-      "section": "bridge",
-      "after": "Your numbers will be different. Get more per pound, you need less space. Shorter season, you need more. And if your customers can't buy all the extra harvest, that changes things.",
-      "why": "Cuts repeated ifs, quicker to say.",
-      "kind": "sharpen",
-      "before": "Your numbers will be different. If you get more per pound, you need less space. If your season is shorter, you need more. And if your customers can't buy all the extra harvest, that changes things."
-    }
-  ],
+  "proposals": [],
   "idea": "Want to drop your off-farm job\n- How much more farm profit would you need to make to do that ?\n- You make 20k$ with off-farm job ?\n- We need to replace that income with farm profit\n- BONUS: if most of your expenses goes through the farm, you skip the payroll tax and save an extra $1,500!\n- By working on greenhouse tomato yields, we can typically increase profit by $10k per bed. Sometimes on the first year.\n- That means you only need to focus on 2 beds to replace your job's income!\n- With the new 40-Hour Farmer initiative, we focus on helping small growers overcome their off-farm income to get a saner life.\n- CTA:\n    - Wanna see what kind of profit is doable for your farm ? Comment \"profit\" and we'll help you find out.",
   "fields": [
     {

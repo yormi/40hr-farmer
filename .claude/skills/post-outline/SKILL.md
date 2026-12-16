@@ -46,3 +46,4 @@ description: Turn a picked, interviewed Instagram post idea into a beat-by-beat 
 ## Files
 - `reference/numbers.md`: default numbers + proof
 - `reference/takeaway-test.md`: sharpness test + how to challenge
+- `steps/chat.md`: rules for the app's Outline chat

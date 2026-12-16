@@ -64,3 +64,6 @@ description: Interview Guillaume on one picked Instagram post idea, in order: in
 - Each correction from Guillaume → append to `~/Documents/Random_Projects/claude-skills/_system/inbox.md`: `- [skill: post-idea-interview] [scope: <task>] <lesson>. Evidence: "<his words>"`. (ChatGPT: list corrections at the end instead.)
 - [2026-12-14] [scope: Format] Assume reels footage is talking head plus greenhouse b-roll only; skip the "what can you film" question. Anchor: ""talking head plus Greenhouse b-rolls is all we have on hand for the reels""
 - [2026-12-14] [scope: Show] Frame the post as sharing what he's seen with growers, never promising. Anchor: "You're sharing what you've seen with growers, no promises."
+
+## Files
+- `steps/chat.md`, `steps/pinned-answers.md`: rules for the app's Talk page

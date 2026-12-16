@@ -1062,9 +1062,8 @@
     "Greenhouse tomatoes vs. off-farm job": "Short hook beats long (lesson: hook too long to parse): a 5-word contrast read at a glance holds above our longer 40k hooks at 3 seconds."
   },
   "hook_options": [
-    "Could your tomatoes replace your job?",
-    "Tomatoes: from 1 to 6 lb/ft²",
-    "Greenhouse tomatoes vs. off-farm job",
-    "Growing tomatoes, still working off-farm?"
-  ]
+    "Want to quit your off-farm job?",
+    "Growing tomatoes AND working a job?"
+  ],
+  "screen_hook": "Want to quit your off-farm job?"
 }

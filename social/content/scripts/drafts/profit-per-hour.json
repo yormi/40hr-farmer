@@ -59,19 +59,22 @@
       "text": "I see three gaps: why now, how many hours your past data shows, and the hours behind the typical 1.6 lb/ft² house.\n\n> A conversation with a farmer\n> End of season, yearly totals are in (Recommended)\n> A result from your own past data\nWhy now?"
     }
   ],
-  "talk_stage": "Intention",
+  "talk_stage": "Format",
   "talk_answers": {
     "Intention": {
-      "trigger": "years of seeing farmers add products for same customers",
-      "why interesting": "farmers who succeed often do less, with less stress",
-      "inspiration": "Ben Hartman's lean farm idea, which their farm was based on",
-      "farmers see": "tomatoes take many hours, but people miss what those hours earn",
-      "what decides": "how much money each hour of work earns"
+      "trigger": "Pasa report: efficiency is one path to higher income",
+      "why interesting": "\"be more efficient\" is hard to act on; seeing why helps"
     },
     "Show": {
-      "comparison": "profit per hour, tomatoes versus field crops",
-      "source": "Pasa financial benchmark study, figures not yet read",
-      "own farm": "started with only five crops"
+      "decision": "went all in on tomatoes, dropped spinach",
+      "costs removed": "seeds, propane, all inputs; labor not counted",
+      "proof": "real numbers from their own farm this year",
+      "comparison": "gross profit per hour: tomatoes $75, spinach $30",
+      "after wages": "at $25/hour: tomatoes leave $50, spinach $5, for mortgage"
+    },
+    "Format": {
+      "feeling": "has a new tool to reach his goal",
+      "format": "story: dropping spinach, with the math as turning point"
     }
   },
   "talk_transcript": [
@@ -138,6 +141,127 @@
     {
       "role": "claude",
       "text": "Tomatoes make a good example, and the hourly numbers can go in the post.\n\n> A farm's success depends a lot on how much each hour of work earns. (Recommended)\n> People see the hours tomatoes take, but not how much those hours earn.\n> Tomatoes take many hours, but each hour earns more than in field crops.\n\nWhich one is closest to your point?"
+    },
+    {
+      "role": "you",
+      "text": "open can you try again"
+    },
+    {
+      "role": "claude",
+      "text": "It opened this time. Median net income was $18,500 across 39 farms, but the summaries have nothing on hourly earnings or tomatoes. The full report needs an email signup.\n\n> A farm's success depends a lot on how much each hour of work earns. (Recommended)\n> People see the hours tomatoes take, but not how much those hours earn.\n\nWhich one is closest to your point?"
+    },
+    {
+      "role": "you",
+      "text": "I pick: People see the hours tomatoes take, but not how much those hours earn."
+    },
+    {
+      "role": "claude",
+      "text": "Good pick. Now it needs real numbers, since the Pasa summaries have none by the hour.\n\nOn your own farm, roughly how many hours did tomatoes take in a season, and how much did they bring in?"
+    },
+    {
+      "role": "you",
+      "text": "people I've talked to spend two hours for $500 square feet of tomatoes per week if we increase that to 3 hours you can go from one and a half pound per square foot to nine"
+    },
+    {
+      "role": "claude",
+      "text": "That's 50% more hours for six times the tomatoes: 750 lb to 4,500 lb on 500 ft². Over the same season, each hour brings in four times more.\n\nWhich grower have you seen get from 1.5 to 9 lb per ft², and what did they do with that extra hour?"
+    },
+    {
+      "role": "you",
+      "text": "okay so the trigger is seeing the pasta report and that before they say that the size is not important and it's one of the things that make people more profitable is how productive they are how efficient they are"
+    },
+    {
+      "role": "claude",
+      "text": "Half of that holds: Pasa found size didn't change the profit margin, but bigger farms did earn more total dollars. Efficiency is one of three paths it names to higher income.\n\nWhich grower have you seen go from 1.5 to 9 lb per ft²?"
+    },
+    {
+      "role": "you",
+      "text": "to me that's interesting because that fits what I see that doesn't matter the size of the farm it depends on how efficient people are"
+    },
+    {
+      "role": "claude",
+      "text": "That works as what you've seen with growers, with Pasa backing the margin part: a small farm can keep as much of each dollar as a big one.\n\nThe tomato side has numbers now. For the field crop side, which crop would you compare, and what does an hour on it bring in?"
+    },
+    {
+      "role": "you",
+      "text": "okay so the story is and when looking at Arms that succeed they are the most efficient one but what does efficiency look like and for us we see what's possible with tomatoes so we go all in with tomatoes and we compare it with like how much like many people see it as a lot of time consumed but we compare it with other crops and we see okay how much profit like gross profit do we make for all where we work and that's how we decided to go all in on tomatoes and dropped spinach at the farmer cuz the Tomato for an hour working on the tomatoes over we are getting twice as much as much profit so 60 bucks per hour rather than 30 bucks"
+    },
+    {
+      "role": "claude",
+      "text": "Dropping spinach over $30 versus $60 an hour is the story: a farmer can run the same math on their own crops.\n\nWhen you worked out that $60 and $30, which costs did you take off the sales first?"
+    },
+    {
+      "role": "you",
+      "text": "seeds propane for the tomatoes and all the inputs not the labor"
+    },
+    {
+      "role": "claude",
+      "text": "So the $60 and $30 are what's left to pay for your time, before any wages. Saying that in the post lets farmers run the same math.\n\nWas the $60 from your real tomato yield and hours that season, or an estimate you made before going all in?"
+    },
+    {
+      "role": "you",
+      "text": "it's what we did this year"
+    },
+    {
+      "role": "claude",
+      "text": "Real numbers from this season make it solid. Here's what the post would show:\n\n1. Many growers see tomatoes as a time eater.\n2. Your math: sales minus inputs, divided by hours.\n3. This year: tomatoes $60 an hour, spinach $30.\n4. So you dropped spinach and went all in on tomatoes.\n\nDoes that list work for you?"
+    },
+    {
+      "role": "you",
+      "text": "it's actually $75 an hour for the tomatoes"
+    },
+    {
+      "role": "claude",
+      "text": "That makes it two and a half times the spinach: $75 against $30 for the same hour of work.\n\nWith $75 in there, does the list work for you?"
+    },
+    {
+      "role": "you",
+      "text": "can you add that it means that if I have to pay someone 25 bucks an hour I only make $5 profit to pay for the rest to pay for the mortgage well that's what with spinach but with tomatoes I still have $50 I have 10 times more to pay for the mortgage so that's a huge difference"
+    },
+    {
+      "role": "claude",
+      "text": "Yes, and it's the strongest part: after a $25 wage, a spinach hour leaves $5 for the mortgage and a tomato hour leaves $50.\n\n1. Many growers see tomatoes as a time eater.\n2. This year, after inputs: tomatoes $75 an hour, spinach $30.\n3. Pay someone $25 an hour: $50 left versus $5 for the mortgage.\n4. So you dropped spinach and went all in on tomatoes.\n\nIs that the list you want?"
+    },
+    {
+      "role": "you",
+      "text": "Ask me again: Intention, why interesting."
+    },
+    {
+      "role": "claude",
+      "text": "Why does it interest you that people see the hours tomatoes take, but not what those hours earn?"
+    },
+    {
+      "role": "you",
+      "text": "often we're told that we need to be more efficient but it's hard to action that but if we see why we can do 31 profitable more efficient I think it will help a lot of people get the farm where they need it to reach their goals"
+    },
+    {
+      "role": "claude",
+      "text": "\"Be more efficient\" is hard to act on, but comparing two crops by the hour is something a farmer can do with their own numbers.\n\nDoes the four-point list work for you, ending on dropping spinach and going all in on tomatoes?"
+    },
+    {
+      "role": "you",
+      "text": "yes what next"
+    },
+    {
+      "role": "claude",
+      "text": "Next is the format, which depends on the feeling you want to leave.\n\nWhat should a farmer feel right after watching this?"
+    },
+    {
+      "role": "you",
+      "text": "I want him to feel like he has a new tool to reach his goal"
+    },
+    {
+      "role": "claude",
+      "text": "A new tool means they leave able to run the math on their own crops.\n\n> Numbers breakdown: walks through $75 vs $30, then $50 vs $5, so they can copy the math. (Recommended)\n> How-to: teaches the calculation step by step, with your crops as the example.\n> Story: follows your decision to drop spinach, with the math as the turning point.\n\nWhich one fits best?"
+    },
+    {
+      "role": "you",
+      "text": "I pick: Story: follows your decision to drop spinach, with the math as the turning point."
+    },
+    {
+      "role": "claude",
+      "text": "A story needs a moment the farmer can picture, and the math lands harder when it surprises you.\n\nWhat was happening on the farm when you ran the numbers and decided to drop spinach?"
     }
-  ]
+  ],
+  "core": "People see the hours tomatoes take, but not how much those hours earn."
 }

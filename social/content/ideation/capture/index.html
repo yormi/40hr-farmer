@@ -122,7 +122,7 @@ function endListening() { recognition = null; mic.classList.remove("on"); }
 function listen() {
   const session = recognition = new Recognition();
   const base = box.value.trim() ? box.value.trimEnd() + " " : "";
-  session.lang = navigator.language; session.interimResults = true;
+  session.lang = "en-US"; session.interimResults = true;
   session.onresult = (event) => {
     if (session !== recognition) return;
     box.value = base + [...event.results].map((result) => result[0].transcript).join("").trimStart();

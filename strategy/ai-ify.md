@@ -53,3 +53,5 @@ Captured 2026-12-11.
    - Optional: "Anything else you'd like to tell us?"
    - Anyone under 5 goes on a call list for a personal follow-up.
 5. **Draft answers to partner question emails**, gathering all the needed information first so replies are complete.
+
+

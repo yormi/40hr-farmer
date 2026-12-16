@@ -28,6 +28,7 @@ description: Write teleprompter text for an Instagram post from an approved outl
 - Load voice skill if it exists.
 - Plain text only: no headers, no stage directions; teleprompter reads it straight.
 - Each correction from Guillaume → append to `~/Documents/Random_Projects/claude-skills/_system/inbox.md`: `- [skill: post-script] [scope: <task>] <lesson>. Evidence: "<his words>"`. Weekly curator turns them into proposals → `/review-skills`.
+- [2026-12-15] [scope: check flow] Check that pronouns stay coherent through the whole post: who "I" and "you" are is clear, and any switch is deliberate. Anchor: ""can you save in the scale to check that the pronouns are coherent through the post""
 
 ## Files
 - `reference/steps.md`: writing rules for each app step (single source; the app holds none)

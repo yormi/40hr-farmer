@@ -26,3 +26,7 @@ __pycache__/
 # 318MB, over GitHub's 100MB file limit; kept locally.
 assets/clients/drew/Drew - Ghost House Farm/Ghostfarm-fullvideo.mp4
 _site/
+
+# >100MB, kept locally.
+assets/clients/ferme-decembre/ig/2025-inauguration_ferme_decembre.mp4
+assets/clients/ferme-decembre/ig/new_recording_-_09_07_2025_14_18_41 (720p).mp4

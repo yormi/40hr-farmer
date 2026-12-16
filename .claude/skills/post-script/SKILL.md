@@ -13,7 +13,7 @@ description: Write teleprompter text for an Instagram post from an approved outl
 1. List outlines in `social/content/outlines/` → ask which one, if several.
 2. Write 3 full scripts, each a different angle → `social/content/scripts/drafts/<slug>.json` (`options`).
 3. Run in the Scripting app (localhost:8790/script), 5 steps:
-   1. Pick a first draft
+   1. Pick a first draft → other good drafts: keep for later (each = own post, same topic)
    2. Edit: point at a paragraph → chat, or double-click to edit
    3. Check flow: diffs for flow, missing context, useful or interesting lines; split into posts if too complicated
    4. Sharpen: Hemingway-style diffs

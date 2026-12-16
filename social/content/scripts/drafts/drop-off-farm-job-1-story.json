@@ -893,12 +893,14 @@
     {
       "id": "yield-gap",
       "name": "Yield gap",
-      "picked": 3,
+      "picked": 5,
       "versions": [
         "Here's why. Most growers I see get 1 to 2 pounds per square foot. The best grower we work with gets 9. I believe we can go from 1 to 6 in one year. The extra cost to do that is $3 per square foot.",
         "Next, the yield. Most growers I see get 1 to 2 pounds per square foot. The best grower we work with gets 9. I'd aim for the middle. I believe we can go from 1 to 6 in one year, and it costs $3 more per square foot.",
         "Most growers I see get 1 to 2 pounds per square foot. I believe we can go from 1 to 6 in one year, for $3 more per square foot.",
-        "Most growers I see get 1 to 2 pounds per square foot. I believe we can go from 1 to 6 in one year."
+        "Most growers I see get 1 to 2 pounds per square foot. I believe we can go from 1 to 6 in one year.",
+        "Most growers I see get 1 to 2 pounds per square foot. I believe we can go from 1 to 6 in one year. The extra cost to do that is $3 per square foot.",
+        "Most growers I see get 1 to 2 pounds per square foot. I believe we can go from 1 to 6 in one year. The extra cost to do that is $3 per square foot, for propane and labor."
       ]
     },
     {

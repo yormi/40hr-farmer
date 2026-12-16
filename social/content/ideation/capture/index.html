@@ -4,7 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Idea capture</title>
-<meta name="claude:search" content="A one-screen phone app to capture post ideas by voice or typing. Tap the microphone or type, press Save, and the idea lands in an online list. Recent ideas show below with a short title once ready. Like a voice memo inbox or quick note app.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -60,19 +59,19 @@ h2{font-size:13px;font-weight:600;color:var(--muted);margin:18px 4px 0}
 {
 const box = document.getElementById("idea"), save = document.getElementById("save"), mic = document.getElementById("mic");
 const status = document.getElementById("status"), list = document.getElementById("recent"), label = document.getElementById("recentLabel");
-let db = null, sample = null, dictation = null, listening = false;
+let recognition = null;
 const say = (text) => { status.textContent = text; };
 box.addEventListener("input", () => { save.disabled = !box.value.trim(); });
 
-function show(docs) {
-  label.hidden = !docs.length;
-  list.replaceChildren(...docs.map((snap) => {
-    const idea = snap.data(), item = document.createElement("li"), title = document.createElement("b"), line = document.createElement("span");
+function show(ideas) {
+  label.hidden = !ideas.length;
+  list.replaceChildren(...ideas.map((idea) => {
+    const item = document.createElement("li"), title = document.createElement("b"), line = document.createElement("span");
     title.textContent = idea.title || idea.text;
     line.textContent = idea.title ? idea.spark : "titling…";
     const text = document.createElement("div"), remove = document.createElement("button");
     remove.className = "del"; remove.textContent = "✕"; remove.setAttribute("aria-label", "Delete idea");
-    remove.onclick = () => ask(snap.id, idea.title || idea.text);
+    remove.onclick = () => ask(idea.id, idea.title || idea.text);
     text.append(title, line);
     item.append(text, remove);
     return item;
@@ -86,51 +85,64 @@ document.getElementById("keep").onclick = () => { confirmBox.hidden = true; pend
 confirmBox.onclick = (event) => { if (event.target === confirmBox) { confirmBox.hidden = true; pending = null; } };
 document.getElementById("drop").onclick = async () => {
   const id = pending; confirmBox.hidden = true; pending = null;
-  try { await db.doc("ideas/" + id).delete(); } catch { say("Not deleted. Try again."); }
+  try { await call("ideas/" + id, { method: "DELETE" }); await load(); } catch { say("Not deleted. Try again."); }
 };
 
-async function title(id, text) {
-  if (!sample) return;
-  try {
-    const result = await sample.json(
-      "Turn this dictated post idea from a greenhouse tomato grower into JSON {\"title\": \"<6 words max, no date>\", \"spark\": \"<one line, his own words>\"}. Same language as the idea. Idea:\n" + text,
-      { modelTier: "quick" });
-    if (result?.title) await db.doc("ideas/" + id).update({ title: String(result.title), spark: String(result.spark ?? "") });
-  } catch { /* import step titles it instead */ }
+async function call(path, options) {
+  const response = await fetch(path, options);
+  if (!response.ok) throw new Error(response.status);
+  return response.json();
+}
+async function load() {
+  try { show(await call("ideas")); } catch { say("Couldn't load ideas."); }
 }
 
 save.onclick = async () => {
-  if (listening) { try { await dictation.stop(); } catch {} }
+  if (recognition) { recognition.stopped = true; recognition.abort(); endListening(); }
   const text = box.value.trim();
-  if (!text || !db) return;
-  const id = Date.now().toString(36);
+  if (!text) return;
   const now = new Date();
   const added = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
   box.value = ""; save.disabled = true; box.focus();
-  try { await db.doc("ideas/" + id).set({ text, added, createdAt: now.getTime() }); say("Saved ✓"); setTimeout(() => say(""), 1500); title(id, text); }
-  catch { box.value = text; save.disabled = false; say("Not saved. Try again."); }
+  try {
+    await call("ideas", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ text, added }) });
+    say("Saved ✓"); setTimeout(() => say(""), 1500);
+    load(); setTimeout(load, 4000); // second load shows the title
+  } catch { box.value = box.value ? text + "\n" + box.value : text; save.disabled = false; say("Not saved. Try again."); }
 };
 
+// One phrase per recognition, restarted until stopped: Android repeats words in continuous mode.
+const Recognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+mic.hidden = !Recognition;
+function endListening() { recognition = null; mic.classList.remove("on"); }
+function listen() {
+  const session = recognition = new Recognition();
+  const base = box.value.trim() ? box.value.trimEnd() + " " : "";
+  session.lang = navigator.language; session.interimResults = true;
+  session.onresult = (event) => {
+    if (session !== recognition) return;
+    box.value = base + [...event.results].map((result) => result[0].transcript).join("").trimStart();
+    save.disabled = !box.value.trim();
+  };
+  session.onerror = ({ error }) => {
+    if (error === "no-speech" || error === "aborted") return;
+    session.stopped = true;
+    say(error === "not-allowed" ? "Allow the microphone for this page, or use your keyboard's mic." : `Dictation stopped (${error}). Use your keyboard's mic.`);
+  };
+  session.onend = () => {
+    if (session !== recognition) return;
+    if (session.stopped) endListening(); else listen();
+  };
+  session.start();
+  mic.classList.add("on");
+}
 mic.onclick = () => {
-  if (listening) { dictation.stop(); return; }
-  dictation.start().catch(() => { mic.hidden = true; });
+  if (recognition) { recognition.stopped = true; recognition.stop(); }
+  else { say(""); listen(); }
 };
 
-claude.use("db").then((namespace) => {
-  db = namespace;
-  if (!db) return say("Sign in to save ideas.");
-  db.collection("ideas").orderBy("createdAt", "desc").onSnapshot((snap) => show(snap.docs), () => say("Couldn't load ideas."));
-});
-claude.use("sample").then((namespace) => { sample = namespace; });
-claude.use("dictation").then((namespace) => {
-  dictation = namespace;
-  if (!dictation) return;
-  mic.hidden = false;
-  let base = "";
-  dictation.onState(({ state }) => { listening = state === "listening"; mic.classList.toggle("on", listening); if (listening) base = box.value ? box.value.trimEnd() + " " : ""; });
-  dictation.onPartial(({ text }) => { box.value = base + text; save.disabled = !box.value.trim(); });
-  dictation.onFinal(({ text }) => { base = base + text + " "; box.value = base; save.disabled = !box.value.trim(); });
-});
+load();
+document.addEventListener("visibilitychange", () => { if (!document.hidden) load(); });
 }
 </script>
 </body>

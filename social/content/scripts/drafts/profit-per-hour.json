@@ -66,10 +66,13 @@
       "what decides": "how productive each hour of work is",
       "trigger": "years of seeing farmers add products for same customers",
       "why interesting": "farmers who succeed often do less, with less stress",
-      "inspiration": "Ben Hartman's lean farm idea, which their farm was based on"
+      "inspiration": "Ben Hartman's lean farm idea, which their farm was based on",
+      "why fewer": "focus on building effective systems and getting good"
     },
     "Show": {
-      "comparison": "profit per hour, tomatoes versus field crops"
+      "comparison": "profit per hour, tomatoes versus field crops",
+      "source": "Pasa financial benchmark study, figures not yet read",
+      "own farm": "started with only five crops"
     }
   },
   "talk_transcript": [
@@ -96,6 +99,38 @@
     {
       "role": "claude",
       "text": "Your own farm is the stronger example, because you lived it and know the numbers.\n\nWhat did you drop or refuse to grow on your farm because of that idea, and what did it change in hours or dollars?"
+    },
+    {
+      "role": "you",
+      "text": "use that report https://pasafarming.org/financial-benchmark-study/"
+    },
+    {
+      "role": "claude",
+      "text": "I can't open that page from here, web access is blocked, so I have no numbers from it yet. You can allow it or paste the key part here.\n\nWhich finding in that report made you think of this post?"
+    },
+    {
+      "role": "you",
+      "text": "allow it"
+    },
+    {
+      "role": "claude",
+      "text": "Still blocked: saying yes in this chat doesn't switch it on, and web search is refused too. Pasting the report's key findings here will work.\n\nMeanwhile, on your own farm, what did you stop growing or doing because of Hartman's idea?"
+    },
+    {
+      "role": "you",
+      "text": "we started the farm with only five crops"
+    },
+    {
+      "role": "claude",
+      "text": "Five crops from day one is a concrete story, and most farmers would find that risky.\n\nWhat did those five crops let you do that a farm growing 40 couldn't?"
+    },
+    {
+      "role": "you",
+      "text": "thought I was us to focus on building very effective production systems and get good at it"
+    },
+    {
+      "role": "claude",
+      "text": "Focus is what made you good at it. That gives us enough for the intention.\n\n> Profit depends on what each hour of work earns, more than on total sales. (Recommended)\n> Growing fewer crops gives you time to get really good at each one.\n> Two farms can sell the same amount, and only one makes money.\n\nWhich one is closest to what you want farmers to see?"
     }
   ]
 }

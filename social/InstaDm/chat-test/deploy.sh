@@ -56,6 +56,14 @@ $DOMAIN {
 	handle @inbound {
 		reverse_proxy 127.0.0.1:8791
 	}
+	redir /capture /capture/
+	# Idea capture: social/content/ideation/capture
+	handle /capture/* {
+		basicauth {
+			$EDITOR_USER $EDITOR_HASH
+		}
+		reverse_proxy 127.0.0.1:8792
+	}
 	handle {
 		basicauth {
 			$EDITOR_USER $EDITOR_HASH

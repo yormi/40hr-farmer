@@ -1,15 +1,15 @@
 ---
 name: post-pick
-description: Pick the next Instagram post idea: pull new ideas from the Idea capture artifact into bank.md, recommend 3, Guillaume picks one. Use when starting a new post or picking the next idea from the PROFIT idea bank.
+description: Pick the next Instagram post idea: pull new ideas from Idea capture into bank.md, recommend 3, Guillaume picks one. Use when starting a new post or picking the next idea from the PROFIT idea bank.
 ---
 
 ## Success
-- Online idea bank (Idea capture artifact) empty; its ideas sit in `social/content/ideation/bank.md`.
+- Online idea bank (https://172-105-6-173.ip.linodeusercontent.com/capture/) empty; its ideas sit in `social/content/ideation/bank.md`.
 - Guillaume picked 1 of 3 recommended ideas.
 
 ## Steps
-1. `db_list` artifact `fa2d3a85-34f2-4c5a-a3a1-5c7e1f6b5aa5`, collection `ideas` (fields: text, added, title?, spark?).
-2. Append each idea to `bank.md` per `reference/bank-format.md` (no title → write one) → `db_write` delete it.
+1. `curl -X POST localhost:8790/api/outline/import -H 'Content-Type: application/json' -d '{}'` → moves every idea into `bank.md`.
+2. Imported title cut mid-sentence → write one per `reference/bank-format.md`.
 3. Recommend 3 ideas from `bank.md`, ranked:
    - fits approved lessons (`social/content/analysis/lessons.json`, defaults first, skip `retired` and `deleted`; read each lesson's `context` with its text)
    - rests on his numbers, mistakes or contrarian take

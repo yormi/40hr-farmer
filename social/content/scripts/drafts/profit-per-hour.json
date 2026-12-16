@@ -51,7 +51,7 @@
   ],
   "idea": "## Profit per hour\n- added: 2026-12-11\n- spark: profit per hour, not profit per year\n- notes:\n  - use past data for this post",
   "title": "Profit per hour",
-  "step": 3,
+  "step": 2,
   "outline": "social/content/outlines/profit-per-hour.md",
   "outline_transcript": [
     {

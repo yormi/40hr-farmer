@@ -1065,5 +1065,6 @@
     "Want to quit your off-farm job?",
     "Growing tomatoes AND working a job?"
   ],
-  "screen_hook": "Want to quit your off-farm job?"
+  "screen_hook": "Want to quit your off-farm job?",
+  "finished": "2026-12-16"
 }

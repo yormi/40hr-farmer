@@ -862,6 +862,10 @@
     {
       "role": "claude",
       "text": "Added to the skill: use this outline as the model, especially \"why it matters\": your own experience, real farm projects, then the honest strain.\n\n> Approve and save (Recommended)\n> Sharper\n> More personal\n\nDoes this outline work for you?"
+    },
+    {
+      "role": "claude",
+      "text": "\"We'll go over\" sounds like it's you in the DMs, not a bot.\n\n> \"A bot will ask you a few quick questions in your DMs\" (Recommended)\n> \"You'll go over a few quick questions in your DMs\"\n> Keep \"We'll\"\n\nWhich one do you want to say?"
     }
   ],
   "title": "Drop your off-farm job · Answer first, then the math",

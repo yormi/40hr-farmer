@@ -1056,11 +1056,15 @@
   "hook_bets": {
     "Growing tomatoes, still working off-farm?": "Question naming the grower's own situation beats a statement: hold above median.",
     "Tomatoes vs. your off-farm job": "lesson #2: 5-word contrast readable at a glance beats our long hooks: hold above median.",
-    "Your tomatoes: 1 lb/ft² or 6?": "lesson #3: yield gap as the biggest text, no generic filler, makes growers compare their own number: hold above median."
+    "Your tomatoes: 1 lb/ft² or 6?": "lesson #3: yield gap as the biggest text, no generic filler, makes growers compare their own number: hold above median.",
+    "Could your tomatoes replace your job?": "Question hook beats statement: naming the grower's own situation as a question holds above median at 3 seconds.",
+    "Tomatoes: from 1 to 6 lb/ft²": "Number on screen beats no number: a yield jump growers can compare to their own holds above median at 3 seconds.",
+    "Greenhouse tomatoes vs. off-farm job": "Short hook beats long (lesson: hook too long to parse): a 5-word contrast read at a glance holds above our longer 40k hooks at 3 seconds."
   },
   "hook_options": [
-    "Growing tomatoes, still working off-farm?",
-    "Tomatoes vs. your off-farm job",
-    "Your tomatoes: 1 lb/ft² or 6?"
+    "Could your tomatoes replace your job?",
+    "Tomatoes: from 1 to 6 lb/ft²",
+    "Greenhouse tomatoes vs. off-farm job",
+    "Growing tomatoes, still working off-farm?"
   ]
 }

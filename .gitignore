@@ -1,11 +1,6 @@
 .secrets/
 .venv/
 .cache/
-assets/clients/ferme-decembre/previews/
-
-# La Gauloise hi-res shoot: kept locally, not deployed.
-# Only family-cherry-harvest.jpg (in la-gauloise/) is used on the site.
-assets/clients/la-gauloise/La Gauloise/
 
 # Personal Claude Code overrides for this project (not team-wide).
 .claude/settings.local.json
@@ -23,10 +18,7 @@ email/spear/spear-wave*-resend-sync.log.json
 
 __pycache__/
 
-# 318MB, over GitHub's 100MB file limit; kept locally.
-assets/clients/drew/Drew - Ghost House Farm/Ghostfarm-fullvideo.mp4
 _site/
 
-# >100MB, kept locally.
-assets/clients/ferme-decembre/ig/2025-inauguration_ferme_decembre.mp4
-assets/clients/ferme-decembre/ig/new_recording_-_09_07_2025_14_18_41 (720p).mp4
+# Local asset library; copy what the repo needs into its subproject.
+/assets/

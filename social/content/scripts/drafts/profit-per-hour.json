@@ -58,5 +58,35 @@
       "role": "claude",
       "text": "I see three gaps: why now, how many hours your past data shows, and the hours behind the typical 1.6 lb/ft² house.\n\n> A conversation with a farmer\n> End of season, yearly totals are in (Recommended)\n> A result from your own past data\nWhy now?"
     }
+  ],
+  "talk_stage": "Intention",
+  "talk_answers": {
+    "Intention": {
+      "farmers see": "same farm, same revenue can lose or make money",
+      "what decides": "how productive each hour of work is",
+      "trigger": "years of seeing farmers add products for same customers",
+      "why interesting": "farmers who succeed often do less, with less stress"
+    },
+    "Show": {
+      "comparison": "profit per hour, tomatoes versus field crops"
+    }
+  },
+  "talk_transcript": [
+    {
+      "role": "you",
+      "text": "okay so I want to show people that they foolish focus on high productivity activities if they won't have a profitable Farm because the same Farm with the same Revenue can lose money or can make a lot of money depending on how comfortable it is or how productive it is and I'm thinking of using how much profit per hour is made on tomatoes versus field crops"
+    },
+    {
+      "role": "claude",
+      "text": "Same revenue, very different profit: a farmer can check that against their own farm.\n\nWhat did you see, on which farm, that convinced you profit per hour makes the difference?"
+    },
+    {
+      "role": "you",
+      "text": "over the years I saw the same pattern over and over again Farmers trying to do a bit of everything trying to increase their profit by selling more stuff to the same customer but the pattern of farmers succeeding is always the farmers who are trying to be more efficient of what you're doing and that often comes through doing less and it's also easier and less stressful to do that"
+    },
+    {
+      "role": "claude",
+      "text": "\"Doing less\" is the surprising part, and it needs a real farm behind it.\n\nWhich grower comes to mind who dropped crops or activities and ended up making more, and what did they drop?"
+    }
   ]
 }

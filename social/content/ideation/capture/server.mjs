@@ -1,4 +1,4 @@
-// Idea capture: page + ideas in SQLite. Caddy handles HTTPS and the password.
+// Idea capture: page + ideas in SQLite. Caddy handles HTTPS. No login: the address holds a secret code.
 import { createServer } from "node:http";
 import { readFileSync } from "node:fs";
 import { randomUUID } from "node:crypto";
@@ -7,6 +7,8 @@ import { DatabaseSync } from "node:sqlite";
 const database = new DatabaseSync(process.env.DATABASE ?? "data/ideas.db");
 database.exec("CREATE TABLE IF NOT EXISTS ideas (id TEXT PRIMARY KEY, text TEXT NOT NULL, added TEXT NOT NULL, createdAt INTEGER NOT NULL, title TEXT, spark TEXT)");
 const page = readFileSync(new URL("index.html", import.meta.url));
+
+const BASE = new URL(process.env.CAPTURE_URL).pathname; // /capture/<code>/
 
 async function addTitle(id, text) {
   const response = await fetch("https://api.anthropic.com/v1/messages", {
@@ -27,9 +29,9 @@ async function addTitle(id, text) {
 async function handle(request, response) {
   const send = (status, body) => response.writeHead(status, { "content-type": "application/json", "cache-control": "no-store" }).end(JSON.stringify(body));
   const { pathname } = new URL(request.url, "http://localhost");
-  if (request.method === "GET" && pathname === "/capture/") return response.writeHead(200, { "content-type": "text/html; charset=utf-8", "cache-control": "no-cache" }).end(page);
-  if (request.method === "GET" && pathname === "/capture/ideas") return send(200, database.prepare("SELECT * FROM ideas ORDER BY createdAt DESC").all());
-  if (request.method === "POST" && pathname === "/capture/ideas") {
+  if (request.method === "GET" && pathname === BASE) return response.writeHead(200, { "content-type": "text/html; charset=utf-8", "cache-control": "no-cache" }).end(page);
+  if (request.method === "GET" && pathname === BASE + "ideas") return send(200, database.prepare("SELECT * FROM ideas ORDER BY createdAt DESC").all());
+  if (request.method === "POST" && pathname === BASE + "ideas") {
     // JSON only: blocks cross-site form posts.
     if (!request.headers["content-type"]?.startsWith("application/json")) return send(415, { error: "JSON only" });
     let body = "";
@@ -41,8 +43,8 @@ async function handle(request, response) {
     if (!idea.title) addTitle(id, idea.text).catch((error) => console.error("title:", error.message));
     return send(201, { id });
   }
-  if (request.method === "DELETE" && pathname.startsWith("/capture/ideas/")) {
-    database.prepare("DELETE FROM ideas WHERE id = ?").run(pathname.slice("/capture/ideas/".length));
+  if (request.method === "DELETE" && pathname.startsWith(BASE + "ideas/")) {
+    database.prepare("DELETE FROM ideas WHERE id = ?").run(pathname.slice((BASE + "ideas/").length));
     return send(200, { ok: true });
   }
   send(404, { error: "Not found" });

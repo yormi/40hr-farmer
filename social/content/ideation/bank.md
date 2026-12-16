@@ -138,3 +138,57 @@ Format: `post-outline/reference/bank-format.md`.
 - spark: Growers think quitting the off-farm job takes more land. It's under half a 30 × 96 tomato greenhouse.
 - notes:
   - $20K job, 1.6 to 6 lb/ft², $4.50/lb, about 1,250 ft².
+
+Crop capacity
+    - Light = not much of an issue
+    - 12 months at the farm in Quebec
+
+
+## Greenhouse Tomato Profit Per Square Foot
+- added: 2026-12-14
+- spark: I want to share what's the potential, like how much dollar per square foot you can make with a tomato production.
+
+
+## Tomatoes That Help Pay the Mortgage
+- added: 2026-12-14
+- spark: Show how tomatoes can help to pay the mortgage. With numbers in an example.
+
+
+## Tomatoes Fund the Next Farm Investment
+- added: 2026-12-14
+- spark: Show how tomatoes can help invest in something new on the farm. Or just add more cash in the bank to be less stressed.
+- notes:
+  - Show how tomatoes can help invest in something new on the farm. Or just add more cash in the bank. to be less stressed. To be less stressed.
+
+
+## Tomatoes: Quick Farm Cash Flow Turnaround
+- added: 2026-12-14
+- spark: Tomatoes can quickly turn around the financial situation of the farm. Use numbers on the cash flow side.
+- notes:
+  - tomatoes, how tomatoes, can quickly turn around the fi- financial situation of the farm. Use numbers, uh, eh, on the cash flow side.
+
+
+## Tomatoes: Making the Farm Profitable
+- added: 2026-12-14
+- spark: How tomatoes can make the farm profitable. How many, how much space do you need to reach profitability?
+- notes:
+  - How tomatoes? can make the farm profitable. How many how much space do you need? to reach profitability.
+
+
+## Your Current Customers Can Buy More
+- added: 2026-12-14
+- spark: how your current customer can buy more than you think.
+
+
+## Yield Increase Needed for Your Profit Goal
+- added: 2026-12-15
+- spark: what's the yield increase necessary to get a certain profit, whatever the life goal is. And try to show that yield increase and week of harvest. Or another post could be in tomato harvested per plant.
+- notes:
+  - make a post about what's the yield increase necessary. to get a certain profit. whatever the life goal is. And try to show that yield increase and week of harvest. Or another post could be in tomato harvested per plant.
+
+
+## Funding Family Vacation Through Tomato Density
+- added: 2026-12-16
+- spark: How to get the money for a family vacation. next summer. And how can fixing the density of tomato plants get that amount?
+- notes:
+  - How to get the money for a family vacation. next summer. And that's because five three thousand dollars. And how can fixing the density of tomato plants get that amount?

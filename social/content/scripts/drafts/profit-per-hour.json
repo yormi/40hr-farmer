@@ -62,12 +62,11 @@
   "talk_stage": "Intention",
   "talk_answers": {
     "Intention": {
-      "farmers see": "same farm, same revenue can lose or make money",
-      "what decides": "how productive each hour of work is",
       "trigger": "years of seeing farmers add products for same customers",
       "why interesting": "farmers who succeed often do less, with less stress",
       "inspiration": "Ben Hartman's lean farm idea, which their farm was based on",
-      "why fewer": "focus on building effective systems and getting good"
+      "farmers see": "tomatoes take many hours, but people miss what those hours earn",
+      "what decides": "how much money each hour of work earns"
     },
     "Show": {
       "comparison": "profit per hour, tomatoes versus field crops",
@@ -131,6 +130,14 @@
     {
       "role": "claude",
       "text": "Focus is what made you good at it. That gives us enough for the intention.\n\n> Profit depends on what each hour of work earns, more than on total sales. (Recommended)\n> Growing fewer crops gives you time to get really good at each one.\n> Two farms can sell the same amount, and only one makes money.\n\nWhich one is closest to what you want farmers to see?"
+    },
+    {
+      "role": "you",
+      "text": "I want to focus on the fact that the success of a farm depends a lot on how much money you can earn per hour of work so that a lot of people see tomatoes put as a huge time consumer but they don't see how much more that time earns"
+    },
+    {
+      "role": "claude",
+      "text": "Tomatoes make a good example, and the hourly numbers can go in the post.\n\n> A farm's success depends a lot on how much each hour of work earns. (Recommended)\n> People see the hours tomatoes take, but not how much those hours earn.\n> Tomatoes take many hours, but each hour earns more than in field crops.\n\nWhich one is closest to your point?"
     }
   ]
 }

@@ -4,7 +4,7 @@ description: Pick the next Instagram post idea: pull new ideas from Idea capture
 ---
 
 ## Success
-- Online idea bank (https://172-105-6-173.ip.linodeusercontent.com/capture/) empty; its ideas sit in `social/content/ideation/bank.md`.
+- Online idea bank (http://localhost:8790/capture) empty; its ideas sit in `social/content/ideation/bank.md`.
 - Guillaume picked 1 of 3 recommended ideas.
 
 ## Steps

@@ -77,6 +77,13 @@
         "contact_id": "borX15jmvfrax5Un6",
         "subject": "Re: Grow light questions",
         "date": "2026-12-09"
+      },
+      {
+        "quote": "Could put up 3?",
+        "email_id": "borf3AQhevMrAOubu",
+        "contact_id": "borupITrNdmB2ZtC4",
+        "subject": "Re: Partnership help request",
+        "date": "2026-12-16"
       }
     ],
     "topic": "Lighting"
@@ -214,6 +221,13 @@
         "contact_id": "bortrwRipzmaBcFBO",
         "subject": "Re: 🍅 Don’t fall behind",
         "date": "2026-11-24"
+      },
+      {
+        "quote": "Oops sorry last question hopefully for the day is, it doesn't look like I can go back in and edit my varieties.",
+        "email_id": "borf3AQhevMrAOubu",
+        "contact_id": "borupITrNdmB2ZtC4",
+        "subject": "Re: Partnership help request",
+        "date": "2026-12-16"
       }
     ],
     "topic": "Course"
@@ -323,6 +337,13 @@
         "contact_id": "d8132471-0c45-49d3-b3db-d9ca2f9009e4",
         "subject": "Re: Partnership variety selection question.",
         "date": "2026-11-12"
+      },
+      {
+        "quote": "I wanted to be able to access which varieties you had recommended again, but when I try to edit it just asks me to write to you.",
+        "email_id": "borf3AQhevMrAOubu",
+        "contact_id": "borupITrNdmB2ZtC4",
+        "subject": "Re: Partnership help request",
+        "date": "2026-12-16"
       }
     ],
     "topic": "Varieties"
@@ -345,6 +366,13 @@
         "contact_id": "borJ4Am8oE2lzj3hf",
         "subject": "Re: Partnership help request",
         "date": "2026-12-03"
+      },
+      {
+        "quote": "Do you want us to instead one heater onto each end of the tunnel?",
+        "email_id": "borWTD0zd09wGgwAE",
+        "contact_id": "bornfmHo1SCzs740E",
+        "subject": "Re: Partnership help request",
+        "date": "2026-12-16"
       }
     ],
     "topic": "Heating"
@@ -370,5 +398,152 @@
       }
     ],
     "topic": "Ventilation"
+  },
+  {
+    "id": "q14",
+    "question": "How should I hang my grow lights?",
+    "added": "2026-12-16",
+    "mentions": [
+      {
+        "quote": "Yes- and zip tied or whats your recommendation of hanging them?",
+        "email_id": "borf3AQhevMrAOubu",
+        "contact_id": "borupITrNdmB2ZtC4",
+        "subject": "Re: Partnership help request",
+        "date": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "q15",
+    "question": "What should I look for in a compost?",
+    "added": "2026-12-16",
+    "mentions": [
+      {
+        "quote": "Any specifics for compost that are important?",
+        "email_id": "borf3AQhevMrAOubu",
+        "contact_id": "borupITrNdmB2ZtC4",
+        "subject": "Re: Partnership help request",
+        "date": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "q16",
+    "question": "Are the app's numbers for just one greenhouse?",
+    "added": "2026-12-16",
+    "mentions": [
+      {
+        "quote": "Can you check on your end in my app thats it's just one greenhouse?",
+        "email_id": "borf3AQhevMrAOubu",
+        "contact_id": "borupITrNdmB2ZtC4",
+        "subject": "Re: Partnership help request",
+        "date": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "q17",
+    "question": "How many HAF fans do I need, and are mine enough?",
+    "added": "2026-12-16",
+    "mentions": [
+      {
+        "quote": "Can you explain why so much more airflow is required, and can we use our current setup, considering we have the ridge vent and roll up sides?",
+        "email_id": "borAwBpUrwWFqHtxE",
+        "contact_id": "bor1CqTh86JEVChUg",
+        "subject": "Re: 🍅 Time to work on Tomatoes",
+        "date": "2026-12-16"
+      },
+      {
+        "quote": "Should I only put in 4 fans per tunnel as suggested?",
+        "email_id": "borgc7tmEVfSTk3NE",
+        "contact_id": "09351bf9-3089-4e23-b54e-6d4aac0ee301",
+        "subject": "Re: Partnership help request",
+        "date": "2026-12-15"
+      }
+    ]
+  },
+  {
+    "id": "q18",
+    "question": "Where can I plant my extra grafted plants?",
+    "added": "2026-12-16",
+    "mentions": [
+      {
+        "quote": "Please let me know your thoughts or if you have any suggestions.",
+        "email_id": "bor1y04I3CrpNXg5V",
+        "contact_id": "09351bf9-3089-4e23-b54e-6d4aac0ee301",
+        "subject": "Re: 🍅 Time to work on Tomatoes",
+        "date": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "q19",
+    "question": "How many beds can I fit in my tunnel?",
+    "added": "2026-12-16",
+    "mentions": [
+      {
+        "quote": "What are your thoughts on this layout?",
+        "email_id": "bor1y04I3CrpNXg5V",
+        "contact_id": "09351bf9-3089-4e23-b54e-6d4aac0ee301",
+        "subject": "Re: 🍅 Time to work on Tomatoes",
+        "date": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "q20",
+    "question": "How should I space and install my trellis wires?",
+    "added": "2026-12-16",
+    "mentions": [
+      {
+        "quote": "What's the recommended layout and spacing for the wire?",
+        "email_id": "bor1y04I3CrpNXg5V",
+        "contact_id": "09351bf9-3089-4e23-b54e-6d4aac0ee301",
+        "subject": "Re: 🍅 Time to work on Tomatoes",
+        "date": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "q21",
+    "question": "Can I use a different heater model than the one recommended?",
+    "added": "2026-12-16",
+    "mentions": [
+      {
+        "quote": "Can we use PTP250 instead of of PDP250?",
+        "email_id": "borWTD0zd09wGgwAE",
+        "contact_id": "bornfmHo1SCzs740E",
+        "subject": "Re: Partnership help request",
+        "date": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "q22",
+    "question": "Do I need two heaters or one larger unit?",
+    "added": "2026-12-16",
+    "mentions": [
+      {
+        "quote": "Are you sure we need two heaters instead of one larger unit?",
+        "email_id": "borWTD0zd09wGgwAE",
+        "contact_id": "bornfmHo1SCzs740E",
+        "subject": "Re: Partnership help request",
+        "date": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "q23",
+    "question": "Can I fertigate at every irrigation cycle with Orisha?",
+    "added": "2026-12-16",
+    "mentions": [
+      {
+        "quote": "Could I do the following example with Orisha?",
+        "email_id": "borx3dXCjX6X8pW3f",
+        "contact_id": "b3e7925d-978a-4702-84f6-16589b812dbc",
+        "subject": "Re: Fertigation",
+        "date": "2026-12-14"
+      }
+    ]
   }
 ]

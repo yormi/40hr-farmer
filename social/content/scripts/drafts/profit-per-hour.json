@@ -1,6 +1,6 @@
 {
   "stage": "script",
-  "step": 2,
+  "step": 3,
   "outline_transcript": [
     {
       "role": "claude",
@@ -578,5 +578,57 @@
   "bets": {
     "content": "Myth vs truth beats story: a true or false question answered by the numbers keeps average % watched above median.",
     "cta": "lesson #0: Restating our real $50 an hour right before the ask makes PROFIT feel earned: more comments per completer."
-  }
+  },
+  "proposals": [
+    {
+      "section": "opening",
+      "after": "Many growers tell me tomatoes take too much of their time. True or false? On our farm, it's false. Every hour we put on tomatoes leaves us 10 times more than spinach to pay the mortgage.",
+      "why": "Fixes grammar, names tomatoes, keeps claim to our farm",
+      "kind": "check",
+      "before": "Many growers tell me tomatoes take too much of their time. True or false? I believe it's false. Every hours get us 10 times more than spinach to pay the mortgage."
+    },
+    {
+      "section": "too-much",
+      "after": "We're trying to reach $700k in sales with a crew of 3. We can't grow everything, so we have to decide what to say no to. That's why I calculated what one hour of work brings in for each crop.",
+      "why": "\"It\" was unclear; now leads into the math",
+      "kind": "check",
+      "before": "I calculated it for our farm. We're trying to reach $700k with a crew of 3. That means we have to decide what to say \"No\"  to."
+    },
+    {
+      "section": "hourly-math",
+      "after": "This year, one tomato bed took us 120 hours and brought in $13,000. It also cost us $4,000 in inputs, mostly propane.\n\nThat leaves $9,000. Divide it by 120 hours, and every hour we put on tomatoes brings in $75.\n\nField spinach? $30 an hour.",
+      "why": "Shows missing step, past tense consistent, speakable",
+      "kind": "check",
+      "before": "One tomato bed took us 120 hours and got us $13,000 this year. But it also costs us $4,000 in inputs. Mostly propane.\n\nPutting it all together, that means every hour we put on tomatoes gets us $75.\n\nIn comparison, field spinach $30/hr."
+    },
+    {
+      "section": "after-wages",
+      "after": "Now, say I pay someone $25 an hour. If they spend that hour on spinach, I'm left with $5. If they spend it on tomatoes, I'm left with $50. That's 10 times more to pay the mortgage.",
+      "why": "Parallel comparison, easier to follow by ear",
+      "kind": "check",
+      "before": "So, say I pay someone $25 an hour to work on spinach. I'm left with $5.  That same hour on tomatoes makes $50. 10 times more to pay the mortgage."
+    },
+    {
+      "section": "dropped-spinach",
+      "after": "So when we needed to free up some time, spinach was the first crop we dropped.",
+      "why": "\"No need to say\" and \"bandwidth\" unclear to growers",
+      "kind": "check",
+      "before": "No need to say spinach got off the crop plan when we needed to free some bandwith."
+    },
+    {
+      "section": "bridge",
+      "after": "Your numbers will be different from ours, and I know how daunting it is to run them. So we built a tool that does it with you. It's only for tomatoes, but it shows you how profitable yours are and how you compare to the best growers.",
+      "why": "Less prescriptive, clearer link from our farm to yours",
+      "kind": "check",
+      "before": "I'd recommend everyone to run the numbers on their farm but I know how daunting it is. While it's only for tomatoes, we built a tool to help you get a clearer picture of your profitability and compare it to the best farmers."
+    },
+    {
+      "section": "cta",
+      "after": "If you want to see yours, comment PROFIT. I'll ask you a few quick questions in the DMs, and you'll get the math done for you.",
+      "why": "Links to bridge, keeps I and you clear",
+      "kind": "check",
+      "before": "If you're interested, comment PROFIT. You'll answer a few quick questions in the DMs and get the math done for you."
+    }
+  ],
+  "reviewed": "check"
 }

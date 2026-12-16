@@ -1,62 +1,229 @@
 {
-  "stage": "outline",
-  "sections": [],
+  "stage": "script",
+  "sections": [
+    {
+      "id": "opening",
+      "name": "Opening",
+      "picked": null,
+      "versions": [
+        "We dropped spinach to grow more tomatoes, the crop that takes the most hours.\n\nI was reading the Pasa report, and it says being more efficient is one path to a higher income. We hear that a lot, but it's hard to act on. I can relate. We were growing a bit of everything, overwhelmed, doing it all halfway instead of doing it well.",
+        "One hour in our spinach earns $30. One hour in our tomatoes earns $75.\n\nThe Pasa report says being more efficient is one path to a higher income. That's hard to act on when you're growing a bit of everything, with no time to do it all well. We were there, overwhelmed and doing everything halfway. These two numbers helped us choose.",
+        "Tomatoes take too much time. That's what we thought, until we looked at what that time earns.\n\nI was reading the Pasa report, and being more efficient is one path to a higher income. But when you're growing a bit of everything, with no time to do it all well, where do you even start? We were overwhelmed too, doing everything halfway."
+      ]
+    },
+    {
+      "id": "too-much",
+      "name": "Too much",
+      "picked": null,
+      "versions": [
+        "We couldn't get everything done, so we looked at what we could cut.\n\nSpinach was eating our weeks. 22 hours for one bed. 2 hours to get from seed to transplant, then 20 hours of weeding, harvesting and conditioning.\n\nBut tomatoes looked even worse. 120 hours for one bed, over 11 months.",
+        "We couldn't get everything done, so we looked at what we could cut. We started with the hours.\n\nOne bed of spinach: 22 hours. 2 to get the plants started and transplanted, 20 to weed, harvest and condition.\n\nOne bed of tomatoes: 120 hours, over 11 months.\n\nOn hours alone, tomatoes look like the one to cut.",
+        "We couldn't get everything done, so something had to go.\n\nTomatoes looked like the obvious one. 120 hours for a single bed, over 11 months.\n\nSpinach was only 22 hours a bed. 2 hours from starting the plants to transplant, and 20 hours of weeding, harvesting and conditioning. It still felt like way too much for what it was."
+      ]
+    },
+    {
+      "id": "hourly-math",
+      "name": "Hourly math",
+      "picked": null,
+      "versions": [
+        "So before cutting anything, we looked at what each hour earns. Take your sales, subtract your inputs, so seeds, propane, everything but labor. Then divide by your hours.\n\nA bed of spinach left us $660 after inputs. Over 22 hours, that's $30 an hour.\n\nA bed of tomatoes this year made $13,000 in sales, minus $4,000 in inputs. That's $9,000 over 120 hours. $75 an hour.",
+        "Then we looked at what each hour earns. Sales minus inputs, divided by hours. Inputs are the seeds, the propane for the tomatoes, everything but labor.\n\nSpinach: $660 a bed after inputs. Divide by 22 hours. $30 an hour.\n\nTomatoes, this year: $13,000 in sales, minus $4,000 in inputs. $9,000 a bed. Divide by 120 hours. $75 an hour.",
+        "Hours only tell you what a crop takes. We wanted to see what it gives back. So we took sales minus inputs, so seeds, propane, everything but labor, and divided by the hours.\n\nThe 120 hour crop: $13,000 in sales this year, minus $4,000 in inputs. $9,000 a bed. That's $75 an hour.\n\nThe 22 hour crop: $660 a bed after inputs. That's $30 an hour."
+      ]
+    },
+    {
+      "id": "after-wages",
+      "name": "After wages",
+      "picked": null,
+      "versions": [
+        "Now say I pay someone $25 an hour to do that work. What's left to pay the mortgage?\n\nOn spinach, $5 an hour. On tomatoes, $50. That's 10 times more.",
+        "Now take out wages. Say I pay someone $25 an hour. What's left to pay the mortgage?\n\nSpinach: $5.\nTomatoes: $50.\n\n10 times more, for the same hour of work.",
+        "And it gets clearer once you pay someone. At $25 an hour, what's left to pay the mortgage?\n\n$5 for every hour in the spinach. $50 for every hour in the tomatoes.\n\nThe crop that looked like the problem was leaving us 10 times more."
+      ]
+    },
+    {
+      "id": "dropped-spinach",
+      "name": "Dropped spinach",
+      "picked": null,
+      "versions": [
+        "So we let the spinach go and gave its greenhouse space to more tomatoes, since we had a market for them.\n\nThe harvest time we saved went into selling more. The farm got simpler, with one less crop to train people on. And if we need more help in the tomatoes, now we know we can afford it.",
+        "So we dropped spinach. Its greenhouse space went to more tomatoes, since we had a market for them.\n\nThree things changed. The harvest time we saved went into selling more. We had one less crop to train people on. And if the tomatoes need more help, we know we can afford it.",
+        "So spinach is the one we dropped. We had a market for more tomatoes, so they got its greenhouse space.\n\nWe put the harvest time we saved into selling more. There's one less crop to train people on, so the farm is simpler. And hiring help for the tomatoes isn't a scary question anymore. We know we can afford it."
+      ]
+    },
+    {
+      "id": "bridge",
+      "name": "Bridge",
+      "picked": null,
+      "versions": [
+        "This math is easier for me. I went through it with 30 growers over the last month. It's harder to know what's possible with your own tomatoes, because your space, your price and your season all change the answer.\n\nSo we built a tool to help you see it with your numbers.",
+        "Those are our numbers. Yours will be different, because your space, your price and your season change the answer.\n\nI went through these calculations with 30 growers over the last month, so they come easily to me. It's not as easy to know what's possible with your own tomatoes. So we built a tool that works it out with your numbers.",
+        "I find this math easy now, because I went through it with 30 growers over the last month. Knowing what's possible with your own tomatoes is harder. Your space, your price and your season change the answer.\n\nSo we built a tool to help you see what your tomatoes could give back, with your numbers."
+      ]
+    },
+    {
+      "id": "cta",
+      "name": "CTA",
+      "picked": null,
+      "versions": [
+        "If you'd like to be guided through the profit you make now, and what's possible with the same greenhouse space, comment PROFIT. You'll answer a few quick questions in the DMs, we'll do the math for you, and you'll get a ballpark of the profit your greenhouse tomatoes can give you.",
+        "Want to see your number? Comment PROFIT. We'll guide you through the profit you make now and what's possible with the same greenhouse space. A few quick questions in the DMs, the math done for you, and you get a ballpark of the profit your greenhouse tomatoes can give you.",
+        "We found $50 an hour after wages in our tomatoes. If you'd like to be guided through the profit you make, and what's possible with the same greenhouse space, comment PROFIT. Answer a few quick questions in the DMs, get the math done for you, and get a ballpark of the profit your greenhouse tomatoes can give you."
+      ]
+    }
+  ],
   "fields": [
     {
       "name": "Opening",
-      "why_now": "",
-      "why_it_matters": "",
-      "who": ""
+      "why_now": "I was reading the Pasa report: being more efficient is one path to a higher income.",
+      "why_it_matters": "We're often told to be more efficient, but it's hard to act on. I can relate: we were overwhelmed, doing everything halfway instead of doing it well.",
+      "who": "Growing a bit of everything, with no time to do it all well"
     },
     {
-      "name": "Beat 1",
-      "point": "A good yearly number can hide a bad hourly one: long weeks make a big total look fine",
-      "proof": "",
-      "bullets": []
+      "name": "Too much",
+      "point": "We couldn't get everything done, so we looked at what we could cut.",
+      "bullets": [
+        "Spinach was taking way too much time: 22 hours for one bed",
+        "2 hours from starting the plants to transplant, 20 hours of weeding, harvesting and conditioning",
+        "Tomatoes look like a huge time consumer too: 120 hours for one bed over 11 months"
+      ]
     },
     {
-      "name": "Beat 2",
-      "point": "Our own past numbers: Orisha farm, ~7.3 lb/ft², $90k on 7 beds at $3.50/lb; hours per bed per week [confirm from past data] → profit per hour",
-      "proof": "",
-      "bullets": []
+      "name": "Hourly math",
+      "point": "So we looked at what each hour of work earns: sales minus inputs, divided by hours.",
+      "bullets": [
+        "Inputs: seeds, propane for the tomatoes, everything but labor",
+        "Spinach: $660 a bed after inputs, divided by 22 hours = $30 an hour",
+        "Tomatoes, this year: $13,000 in sales minus $4,000 in inputs = $9,000 a bed, divided by 120 hours = $75 an hour"
+      ]
     },
     {
-      "name": "Beat 3",
-      "point": "Same math on a typical 1.6 lb/ft² house: similar hours, far less per hour",
-      "proof": "",
-      "bullets": []
+      "name": "After wages",
+      "point": "Say I pay someone $25 an hour: what's left to pay the mortgage?",
+      "bullets": [
+        "Spinach: $5",
+        "Tomatoes: $50, 10 times more"
+      ]
     },
     {
-      "name": "Beat 4",
-      "point": "Yield per ft² is what lifts the hourly number, not more hours",
-      "proof": "",
-      "bullets": []
-    },
-    {
-      "name": "Beat 5",
-      "point": "Do the math on your own house: yearly profit ÷ hours you really put in",
-      "proof": "",
-      "bullets": []
+      "name": "Dropped spinach",
+      "point": "We dropped spinach and gave its greenhouse space to more tomatoes, since we had a market for them.",
+      "bullets": [
+        "The harvest time we saved went into selling more",
+        "The farm is simpler: one less crop to train people on",
+        "If we need more help for the tomatoes, now we know we can afford it"
+      ]
     },
     {
       "name": "Bridge",
-      "point": "",
-      "proof": "",
-      "bullets": []
+      "point": "It's easier for me to do all those calculations: I went through them with 30 growers over the last month. It's not as easy to know what's possible with your own tomatoes.",
+      "bullets": [
+        "Your space, your price and your season change the answer",
+        "So we built a tool to help you see what's possible with your numbers"
+      ]
     },
     {
       "name": "CTA",
-      "point": "Comment PROFIT and I'll DM you a few quick questions to show you what's possible with your greenhouse tomatoes."
+      "point": "If you'd like to be guided in the calculation of the type of profit you make and what is possible with the same greenhouse space, comment PROFIT. You'll answer a few quick questions in the DMs, get the math done for you, and get a ballpark of the profit your greenhouse tomatoes can give you.",
+      "bullets": []
     }
   ],
   "idea": "## Profit per hour\n- added: 2026-12-11\n- spark: profit per hour, not profit per year\n- notes:\n  - use past data for this post",
   "title": "Profit per hour",
-  "step": 2,
+  "step": 1,
   "outline": "social/content/outlines/profit-per-hour.md",
   "outline_transcript": [
     {
       "role": "claude",
       "text": "I see three gaps: why now, how many hours your past data shows, and the hours behind the typical 1.6 lb/ft² house.\n\n> A conversation with a farmer\n> End of season, yearly totals are in (Recommended)\n> A result from your own past data\nWhy now?"
+    },
+    {
+      "role": "you",
+      "text": "here's what we discussed in the previous chats use that to feel as much of the outline as possible:"
+    },
+    {
+      "role": "claude",
+      "text": "Your spinach story is strong, but \"way too much harvest time\" needs a number farmers can compare with their own week.\n\nHow many hours a week did harvesting spinach take?"
+    },
+    {
+      "role": "you",
+      "text": "we calculated that for a bed waiting harvesting and conditioning was taking 20 hours"
+    },
+    {
+      "role": "claude",
+      "text": "At $30 an hour, that's $600 per bed after inputs. I read \"waiting\" as weeding.\n\n> For the whole crop, seeding to last harvest (Recommended)\n> Per harvest\n> Per week\n\nIs that 20 hours per bed for the whole crop?"
+    },
+    {
+      "role": "you",
+      "text": "add 2hours for starting the plant till transplant"
+    },
+    {
+      "role": "claude",
+      "text": "If the $30 was worked out on 20 hours, 22 hours brings it down to $27, leaving $2 after wages instead of $5.\n\n> $30 already counts all 22 hours\n> $30 was on 20 hours, so use $27\n\nWhich one is right?"
+    },
+    {
+      "role": "you",
+      "text": "I pick: $30 already counts all 22 hours"
+    },
+    {
+      "role": "claude",
+      "text": "Farmers see tomatoes as the time eater, so your tomato hours belong right beside spinach's 22.\n\nHow many hours did one bed of tomatoes take this year, from starting the plants to the last harvest?"
+    },
+    {
+      "role": "you",
+      "text": "it's about 3 hours per week"
+    },
+    {
+      "role": "claude",
+      "text": "That makes the contrast visible: tomatoes take hours every week, all season. The number of weeks gives the total per bed, to put beside spinach's 22 hours and $660.\n\nHow many weeks did you work on that tomato bed this year, from transplant to last harvest?"
+    },
+    {
+      "role": "you",
+      "text": "11 months and we made from $13,000 per bed"
+    },
+    {
+      "role": "claude",
+      "text": "3 hours x 48 weeks = 144 hours. If $13,000 is sales, $75 an hour means $2,200 of inputs per bed.\n\n> Yes, $13,000 is sales and inputs are near $2,200\n> $13,000 is already after inputs, so it's $90 an hour\n> Inputs were a different amount\n\nWhich one is right?"
+    },
+    {
+      "role": "you",
+      "text": "13,000 in sale and above $4,000 in inputs"
+    },
+    {
+      "role": "claude",
+      "text": "$13,000 minus $4,000 is $9,000. Over 144 hours, that's $62 an hour, not $75: $37 left after wages, 7 times spinach.\n\n> Use $62 an hour (Recommended)\n> Keep $75, the hours were closer to 120\n\nWhich one matches your records?"
+    },
+    {
+      "role": "you",
+      "text": "I pick: Keep $75, the hours were closer to 120"
+    },
+    {
+      "role": "claude",
+      "text": "$9,000 over 120 hours gives a clean $75, and farmers can copy that math with their own crops.\n\n> Approve it (Recommended)\n> Make it sharper\n> Make it more personal\n\nWhat do you want to do with this outline?"
+    },
+    {
+      "role": "you",
+      "text": "can we make the bridge about that's easier for me to all those calculation because I've been working at so many problems since so many things but it's not as easy for other Growers to know what's possible to do with their tomatoes so that would be the bridge that saying after that so you should like help to do that we build this wall to help you fit what's possible with your numbers something like that"
+    },
+    {
+      "role": "claude",
+      "text": "That's an honest bridge: the math is easy for you because you've done it so often, not because they're missing something. One number would show that experience.\n\nHow many growers have you worked through their tomato numbers with?"
+    },
+    {
+      "role": "you",
+      "text": "30 over the last month"
+    },
+    {
+      "role": "claude",
+      "text": "30 growers in one month shows where the ease comes from, without bragging.\n\n> Approve it (Recommended)\n> Make it sharper\n> Make it more personal\n\nWhat do you want to do with this outline?"
+    },
+    {
+      "role": "you",
+      "text": "[about CTA] can you update it considering the bridge"
+    },
+    {
+      "role": "claude",
+      "text": "The bridge introduces the tool, so the CTA can just say how to use it and that it's a bot.\n\nDoes this CTA sound like you?"
     }
   ],
   "talk_stage": "Format",
@@ -301,7 +468,66 @@
     {
       "role": "claude",
       "text": "True, and it fits your five-crop start: fewer crops to learn, so you and your help get good at each one. I'd keep it to a quick mention beside \"the farm is simpler\", so the ending stays on affording help for tomatoes."
+    },
+    {
+      "role": "you",
+      "text": "can you give me a hand off doc of everything we said"
+    },
+    {
+      "role": "claude",
+      "text": "**Handoff: Profit per hour**\n\n**Intention:** People see the hours tomatoes take, but not how much those hours earn.\n\n**Why it matters:** \"Be more efficient\" is hard to act on. Comparing crops by the hour makes it doable.\n\n**Format:** Story. The farmer leaves feeling he has a new tool to reach his goal.\n\n**Story**\n1. You were overwhelmed, doing everything halfway, so you looked at what to cut. Spinach harvest took too long.\n2. The math: sales minus inputs (seeds, propane, etc.), divided by hours. Labor isn't counted.\n3. This year: tomatoes $75 an hour, spinach $30.\n4. After a $25 wage: $50 left for the mortgage versus $5.\n5. You dropped spinach and gave its space to tomatoes.\n6. Ending: you can now afford help for tomatoes.\n\n**Quick extras**\n- No Jang seeder to buy\n- Nursery space freed for year-round lettuce\n- Harvest time saved, more sales capacity\n- One less crop to train on\n\n**Background**\n- Trigger: the Pasa report. Profit margin didn't follow farm size, though bigger farms earned more total dollars. Efficiency is one path to higher income.\n- Ben Hartman's lean farm idea shaped your farm, which started with five crops.\n- Growers you've talked to: going from 2 to 3 hours a week on 500 ft² can take tomatoes from 1.5 to 9 lb/ft².\n\n**Keep in mind**\n- Share it as what you saw on your farm, no promises.\n- Footage: talking head plus greenhouse b-roll."
     }
   ],
-  "core": "People see the hours tomatoes take, but not how much those hours earn."
+  "core": "People see the hours tomatoes take, but not how much those hours earn.",
+  "options": [
+    {
+      "name": "1 · The story of the crop we dropped",
+      "lines": {
+        "opening": "We dropped spinach to grow more tomatoes, the crop that takes the most hours.\n\nI was reading the Pasa report, and it says being more efficient is one path to a higher income. We hear that a lot, but it's hard to act on. I can relate. We were growing a bit of everything, overwhelmed, doing it all halfway instead of doing it well.",
+        "too-much": "We couldn't get everything done, so we looked at what we could cut.\n\nSpinach was eating our weeks. 22 hours for one bed. 2 hours to get from seed to transplant, then 20 hours of weeding, harvesting and conditioning.\n\nBut tomatoes looked even worse. 120 hours for one bed, over 11 months.",
+        "hourly-math": "So before cutting anything, we looked at what each hour earns. Take your sales, subtract your inputs, so seeds, propane, everything but labor. Then divide by your hours.\n\nA bed of spinach left us $660 after inputs. Over 22 hours, that's $30 an hour.\n\nA bed of tomatoes this year made $13,000 in sales, minus $4,000 in inputs. That's $9,000 over 120 hours. $75 an hour.",
+        "after-wages": "Now say I pay someone $25 an hour to do that work. What's left to pay the mortgage?\n\nOn spinach, $5 an hour. On tomatoes, $50. That's 10 times more.",
+        "dropped-spinach": "So we let the spinach go and gave its greenhouse space to more tomatoes, since we had a market for them.\n\nThe harvest time we saved went into selling more. The farm got simpler, with one less crop to train people on. And if we need more help in the tomatoes, now we know we can afford it.",
+        "bridge": "This math is easier for me. I went through it with 30 growers over the last month. It's harder to know what's possible with your own tomatoes, because your space, your price and your season all change the answer.\n\nSo we built a tool to help you see it with your numbers.",
+        "cta": "If you'd like to be guided through the profit you make now, and what's possible with the same greenhouse space, comment PROFIT. You'll answer a few quick questions in the DMs, we'll do the math for you, and you'll get a ballpark of the profit your greenhouse tomatoes can give you."
+      },
+      "bets": {
+        "content": "Story beats numbers breakdown: following one real decision on our farm keeps average % watched above median.",
+        "cta": "\"A few quick questions\" offer beats \"your number\": low effort brings more PROFIT comments per completer."
+      }
+    },
+    {
+      "name": "2 · Spinach vs tomatoes, by the numbers",
+      "lines": {
+        "opening": "One hour in our spinach earns $30. One hour in our tomatoes earns $75.\n\nThe Pasa report says being more efficient is one path to a higher income. That's hard to act on when you're growing a bit of everything, with no time to do it all well. We were there, overwhelmed and doing everything halfway. These two numbers helped us choose.",
+        "too-much": "We couldn't get everything done, so we looked at what we could cut. We started with the hours.\n\nOne bed of spinach: 22 hours. 2 to get the plants started and transplanted, 20 to weed, harvest and condition.\n\nOne bed of tomatoes: 120 hours, over 11 months.\n\nOn hours alone, tomatoes look like the one to cut.",
+        "hourly-math": "Then we looked at what each hour earns. Sales minus inputs, divided by hours. Inputs are the seeds, the propane for the tomatoes, everything but labor.\n\nSpinach: $660 a bed after inputs. Divide by 22 hours. $30 an hour.\n\nTomatoes, this year: $13,000 in sales, minus $4,000 in inputs. $9,000 a bed. Divide by 120 hours. $75 an hour.",
+        "after-wages": "Now take out wages. Say I pay someone $25 an hour. What's left to pay the mortgage?\n\nSpinach: $5.\nTomatoes: $50.\n\n10 times more, for the same hour of work.",
+        "dropped-spinach": "So we dropped spinach. Its greenhouse space went to more tomatoes, since we had a market for them.\n\nThree things changed. The harvest time we saved went into selling more. We had one less crop to train people on. And if the tomatoes need more help, we know we can afford it.",
+        "bridge": "Those are our numbers. Yours will be different, because your space, your price and your season change the answer.\n\nI went through these calculations with 30 growers over the last month, so they come easily to me. It's not as easy to know what's possible with your own tomatoes. So we built a tool that works it out with your numbers.",
+        "cta": "Want to see your number? Comment PROFIT. We'll guide you through the profit you make now and what's possible with the same greenhouse space. A few quick questions in the DMs, the math done for you, and you get a ballpark of the profit your greenhouse tomatoes can give you."
+      },
+      "bets": {
+        "content": "Numbers breakdown beats story: a side by side of two crops keeps average % watched above median.",
+        "cta": "\"Your number\" offer beats \"a few questions\": after seeing our numbers, more completers comment PROFIT to see theirs."
+      }
+    },
+    {
+      "name": "3 · Myth: tomatoes take too much time",
+      "lines": {
+        "opening": "Tomatoes take too much time. That's what we thought, until we looked at what that time earns.\n\nI was reading the Pasa report, and being more efficient is one path to a higher income. But when you're growing a bit of everything, with no time to do it all well, where do you even start? We were overwhelmed too, doing everything halfway.",
+        "too-much": "We couldn't get everything done, so something had to go.\n\nTomatoes looked like the obvious one. 120 hours for a single bed, over 11 months.\n\nSpinach was only 22 hours a bed. 2 hours from starting the plants to transplant, and 20 hours of weeding, harvesting and conditioning. It still felt like way too much for what it was.",
+        "hourly-math": "Hours only tell you what a crop takes. We wanted to see what it gives back. So we took sales minus inputs, so seeds, propane, everything but labor, and divided by the hours.\n\nThe 120 hour crop: $13,000 in sales this year, minus $4,000 in inputs. $9,000 a bed. That's $75 an hour.\n\nThe 22 hour crop: $660 a bed after inputs. That's $30 an hour.",
+        "after-wages": "And it gets clearer once you pay someone. At $25 an hour, what's left to pay the mortgage?\n\n$5 for every hour in the spinach. $50 for every hour in the tomatoes.\n\nThe crop that looked like the problem was leaving us 10 times more.",
+        "dropped-spinach": "So spinach is the one we dropped. We had a market for more tomatoes, so they got its greenhouse space.\n\nWe put the harvest time we saved into selling more. There's one less crop to train people on, so the farm is simpler. And hiring help for the tomatoes isn't a scary question anymore. We know we can afford it.",
+        "bridge": "I find this math easy now, because I went through it with 30 growers over the last month. Knowing what's possible with your own tomatoes is harder. Your space, your price and your season change the answer.\n\nSo we built a tool to help you see what your tomatoes could give back, with your numbers.",
+        "cta": "We found $50 an hour after wages in our tomatoes. If you'd like to be guided through the profit you make, and what's possible with the same greenhouse space, comment PROFIT. Answer a few quick questions in the DMs, get the math done for you, and get a ballpark of the profit your greenhouse tomatoes can give you."
+      },
+      "bets": {
+        "content": "Myth vs truth beats story: flipping \"tomatoes take too much time\" keeps average % watched above median.",
+        "cta": "lesson #0: Restating our real $50 an hour right before the ask makes PROFIT feel earned: more comments per completer."
+      }
+    }
+  ],
+  "scripts_from": "[{\"name\":\"Opening\",\"why_now\":\"I was reading the Pasa report: being more efficient is one path to a higher income.\",\"why_it_matters\":\"We're often told to be more efficient, but it's hard to act on. I can relate: we were overwhelmed, doing everything halfway instead of doing it well.\",\"who\":\"Growing a bit of everything, with no time to do it all well\"},{\"name\":\"Too much\",\"point\":\"We couldn't get everything done, so we looked at what we could cut.\",\"bullets\":[\"Spinach was taking way too much time: 22 hours for one bed\",\"2 hours from starting the plants to transplant, 20 hours of weeding, harvesting and conditioning\",\"Tomatoes look like a huge time consumer too: 120 hours for one bed over 11 months\"]},{\"name\":\"Hourly math\",\"point\":\"So we looked at what each hour of work earns: sales minus inputs, divided by hours.\",\"bullets\":[\"Inputs: seeds, propane for the tomatoes, everything but labor\",\"Spinach: $660 a bed after inputs, divided by 22 hours = $30 an hour\",\"Tomatoes, this year: $13,000 in sales minus $4,000 in inputs = $9,000 a bed, divided by 120 hours = $75 an hour\"]},{\"name\":\"After wages\",\"point\":\"Say I pay someone $25 an hour: what's left to pay the mortgage?\",\"bullets\":[\"Spinach: $5\",\"Tomatoes: $50, 10 times more\"]},{\"name\":\"Dropped spinach\",\"point\":\"We dropped spinach and gave its greenhouse space to more tomatoes, since we had a market for them.\",\"bullets\":[\"The harvest time we saved went into selling more\",\"The farm is simpler: one less crop to train people on\",\"If we need more help for the tomatoes, now we know we can afford it\"]},{\"name\":\"Bridge\",\"point\":\"It's easier for me to do all those calculations: I went through them with 30 growers over the last month. It's not as easy to know what's possible with your own tomatoes.\",\"bullets\":[\"Your space, your price and your season change the answer\",\"So we built a tool to help you see what's possible with your numbers\"]},{\"name\":\"CTA\",\"point\":\"If you'd like to be guided in the calculation of the type of profit you make and what is possible with the same greenhouse space, comment PROFIT. You'll answer a few quick questions in the DMs, get the math done for you, and get a ballpark of the profit your greenhouse tomatoes can give you.\",\"bullets\":[]}]"
 }

@@ -105,12 +105,6 @@ Format: `post-outline/reference/bank-format.md`.
     - logistical simplicity
 
 
-## Profit per hour
-- added: 2026-12-11
-- spark: profit per hour, not profit per year
-- notes:
-  - use past data for this post
-
 
 ## Work less with tomatoes
 - added: 2026-12-07

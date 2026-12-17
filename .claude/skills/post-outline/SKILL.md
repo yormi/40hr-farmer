@@ -26,7 +26,7 @@ description: Turn a picked, interviewed Instagram post idea into a beat-by-beat 
 - **Beats**, in order; each: idea (one sentence) + optional bullets adding meat (number, story, example)
   1. Opening: is this for me? → why now, why it matters, who it is for (which tomato growers: problem or situation only, e.g. "with an off-farm job"); as few words as possible
   2. Content: one beat per Show item, order set by the format
-  3. Bridge: their own case changes the answer (price, greenhouse, yield) → PROFIT gets their numbers; promise only what the DM does (`40hr-brand/reference/profit-dm.md`)
+  3. Bridge: why it's hard to repeat what the post showed on their farm: we have more experience, more data seen; no list of differences, no new figures, no question. PROFIT and the offer to help them do it → CTA only; promise only what the DM does (`40hr-brand/reference/profit-dm.md`)
   4. CTA: comment PROFIT; wording in `social/content/instagram-post-process.html` (CTA section)
 - **Lessons:** 1–2 approved, non-default lessons applied, as `#<index> (<beat>)`; defaults followed without listing
 - Done when the script needs no new fact or number.

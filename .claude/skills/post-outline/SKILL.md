@@ -14,13 +14,23 @@ description: Turn a picked, interviewed Instagram post idea into a beat-by-beat 
    - why it matters: not clear from intention or chat → ask what it costs the farmer today
    - who it is for: always market gardeners growing greenhouse tomatoes → never repeat that; ask which ones: their problem or situation (e.g. "with an off-farm job")
    - bridge: from the Show reference numbers; ask only if none vary by farm
-3. Run checks:
+3. Enough content to see a line → distill:
+   - narrative line, one sentence: before → turning point → after
+   - propose it as the context line → he approves or edits
+   - cut every beat or bullet the line doesn't need
+   - cut content that stands alone → one other post each:
+     - one line per post: its own narrative line
+     - he approves → new `bank.md` section (`post-pick/reference/bank-format.md`), spark = its line, notes = its content
+   - simplify the rest → shortest beats that still carry the line
+4. Run checks:
    - generic advice → push toward his numbers, mistakes, contrarian take
    - two messages → split or cut one
-4. Get approval, or "sharper" / "more personal" → revise.
-5. Save outline file → remove the idea's section from `bank.md`.
+5. Get approval, or "sharper" / "more personal" → revise.
+   - new content mid-revision → distill again
+6. Save outline file → remove the idea's section from `bank.md`.
 
 ## Outline shape
+- **Line:** one sentence, before → turning point → after; every beat serves it
 - **Intention:** ≤15 words, from `post-idea-interview`
 - **Format:** from `post-idea-interview`
 - **Beats**, in order; each: idea (one sentence) + optional bullets adding meat (number, story, example)

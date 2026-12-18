@@ -627,7 +627,8 @@
   "chosen": 0,
   "bets": {
     "content": "lesson #8: tie the vacation payoff to the CTA goal; more completers stay to the end, % watched above median.",
-    "cta": "lesson #0: the $1K to $15K spacing result makes PROFIT feel earned; completers per PROFIT above median."
+    "cta": "lesson #0: the $1K to $15K spacing result makes PROFIT feel earned; completers per PROFIT above median.",
+    "hook": "lesson #1: how-to the grower can do in the first second → hold above median."
   },
   "proposals": [],
   "hook_bets": {
@@ -639,5 +640,7 @@
     "The $1,000 tomato spacing mistake",
     "$1,000 lost to wide spacing",
     "Count your leaders per ft²"
-  ]
+  ],
+  "screen_hook": "Sure of your spacing ? Small changes can get you a lot",
+  "finished": "2026-12-18"
 }

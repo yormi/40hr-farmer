@@ -1,6 +1,6 @@
 {
   "stage": "script",
-  "step": 3,
+  "step": 4,
   "talk_stage": "Line",
   "talk_transcript": [
     {
@@ -487,20 +487,21 @@
     {
       "id": "looking-back",
       "name": "Looking back",
-      "picked": 5,
+      "picked": 6,
       "versions": [
         "Out of the 60 farms we followed, 1 in 3 had their tomatoes spaced too far apart. The sweet spot is 0.25 leaders per square foot. Go tighter and you lose airflow and get more disease.",
         "Out of the 60 farms we followed, 1 in 3 had their tomatoes spaced too far apart. The sweet spot is 0.25 leaders per square foot. Go tighter and you lose airflow and get more disease.",
         "Out of the 60 farms we followed, 1 in 3 had their tomatoes spaced too far apart. The sweet spot is 0.25 leaders per square foot. Go tighter and you lose airflow and get more disease.",
         "Out of the 60 farms we followed The sweet spot is 0.25 leaders per square foot. Go tighter and you lose airflow and get more disease.",
         "Ideal spacing is 0.25 leaders per square foot. Tighter and you lose airflow and get more disease.",
-        "Ideal spacing is 0.25 leaders per square foot. Tighter and you lose airflow and get more disease. What surprised me is that only 0.01 leaders per square foot below costs us $1,000 in tomato sales in a 30x100 greenhouse."
+        "Ideal spacing is 0.25 leaders per square foot. Tighter and you lose airflow and get more disease. What surprised me is that only 0.01 leaders per square foot below costs us $1,000 in tomato sales in a 30x100 greenhouse.",
+        "Ideal spacing is 0.25 leaders per square foot. Tighter and you lose airflow and get more disease. What surprised me is that just 0.01 leaders per square foot below that costs you $1,000 in tomato sales in a 30x100 greenhouse."
       ]
     },
     {
       "id": "small-change",
       "name": "Small change",
-      "picked": 7,
+      "picked": 8,
       "versions": [
         "For those 20 farms, just fixing the spacing means $1K to $15K more harvest in a 30 by 100 greenhouse. Five more leaders per bed is $1,000 more tomatoes. Small change, big impact, instead of more work for little gain. That might even pay for a family vacation.",
         "So many farmers I talk to push harder every year and it's never enough. For those 20 farms, the fix is just spacing: $1K to $15K more harvest in a 30 by 100 greenhouse. Five more leaders per bed is $1,000 more tomatoes. That's your vacation.",
@@ -509,7 +510,8 @@
         "Surprisingly, only 0.01 leaders per square foot too low costs you $1,000 in  tomato sales in a 30x100 greenhouse.\nFor the 20 farms we identified, fixing the spacing means $1K to $15K more harvest in a 30 by 100 greenhouse. Small change, big impact, instead of more work for little gain. That might even pay for a family vacation.",
         "Surprisingly, only 0.01 leaders per square foot too low costs you $1,000 in  tomato sales in a 30x100 greenhouse.\nFor the 20 farms with low density, fixing the spacing means $500 to $45K more. Small change, big impact, instead of more work for little gain. That might even be enough to hire a manager to lower the pressure on your shoulders.",
         "For the 20 farms with low density, fixing the spacing means $500 to $45K more. Small change, big impact, instead of more work for little gain. That might even be enough to hire a manager to lower the pressure on your shoulders.",
-        "For the 20 farms with low density, fixing the spacing means $500 to $45K in extra sales with little more costs. Small change, big impact, instead of more work for little gain. That might even be enough to hire a manager to lower the pressure on your shoulders."
+        "For the 20 farms with low density, fixing the spacing means $500 to $45K in extra sales with little more costs. Small change, big impact, instead of more work for little gain. That might even be enough to hire a manager to lower the pressure on your shoulders.",
+        "For the 20 farms with low density, fixing the spacing means $500 to $45K in extra sales for little extra cost. Small change, big impact, instead of more work for little gain. That might even be enough to hire a manager and take some pressure off your shoulders."
       ]
     },
     {
@@ -624,19 +626,33 @@
   },
   "proposals": [
     {
+      "section": "opening",
+      "after": "1 in 3 had their tomatoes spaced too far apart.\nLots of farmers tell me it feels like no matter how hard they work, it's never enough. So when we looked back at tomato spacing on the 60 farms we followed, I was excited. Here was a way to make the farm pay more with little effort.",
+      "why": "Fix grammar, split long sentence",
+      "kind": "sharpen",
+      "before": "1 in 3 had their tomatoes spaced too far apart.\nI often hear farmers that feels like no matter how hard they work, it's never enough. So when we looked back at the tomato spacing of the 60 farms we followed, I was excited to find a way to get the farm to pay more, with minimal effort."
+    },
+    {
       "section": "looking-back",
-      "after": "Ideal spacing is 0.25 leaders per square foot. Tighter and you lose airflow and get more disease. What surprised me is that just 0.01 leaders per square foot below that costs you $1,000 in tomato sales in a 30x100 greenhouse.",
-      "why": "\"us\" becomes \"you\"; say what it's below",
-      "kind": "check",
-      "before": "Ideal spacing is 0.25 leaders per square foot. Tighter and you lose airflow and get more disease. What surprised me is that only 0.01 leaders per square foot below costs us $1,000 in tomato sales in a 30x100 greenhouse."
+      "after": "Ideal spacing is 0.25 leaders per square foot. Any tighter and you lose airflow and get more disease. What surprised me: just 0.01 below that costs you $1,000 in tomato sales in a 30x100 greenhouse.",
+      "why": "Cut repeated unit, tighter",
+      "kind": "sharpen",
+      "before": "Ideal spacing is 0.25 leaders per square foot. Tighter and you lose airflow and get more disease. What surprised me is that just 0.01 leaders per square foot below that costs you $1,000 in tomato sales in a 30x100 greenhouse."
     },
     {
       "section": "small-change",
-      "after": "For the 20 farms with low density, fixing the spacing means $500 to $45K in extra sales for little extra cost. Small change, big impact, instead of more work for little gain. That might even be enough to hire a manager and take some pressure off your shoulders.",
-      "why": "Fix grammar in the cost and manager lines",
-      "kind": "check",
-      "before": "For the 20 farms with low density, fixing the spacing means $500 to $45K in extra sales with little more costs. Small change, big impact, instead of more work for little gain. That might even be enough to hire a manager to lower the pressure on your shoulders."
+      "after": "For the 20 farms with low density, fixing spacing means $500 to $45K more in sales, for little extra cost. Small change, big impact, instead of more work for little gain. That might even pay for a manager to take some pressure off your shoulders.",
+      "why": "Plainer words, fewer fillers",
+      "kind": "sharpen",
+      "before": "For the 20 farms with low density, fixing the spacing means $500 to $45K in extra sales for little extra cost. Small change, big impact, instead of more work for little gain. That might even be enough to hire a manager and take some pressure off your shoulders."
+    },
+    {
+      "section": "cta",
+      "after": "If you'd like to see how your greenhouse tomatoes can pay for your goals, comment PROFIT and we'll go over it in your DMs.",
+      "why": "Cut filler \"right\"",
+      "kind": "sharpen",
+      "before": "If you'd like to see how your greenhouse tomatoes can pay for your goals, comment PROFIT and we'll go over it right in your DMs."
     }
   ],
-  "reviewed": "check"
+  "reviewed": "sharpen"
 }

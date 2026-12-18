@@ -6,12 +6,12 @@
       "caption": "Prune them, keep them, too many, too few,\n\nIts tough to know",
       "views": 5713,
       "profit": 1,
-      "hold": null,
-      "avg_watch_ms": null,
+      "hold": 0.586,
+      "avg_watch_ms": 14066.0,
       "thumbnail": "/api/analysis/thumb/DgyEgZgSomc.jpg",
-      "watched": null,
+      "watched": 0.4137058823529412,
       "per_profit": 5713,
-      "per_profit_watched": null
+      "per_profit_watched": 2364
     },
     {
       "permalink": "https://www.instagram.com/reel/Dg0Sbo2Bi5g/",
@@ -19,19 +19,19 @@
       "caption": "The wire tap routine is just too good not to share as often ",
       "views": 3229,
       "profit": 0,
-      "hold": null,
-      "avg_watch_ms": null,
+      "hold": 0.558,
+      "avg_watch_ms": 10849.0,
       "thumbnail": "/api/analysis/thumb/Dg0Sbo2Bi5g.jpg",
-      "watched": null,
+      "watched": 0.30136111111111114,
       "per_profit": null,
       "per_profit_watched": null
     }
   ],
   "medians": {
-    "hold": 0.526,
-    "watched": 0.2852571428571429,
+    "hold": 0.515,
+    "watched": 0.2443846153846154,
     "per_profit": 767,
-    "per_profit_watched": 1185
+    "per_profit_watched": 267
   },
   "verdicts": {
     "https://www.instagram.com/reel/DgyEgZgSomc/": {

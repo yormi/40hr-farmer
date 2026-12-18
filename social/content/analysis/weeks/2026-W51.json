@@ -1,11 +1,96 @@
 {
-  "rows": [],
+  "rows": [
+    {
+      "permalink": "https://www.instagram.com/reel/Dg-8d3Nu5ki/",
+      "date": "2026-12-15",
+      "caption": "Does your irrigation routine feel off?\n\nSqueeze that soil!\n\n",
+      "views": 4071,
+      "profit": 0,
+      "hold": 0.614,
+      "avg_watch_ms": 10877.0,
+      "thumbnail": "/api/analysis/thumb/Dg-8d3Nu5ki.jpg",
+      "watched": 0.2862368421052632,
+      "per_profit": null,
+      "per_profit_watched": null
+    },
+    {
+      "permalink": "https://www.instagram.com/reel/DhBW_nNOh3Q/",
+      "date": "2026-12-16",
+      "caption": "Guillaume was on a call with a farmer, talking about her gro",
+      "views": 1350,
+      "profit": 1,
+      "hold": 0.467,
+      "avg_watch_ms": 12736.0,
+      "thumbnail": "/api/analysis/thumb/DhBW_nNOh3Q.jpg",
+      "watched": 0.09872868217054265,
+      "per_profit": 1350,
+      "per_profit_watched": 133
+    },
+    {
+      "permalink": "https://www.instagram.com/reel/DhBCVFeRiwY/",
+      "date": "2026-12-16",
+      "caption": "Comment “profit”, your greenhouse tomato yield potential is ",
+      "views": 466,
+      "profit": 0,
+      "hold": 0.573,
+      "avg_watch_ms": 7189.0,
+      "thumbnail": "/api/analysis/thumb/DhBCVFeRiwY.jpg",
+      "watched": 0.23190322580645162,
+      "per_profit": null,
+      "per_profit_watched": null
+    },
+    {
+      "permalink": "https://www.instagram.com/reel/DhD2uiey0JB/",
+      "date": "2026-12-17",
+      "caption": "Looking to quit your off farm job?\n\nPulling up numbers to se",
+      "views": 823,
+      "profit": 0,
+      "hold": 0.416,
+      "avg_watch_ms": 11242.0,
+      "thumbnail": "/api/analysis/thumb/DhD2uiey0JB.jpg",
+      "watched": 0.12631460674157305,
+      "per_profit": null,
+      "per_profit_watched": null
+    }
+  ],
   "medians": {
     "hold": 0.515,
     "watched": 0.2852571428571429,
-    "per_profit": 760,
-    "per_profit_watched": 264
+    "per_profit": 767,
+    "per_profit_watched": 267
   },
-  "verdicts": {},
-  "lessons": []
+  "verdicts": {
+    "https://www.instagram.com/reel/Dg-8d3Nu5ki/": {
+      "hook": "unclear",
+      "content": "unclear",
+      "cta": "unclear"
+    },
+    "https://www.instagram.com/reel/DhBW_nNOh3Q/": {
+      "hook": "unclear",
+      "content": "unclear",
+      "cta": "unclear"
+    },
+    "https://www.instagram.com/reel/DhBCVFeRiwY/": {
+      "hook": "unclear",
+      "content": "unclear",
+      "cta": "unclear"
+    },
+    "https://www.instagram.com/reel/DhD2uiey0JB/": {
+      "hook": "unclear",
+      "content": "unclear",
+      "cta": "unclear"
+    }
+  },
+  "lessons": [
+    {
+      "text": "Open on a quick how-to the grower can see in the first second.",
+      "part": "hook",
+      "why": "Guess: soil-squeeze hook held 61% vs 52% median",
+      "same_as": 1,
+      "retire": null,
+      "reels": [
+        "https://www.instagram.com/reel/Dg-8d3Nu5ki/"
+      ]
+    }
+  ]
 }

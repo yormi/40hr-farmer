@@ -243,6 +243,22 @@
     {
       "role": "claude",
       "text": "It's the post's backbone: the story in one sentence (before, turning point, after). The outline builds on it so every beat serves it. It isn't a script, so you don't have to say it word for word."
+    },
+    {
+      "role": "claude",
+      "text": "> Talking with farmers, I often hear that however much they work, it's never enough. Looking back at 60 farms, a third could earn thousands more, enough for a family vacation, just by planting tomatoes denser.\n\nDo you approve this line, or want to change it?"
+    },
+    {
+      "role": "claude",
+      "text": "I'll take that as a yes on the line.\n\nOne idea got cut: the single farmer whose tomato revenue went up 40% from density alone. It could be its own post.\n\nWant me to draft a bank entry for it?"
+    },
+    {
+      "role": "you",
+      "text": "okay sounds good what's next"
+    },
+    {
+      "role": "claude",
+      "text": "Here's the draft entry:\n\nTitle: One farmer, 40% more tomato revenue\nSpark: Just by planting his tomatoes denser, one farmer could raise his tomato revenue by 40%.\nNotes:\n- Came from a recent talk with a farmer.\n- Cut from the \"Funding Family Vacation Through Tomato Density\" post, which uses the 60-farm data instead.\n- Target density: 0.25 leaders/ft². Going denser costs airflow and brings more disease.\n\nReading this cold in a month, would you know what it's about?"
     }
   ],
   "talk_answers": {
@@ -265,7 +281,7 @@
       "format": "Story: sharing my experience"
     },
     "Line": {
-      "before": "Farmers work more and more, profit doesn't follow"
+      "line": "Never enough work; denser tomatoes could fund a vacation"
     }
   },
   "core": "Planting tomatoes denser can earn enough extra to pay for a family vacation."

@@ -8,29 +8,26 @@ description: Turn a picked, interviewed Instagram post idea into a beat-by-beat 
 - Approved outline saved in `social/content/outlines/<slug>.md`; idea gone from `bank.md`.
 
 ## Steps
-1. Read `post-idea-interview` output: intention, show, format.
+1. Read `post-idea-interview` output: intention, show, format, line.
 2. Find gaps → ask, one question at a time → draft the outline (shape below), his words.
    - why now: no trigger from the interview → "Why now? A conversation, the season, a result?"
    - why it matters: not clear from intention or chat → ask what it costs the farmer today
    - who it is for: always market gardeners growing greenhouse tomatoes → never repeat that; ask which ones: their problem or situation (e.g. "with an off-farm job")
    - bridge: from the Show reference numbers; ask only if none vary by farm
-3. Enough content to see a line → distill:
-   - narrative line, one sentence: before → turning point → after
-   - propose it as the context line → he approves or edits
-   - cut every beat or bullet the line doesn't need
-   - cut content that stands alone → one other post each:
-     - one line per post: its own narrative line
-     - he approves → new `bank.md` section (`post-pick/reference/bank-format.md`), spark = its line, notes = its content
-   - simplify the rest → shortest beats that still carry the line
+3. Beats follow the line; ≤3 content beats.
+   - bullets: results and the feel, never the math steps
+   - numbers as settled in the interview; none worked out here
+   - bridge, CTA: start from the newest approved outline in `social/content/outlines/` → adjust only what this post changes
+   - new fact or idea → ask which it changes: Show, Format or Line → "Ask me again" on the Talk page, or bank it
 4. Run checks:
    - generic advice → push toward his numbers, mistakes, contrarian take
    - two messages → split or cut one
 5. Get approval, or "sharper" / "more personal" → revise.
-   - new content mid-revision → distill again
+   - new content mid-revision → step 3 check
 6. Save outline file → remove the idea's section from `bank.md`.
 
 ## Outline shape
-- **Line:** one sentence, before → turning point → after; every beat serves it
+- **Line:** from `post-idea-interview`; every beat serves it
 - **Intention:** ≤15 words, from `post-idea-interview`
 - **Format:** from `post-idea-interview`
 - **Beats**, in order; each: idea (one sentence) + optional bullets adding meat (number, story, example)

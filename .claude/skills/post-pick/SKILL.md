@@ -14,6 +14,7 @@ description: Pick the next Instagram post idea: pull new ideas from Idea capture
    - fits approved lessons (`social/content/analysis/lessons.json`, defaults first, skip `retired` and `deleted`; read each lesson's `context` with its text)
    - rests on his numbers, mistakes or contrarian take
    - says one thing
+   - each: possible line, one sentence
 4. He picks → `post-idea-interview`.
 
 ## Rules

@@ -22,6 +22,7 @@ description: Turn a picked, interviewed Instagram post idea into a beat-by-beat 
 4. Run checks:
    - generic advice → push toward his numbers, mistakes, contrarian take
    - two messages → split or cut one
+   - every number relatable: abstract unit (e.g. leaders/ft²) → add what the farmer sees or does (plants per bed, inches apart, an example)
 5. Get approval, or "sharper" / "more personal" → revise.
    - new content mid-revision → step 3 check
 6. Save outline file → remove the idea's section from `bank.md`.
@@ -49,6 +50,7 @@ description: Turn a picked, interviewed Instagram post idea into a beat-by-beat 
 - [2026-12-15] [scope: numbers in outlines] State numbers straight; drop hedges like "about", "up to", "approximately". Anchor: ""don't Hedge if it's about 1,000 ft say 1,000 ft remove the about or the up to or the approximately""
 - [2026-12-15] [scope: CTA and DM wording] Say openly that a bot asks the questions in the DMs; never imply Guillaume or the team sends them. Anchor: ""never imply that we are the one sending the question in the DMs, it's a bot, we don't want to imply it's us, want to be open with that""
 - [2026-12-15] [scope: outline example] Use this outline as the model of a good one. Why it matters = Guillaume relating from his own experience, a list of real farm projects, then the honest strain. Example: "I can relate. Working full time on Orisha. Things don't go as fast as I'd like on the farm. Building the cold storage / Optimizing our tomato yields / Design an IPM solution for aphids in winter lettuce / Review soil tests and plan the fertility plan / Building procedure to support the team. Prioritizing is already hard. Time is already short. Stress is already high... all that before adding that extra job." Content beats = first person, his reasoning step by step: "Say I want to quit that job but need the $20K. Here's what I'd do" → yield gap from his experience with growers → "I need a third of a 30 x 96 greenhouse". Bridge per Outline shape (3). Anchor: ""can you use this outline of the good example of what I'm looking for for the skill""
+- [2026-12-18] [scope: checks] Make every number relatable; turn abstract units into plants per bed, spacing or an example. Anchor: ""make sure that all the numbers are relatable if they're not we add... an example or an explanation""
 
 ## Files
 - `reference/numbers.md`: default numbers + proof

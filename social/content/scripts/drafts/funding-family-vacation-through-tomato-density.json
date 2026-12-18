@@ -387,6 +387,78 @@
     {
       "role": "claude",
       "text": "Approve the outline?"
+    },
+    {
+      "role": "you",
+      "text": "[about Small change] I'd like to add a reference point saying that if they only go from 0.24 to 0.25 L per square foot that represent 1000$ more in harvest"
+    },
+    {
+      "role": "claude",
+      "text": "Approve the outline?"
+    },
+    {
+      "role": "you",
+      "text": "[about Small change] my issue is that nobody relates to 0.2440.25 L per square foot how can we make that available"
+    },
+    {
+      "role": "claude",
+      "text": "Turn the density into plants. Going from 0.24 to 0.25 on a 30x96 means 29 more leaders in the whole greenhouse.\n\n> 29 more leaders in the greenhouse = $1,000 more harvest (Recommended)\n> Less than one extra leader per row = $1,000 more harvest\n\nWhich one?"
+    },
+    {
+      "role": "you",
+      "text": "[about Small change] there's only one role so how 29 becomes less than one per row"
+    },
+    {
+      "role": "claude",
+      "text": "You're right, the second option was wrong: I guessed a row count I don't know. How many rows does a 30x96 have in your example? Then I can turn the 29 into extra leaders per row."
+    },
+    {
+      "role": "you",
+      "text": "[about Small change] usually people talking in terms of spacing they are one rule per bed and around 5 to 7 beds I guess"
+    },
+    {
+      "role": "claude",
+      "text": "With 6 beds of 90 ft, going from 0.24 to 0.25 adds 5 leaders per bed. That's spacing them 9 inches apart instead of 9.5.\n\n> 5 more leaders per bed = $1,000 more harvest (Recommended)\n> 9 inches apart instead of 9.5 = $1,000 more harvest\n\nWhich one, and are 6 beds of 90 ft right?"
+    },
+    {
+      "role": "you",
+      "text": "[about Small change] can you make a pass at the end of the offline to make sure that all the numbers are relatable if they're not we add some like something that makes it relatable an example or so or an explanation I want to add that to the outline skill in the process in general also add that to the edit now the check flow step"
+    },
+    {
+      "role": "claude",
+      "text": "Are 6 beds of 90 ft right for the example?"
+    },
+    {
+      "role": "you",
+      "text": "[about Small change] let's make it 100-ft bed and change the 30x96 by 30x100"
+    },
+    {
+      "role": "claude",
+      "text": "With 100 ft beds, the spacing changes from 9 to 9.6 inches.\n\nAre 6 beds in a 30x100 right?"
+    },
+    {
+      "role": "you",
+      "text": "okay let's just keep the 0.25 L per square foot for the looking BackBeat not what we added before and go for five more liters per bed and then forget about the spacing"
+    },
+    {
+      "role": "claude",
+      "text": "Five more leaders per bed only holds with 6 beds.\n\nAre 6 beds in a 30x100 right?"
+    },
+    {
+      "role": "you",
+      "text": "okay can you go over the whole outline and tell me what we could improve"
+    },
+    {
+      "role": "claude",
+      "text": "- CTA: \"improve your farm\" promises more than the DM's profit ballpark.\n- \"Enough for a family vacation\" sits under the $1,000 bullet; it fits the $15K end.\n- \"20 of 60\" repeats \"1 out of 3.\"\n- \"Why it matters\" is long."
+    },
+    {
+      "role": "you",
+      "text": "hey say hi to mark"
+    },
+    {
+      "role": "claude",
+      "text": "Hi Mark!"
     }
   ],
   "sections": [],
@@ -402,15 +474,15 @@
       "point": "Looking back at the 60 farms we followed, 1 out of 3 farms had their tomatoes spaced too far apart.",
       "bullets": [
         "20 of 60 farms",
-        "0.25 leaders/ft² is the target; denser means less airflow and more disease"
+        "Target: 0.25 leaders/ft²; tighter means less airflow and more disease"
       ]
     },
     {
       "name": "Small change",
-      "point": "Bringing one greenhouse to the right spacing added $1K to $15K.",
+      "point": "For them, just fixing the spacing gets them $1K to $15K in extra yields in a 30x100 greenhouse.",
       "bullets": [
-        "One 30x96 greenhouse",
-        "For many, that's enough for a family vacation",
+        "Just increasing by 0.01 leaders/ft² adds 5 leaders per bed and that's $1,000 more harvest",
+        "That's enough for a family vacation",
         "Small change, big impact, instead of more work for little gain"
       ]
     },

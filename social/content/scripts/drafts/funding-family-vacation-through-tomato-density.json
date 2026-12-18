@@ -1,6 +1,6 @@
 {
   "stage": "script",
-  "step": 1,
+  "step": 3,
   "talk_stage": "Line",
   "talk_transcript": [
     {
@@ -473,37 +473,49 @@
     {
       "id": "opening",
       "name": "Opening",
-      "picked": null,
+      "picked": 6,
       "versions": [
         "Talking with farmers who love this life, I often hear the same thing. No matter how hard they push, it's never enough. That's exhausting. So while building our 2027 yield playbook, we looked back at the tomato spacing of every farm we followed. If you're not sure about yours, this one's for you.",
         "A family vacation, paid for by your tomatoes, without working one more hour. Building our 2027 yield playbook, we looked back at the tomato spacing of every farm we followed. If you're not sure about yours, this one's for you.",
-        "1 in 3 tomato growers we followed are leaving money in the gaps between their plants. Building our 2027 yield playbook, we looked back at the tomato spacing of every farm we followed. If you're not sure about yours, this one's for you."
+        "1 in 3 tomato growers we followed are leaving money in the gaps between their plants. Building our 2027 yield playbook, we looked back at the tomato spacing of every farm we followed. If you're not sure about yours, this one's for you.",
+        "Talking with farmers who love farming, I often hear the same thing. No matter how hard they push, they feel it's never enough. That's exhausting. So when we looked back at the tomato spacing of every farm we followed, I was excited to find a way to get the farm to pay more, with minimal effort.",
+        "Talking with farmers, I often hear the feeling that no matter how hard they push, they feel it's never enough. So when we looked back at the tomato spacing of every farm we followed, I was excited to find a way to get the farm to pay more, with minimal effort.",
+        "1 in 3 had their tomatoes spaced too far apart.\nTalking with farmers, I often hear the feeling that no matter how hard they push, they feel it's never enough. So when we looked back at the tomato spacing of the 60 farms we followed, I was excited to find a way to get the farm to pay more, with minimal effort.",
+        "1 in 3 had their tomatoes spaced too far apart.\nI often hear farmers that feels like no matter how hard they work, it's never enough. So when we looked back at the tomato spacing of the 60 farms we followed, I was excited to find a way to get the farm to pay more, with minimal effort."
       ]
     },
     {
       "id": "looking-back",
       "name": "Looking back",
-      "picked": null,
+      "picked": 5,
       "versions": [
         "Out of the 60 farms we followed, 1 in 3 had their tomatoes spaced too far apart. The sweet spot is 0.25 leaders per square foot. Go tighter and you lose airflow and get more disease.",
         "Out of the 60 farms we followed, 1 in 3 had their tomatoes spaced too far apart. The sweet spot is 0.25 leaders per square foot. Go tighter and you lose airflow and get more disease.",
-        "Out of the 60 farms we followed, 1 in 3 had their tomatoes spaced too far apart. The sweet spot is 0.25 leaders per square foot. Go tighter and you lose airflow and get more disease."
+        "Out of the 60 farms we followed, 1 in 3 had their tomatoes spaced too far apart. The sweet spot is 0.25 leaders per square foot. Go tighter and you lose airflow and get more disease.",
+        "Out of the 60 farms we followed The sweet spot is 0.25 leaders per square foot. Go tighter and you lose airflow and get more disease.",
+        "Ideal spacing is 0.25 leaders per square foot. Tighter and you lose airflow and get more disease.",
+        "Ideal spacing is 0.25 leaders per square foot. Tighter and you lose airflow and get more disease. What surprised me is that only 0.01 leaders per square foot below costs us $1,000 in tomato sales in a 30x100 greenhouse."
       ]
     },
     {
       "id": "small-change",
       "name": "Small change",
-      "picked": null,
+      "picked": 7,
       "versions": [
         "For those 20 farms, just fixing the spacing means $1K to $15K more harvest in a 30 by 100 greenhouse. Five more leaders per bed is $1,000 more tomatoes. Small change, big impact, instead of more work for little gain. That might even pay for a family vacation.",
         "So many farmers I talk to push harder every year and it's never enough. For those 20 farms, the fix is just spacing: $1K to $15K more harvest in a 30 by 100 greenhouse. Five more leaders per bed is $1,000 more tomatoes. That's your vacation.",
-        "Five more leaders per bed is $1,000 more tomatoes. For those 20 farms, that's $1K to $15K more harvest in a 30 by 100 greenhouse. No extra hours, just spacing. Farmers tell me no matter how hard they push, it's never enough. This is the opposite: small change, big impact. Maybe even a family vacation."
+        "Five more leaders per bed is $1,000 more tomatoes. For those 20 farms, that's $1K to $15K more harvest in a 30 by 100 greenhouse. No extra hours, just spacing. Farmers tell me no matter how hard they push, it's never enough. This is the opposite: small change, big impact. Maybe even a family vacation.",
+        "Only $1,000 more tomatoes.\nFor those 20 farms, just fixing the spacing means $1K to $15K more harvest in a 30 by 100 greenhouse. Small change, big impact, instead of more work for little gain. That might even pay for a family vacation.",
+        "Surprisingly, only 0.01 leaders per square foot too low costs you $1,000 in  tomato sales in a 30x100 greenhouse.\nFor the 20 farms we identified, fixing the spacing means $1K to $15K more harvest in a 30 by 100 greenhouse. Small change, big impact, instead of more work for little gain. That might even pay for a family vacation.",
+        "Surprisingly, only 0.01 leaders per square foot too low costs you $1,000 in  tomato sales in a 30x100 greenhouse.\nFor the 20 farms with low density, fixing the spacing means $500 to $45K more. Small change, big impact, instead of more work for little gain. That might even be enough to hire a manager to lower the pressure on your shoulders.",
+        "For the 20 farms with low density, fixing the spacing means $500 to $45K more. Small change, big impact, instead of more work for little gain. That might even be enough to hire a manager to lower the pressure on your shoulders.",
+        "For the 20 farms with low density, fixing the spacing means $500 to $45K in extra sales with little more costs. Small change, big impact, instead of more work for little gain. That might even be enough to hire a manager to lower the pressure on your shoulders."
       ]
     },
     {
       "id": "bridge",
       "name": "Bridge",
-      "picked": null,
+      "picked": 0,
       "versions": [
         "We're lucky we get to learn from so many farms. Most farmers only see their own. So we built a free tool that does what we do on our one on one diagnostic calls.",
         "We're lucky we get to learn from so many farms. Most farmers only see their own. So we built a free tool that does what we do on our one on one diagnostic calls.",
@@ -513,7 +525,7 @@
     {
       "id": "cta",
       "name": "CTA",
-      "picked": null,
+      "picked": 0,
       "versions": [
         "If you'd like to see how your greenhouse tomatoes can pay for your goals, comment PROFIT and we'll go over it right in your DMs.",
         "If you'd like to see how your greenhouse tomatoes can pay for your goals, comment PROFIT and we'll go over it right in your DMs.",
@@ -604,5 +616,27 @@
       }
     }
   ],
-  "scripts_from": "[{\"name\":\"Opening\",\"why_now\":\"Building our 2027 yield playbook, we looked back at the spacing of the farms we followed.\",\"why_it_matters\":\"Talking with farmers who love this life, I often hear they get little impact in exchange of their hard work. No matter how hard they push, it's never enough. That's exhausting. Fortunately, there are small changes that require little effort for big outcomes.\",\"who\":\"Growers not sure about their tomato spacing\"},{\"name\":\"Looking back\",\"point\":\"Looking back at the 60 farms we followed, 1 out of 3 farms had their tomatoes spaced too far apart.\",\"bullets\":[\"20 of 60 farms\",\"Target: 0.25 leaders/ft²; tighter means less airflow and more disease\"]},{\"name\":\"Small change\",\"point\":\"For them, just fixing the spacing gets them $1K to $15K in extra yields in a 30x100 greenhouse.\",\"bullets\":[\"Just increasing by 0.01 leaders/ft² adds 5 leaders per bed and that's $1,000 more harvest\",\"Small change, big impact, instead of more work for little gain\",\"Might even be enough for some family vacation\"]},{\"name\":\"Bridge\",\"point\":\"We're lucky we can learn from a lot of farms like that. Most farmers see little more than their own. To make our conclusions useful, we built a free tool that reproduce what we do on 1 on 1 diagnostic calls.\",\"bullets\":[]},{\"name\":\"CTA\",\"point\":\"If you'd like to see how your greenhouse tomatoes can pay for your goals, comment PROFIT to go over it right in your DMs.\",\"bullets\":[]}]"
+  "scripts_from": "[{\"name\":\"Opening\",\"why_now\":\"Building our 2027 yield playbook, we looked back at the spacing of the farms we followed.\",\"why_it_matters\":\"Talking with farmers who love this life, I often hear they get little impact in exchange of their hard work. No matter how hard they push, it's never enough. That's exhausting. Fortunately, there are small changes that require little effort for big outcomes.\",\"who\":\"Growers not sure about their tomato spacing\"},{\"name\":\"Looking back\",\"point\":\"Looking back at the 60 farms we followed, 1 out of 3 farms had their tomatoes spaced too far apart.\",\"bullets\":[\"20 of 60 farms\",\"Target: 0.25 leaders/ft²; tighter means less airflow and more disease\"]},{\"name\":\"Small change\",\"point\":\"For them, just fixing the spacing gets them $1K to $15K in extra yields in a 30x100 greenhouse.\",\"bullets\":[\"Just increasing by 0.01 leaders/ft² adds 5 leaders per bed and that's $1,000 more harvest\",\"Small change, big impact, instead of more work for little gain\",\"Might even be enough for some family vacation\"]},{\"name\":\"Bridge\",\"point\":\"We're lucky we can learn from a lot of farms like that. Most farmers see little more than their own. To make our conclusions useful, we built a free tool that reproduce what we do on 1 on 1 diagnostic calls.\",\"bullets\":[]},{\"name\":\"CTA\",\"point\":\"If you'd like to see how your greenhouse tomatoes can pay for your goals, comment PROFIT to go over it right in your DMs.\",\"bullets\":[]}]",
+  "chosen": 0,
+  "bets": {
+    "content": "lesson #8: tie the vacation payoff to the CTA goal; more completers stay to the end, % watched above median.",
+    "cta": "lesson #0: the $1K to $15K spacing result makes PROFIT feel earned; completers per PROFIT above median."
+  },
+  "proposals": [
+    {
+      "section": "looking-back",
+      "after": "Ideal spacing is 0.25 leaders per square foot. Tighter and you lose airflow and get more disease. What surprised me is that just 0.01 leaders per square foot below that costs you $1,000 in tomato sales in a 30x100 greenhouse.",
+      "why": "\"us\" becomes \"you\"; say what it's below",
+      "kind": "check",
+      "before": "Ideal spacing is 0.25 leaders per square foot. Tighter and you lose airflow and get more disease. What surprised me is that only 0.01 leaders per square foot below costs us $1,000 in tomato sales in a 30x100 greenhouse."
+    },
+    {
+      "section": "small-change",
+      "after": "For the 20 farms with low density, fixing the spacing means $500 to $45K in extra sales for little extra cost. Small change, big impact, instead of more work for little gain. That might even be enough to hire a manager and take some pressure off your shoulders.",
+      "why": "Fix grammar in the cost and manager lines",
+      "kind": "check",
+      "before": "For the 20 farms with low density, fixing the spacing means $500 to $45K in extra sales with little more costs. Small change, big impact, instead of more work for little gain. That might even be enough to hire a manager to lower the pressure on your shoulders."
+    }
+  ],
+  "reviewed": "check"
 }

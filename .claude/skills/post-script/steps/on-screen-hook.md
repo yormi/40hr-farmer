@@ -11,3 +11,5 @@ Also:
 - Adds to the first spoken line and first frame; never repeats them.
 - No hashtags, no emoji.
 - In off-farm job posts, no "X vs Y" comparison, no yield figures.
+- One hook option: a question about the grower's own case.
+- Every hook tells a grower at once if the reel is relevant to them.

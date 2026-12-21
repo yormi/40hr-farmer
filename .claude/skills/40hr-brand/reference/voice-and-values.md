@@ -86,3 +86,4 @@ What makes copy *cringe*:
 - After drafting, reread and cut anything that feels salesy, preachy, or like it's trying to impress.
 - If a line could appear in a generic SaaS email, rewrite it or delete it.
 - Always surface drafts to Guillaume for approval before they ship.
+- Numbers rounded and flat, no hedges; give the feel, never the math.

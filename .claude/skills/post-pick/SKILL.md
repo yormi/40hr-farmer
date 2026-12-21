@@ -18,6 +18,7 @@ description: Pick the next Instagram post idea: pull new ideas from Idea capture
 4. He picks → `post-idea-interview`.
 
 ## Rules
+- Rank with `social/content/facts/`: idea backed by a fact file ranks higher.
 - Side ideas → `bank.md` per `reference/bank-format.md`.
 - Each correction from Guillaume → append to `~/Documents/Random_Projects/claude-skills/_system/inbox.md`: `- [skill: post-pick] [scope: <task>] <lesson>. Evidence: "<his words>"`.
 

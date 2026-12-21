@@ -67,6 +67,7 @@ description: Interview Guillaume on one picked Instagram post idea, in order: in
 - Farmer wouldn't say it → reword in plain farm language.
 
 ## Rules
+- Read `social/content/facts/` before step 2; numbers and claims come from it when it covers the idea.
 - Every answer and option → run `post-outline/reference/takeaway-test.md`; challenge per its rules.
 - Nothing before the intention is approved.
 - No preaching: show what it takes, viewer decides.

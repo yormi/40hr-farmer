@@ -24,7 +24,7 @@ description: Weekly performance analysis of 40hr Farmer Instagram reels: each po
 ## Verdicts
 - Per test: `confirmed`, `refuted` or `unclear`.
 - Confirmed/refuted: metric ≥ 15% better/worse than baseline, in the bet's direction.
-- Unclear: within 15%, reel < 48 h old, or CTA with < 3 PROFIT and < 3,000 views.
+- Unclear: within 15%, or reel < 48 h old.
 - Bets come from the linked script (`bets_filmed`, else `bets`).
 
 ## Lessons

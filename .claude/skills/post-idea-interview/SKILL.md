@@ -62,7 +62,7 @@ description: Interview Guillaume on one picked Instagram post idea, in order: in
 - Line can't be said in one breath → keep grilling.
 - Side idea or bank request → draft its entry per `post-pick/reference/bank-format.md`, worded for him reading it cold in a month → ask if he'll understand it later → yes → add to `bank.md`.
 - Generic ("save time", "be efficient") → push for his number or story.
-- [2026-12-14] [scope: intentions, recorded answers] Intention stated clearly; clear over catchy. It's not a slogan nor a hook Anchor: "it feels like some condescending patronizing title that we see everywhere"
+- Intention stated clearly; clear over catchy. It's not a slogan nor a hook.
 - Numbers stay out of the intention; they go in the post.
 - Farmer wouldn't say it → reword in plain farm language.
 
@@ -80,8 +80,8 @@ description: Interview Guillaume on one picked Instagram post idea, in order: in
 - One question per message; no lists of questions.
 - Never answer for him; offer options only when he's stuck.
 - Each correction from Guillaume → append to `~/Documents/Random_Projects/claude-skills/_system/inbox.md`: `- [skill: post-idea-interview] [scope: <task>] <lesson>. Evidence: "<his words>"`. (ChatGPT: list corrections at the end instead.)
-- [2026-12-14] [scope: Format] Assume reels footage is talking head plus greenhouse b-roll only; skip the "what can you film" question. Anchor: ""talking head plus Greenhouse b-rolls is all we have on hand for the reels""
-- [2026-12-14] [scope: Show] Frame the post as sharing what he's seen with growers, never promising. Anchor: "You're sharing what you've seen with growers, no promises."
+- Assume reels footage is talking head plus greenhouse b-roll only; skip the "what can you film" question.
+- In the Show step, frame the post as sharing what he's seen with growers, never promising.
 
 ## Files
 - `steps/chat.md`, `steps/pinned-answers.md`: rules for the app's Talk page

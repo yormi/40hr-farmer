@@ -1,7 +1,7 @@
 # Copy doctrine (confirmed by Guillaume)
 
 
-## Brunson-Mefferd conversion style [from memory.md]
+## Brunson-Mefferd conversion style
 
 **The rule:** For 40hr Farmer landing/funnel pages aimed at GFM-adjacent farmers, use Russell Brunson's conversion logic in Andrew Mefferd's voice — reframed from *conviction-building* to *fit-determination*. We are not selling the reader; we are helping them decide if the program is for them.
 
@@ -27,7 +27,7 @@
 Confirmed 2026-04-20 during the landing-page process redesign. Guillaume first raised the Brunson long-form objection to an earlier "cut to 5 sections" lean; later reframed the whole page from persuasion to fit-determination: "each section should be about helping them understand if the program is a fit or not for them. We don't want to sell them but help them decide if it's for them or not."
 
 
-## First-person plural "we" = farmers, not Orisha (landing + public surfaces only; emails exempt) [from memory.md]
+## First-person plural "we" = farmers, not Orisha (landing + public surfaces only; emails exempt)
 
 **Scope:** 40hr Farmer landing page and downstream **public** funnel assets (sales pages, social, etc.). **Emails are exempt** — they're signed by Guillaume personally, and "we" reads naturally as the Orisha + GFM team. Decision made 2026-05-04 while drafting Email 1: forcing the rule into emails made the prose stiff.
 
@@ -48,7 +48,7 @@ When writing copy for in-scope surfaces, **"we" / "our" / "us" = farmers**, not 
 **Edge case — Team behind this:** the bios ("Andrew Mefferd ran a market garden... He went to work for Johnny's...") narrate Orisha team members. The "On calls, he…" closer also describes what each Orisha team member does. These remain third-person about Orisha, not first-person plural. The "we = farmers" rule applies to copy the reader sees as a *voice speaking to them*, not biographical descriptions of named individuals.
 
 
-## Never extrapolate a farmer's story [from memory.md]
+## Never extrapolate a farmer's story
 
 **The rule:** When the copy is telling a specific farmer's story (Drew, Gordon, any future named farmer), use only what that farmer actually said or reported. Do not add lifestyle details, emotional registers, time-use claims, or thesis-flavored flourishes the source material doesn't support — even if they feel consistent with the thesis, even if they land well.
 
@@ -69,7 +69,7 @@ When writing copy for in-scope surfaces, **"we" / "our" / "us" = farmers**, not 
 Confirmed 2026-04-20 during Peer-section draft. Guillaume rejected a "Sunday that belongs to them" line I'd written under Drew's flip quote — the Sunday detail was pattern-consistent with the thesis but wasn't something Drew said or reported. His rule: never extrapolate when we talk of a farmer's story.
 
 
-## Translate numbers into felt significance [from memory.md]
+## Translate numbers into felt significance
 
 **The rule:** Numbers on their own don't move this audience. The ideal customer doesn't have reference points for yields, revenue percentages, or bed counts in their head. A standalone "20 to 30x" or "2,000 lbs" slides past because there's nothing to compare it against. Every number on the page has to arrive *already translated* into scale the reader can feel.
 
@@ -90,7 +90,7 @@ Confirmed 2026-04-20 during Peer-section draft. Guillaume rejected a "Sunday tha
 Confirmed 2026-04-20 during landing-page section design, when Guillaume flagged that the audience is feeling-driven and rarely has yield references.
 
 
-## Reader-type-first section design [from memory.md]
+## Reader-type-first section design
 
 **The rule:** For fit-determination assets (landing pages, sales pages, long-form emails, upstream promotion), design *main sections around the reader-types they serve*, not around topics. Order sub-personas easiest-to-most-demanding so content stacks, and the most demanding reader arrives at the form having received everything they needed to decide if the program is for them.
 
@@ -122,13 +122,13 @@ Brunson-Mefferd is the voice + fit-determination logic (let reader decide at own
 Confirmed 2026-04-20 during the landing-page rework. Guillaume first rejected topic-first section refactoring in favor of explicitly serving sub-personas; later reframed intents from "what conclusion the reader will arrive at" to "what fit decision the reader can make" — each section helps the farmer decide whether the program is for them, not sell them.
 
 
-## Report what people said, never their inner state [from memory.md] [scope: public copy about a third party]
-Write "X said / asked / told us", never "X wanted / needed / felt / would love". Guillaume's own derivation → attribute to Guillaume. Anchor: "Andrew didn't want more tomatoes" when he said he couldn't sell more.
+## In public copy about a third party, report what people said, never their inner state
+Write "X said / asked / told us", never "X wanted / needed / felt / would love". Guillaume's own derivation → attribute to Guillaume. "Andrew didn't want more tomatoes" → "Andrew said he couldn't sell more".
 
 
-## Carousel brief → ask first [from memory.md] [scope: Instagram carousel]
+## Instagram carousel brief → ask first
 Raw notes for a carousel → ask 4–6 grouped questions (named person, stake, physical detail, uncertainty) before drafting slides.
-Append at end:
+
 
 ## Farmer stories as Guillaume's experience
-- [2026-12-11] [scope: reel scripts, farmer stories] Tell what he's seen with growers; no set-up or explained quotes. Anchor: "I don't want to set up the quote in the text."
+- In reel scripts, tell what he's seen with growers; no set-up or explained quotes.

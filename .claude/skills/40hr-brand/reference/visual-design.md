@@ -35,4 +35,4 @@ How the page behaves, not just how it looks.
 - Typography should feel editorial, not corporate.
 - Avoid decorative icons, gradients, or ornamental UI that doesn't serve the story.
 - When in doubt, simpler beats fancier.
-- [2026-12-12] [scope: reel visuals, AI edits] Present the point as clearly and appealingly as possible; never alter or invent facts, produce, people, figures. Anchor: "I aim for authenticity" · drawn tomatoes on young plants · "The numbers are made up" · "the cutting of me feels unrealistic"
+- In reel visuals and AI edits, present the point as clearly and appealingly as possible; never alter or invent facts, produce, people, figures.

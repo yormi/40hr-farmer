@@ -7,7 +7,7 @@ import { createServer } from "node:http";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { z } from "zod";
-import { isAuthorized, listConversations, loadConfig, loadDraft, loadFeedback, publishDraft, receiveInbound, saveDraft, saveFeedback } from "./manychat.ts";
+import { isAuthorized, listConversations, loadConfig, loadDraft, loadFeedback, publishDraft, receiveInbound, saveDraft, saveFeedback, stopBot } from "./manychat.ts";
 
 const PORT = 8791;
 const CHAT_MODEL = "claude-sonnet-5-5";
@@ -260,6 +260,7 @@ createServer(async (request, response) => {
     if (request.url === "/draft") return sendJson(200, saveDraft(data) ?? { saved: true });
     if (request.url === "/publish") return sendJson(200, publishDraft() ?? { published: true });
     if (request.url === "/feedback") return sendJson(200, saveFeedback(data) ?? { saved: true });
+    if (request.url === "/stop-bot") return sendJson(200, stopBot(data.contactId) ?? { stopped: true });
     if (request.url === "/images") return sendJson(200, saveImage(data.data));
     if (request.url === "/review") return sendJson(200, await reviewPrompt(data.prompt, data.history));
     if (request.url === "/dummy") return sendJson(200, await makeDummyValues(data.labels));

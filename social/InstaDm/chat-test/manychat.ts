@@ -152,6 +152,7 @@ export async function listConversations() {
           return {
             startedAt: conversation.startedAt,
             completedAt,
+            stopped: Boolean(conversation.humanSteppedAt),
             status: endIndex === -1 ? "in progress" : "completed",
             collected: conversation.collected,
             messages: visible.map((message) =>
@@ -290,6 +291,16 @@ async function handOverToHuman(contactId: string, username: string) {
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({ text: `🙋 Bot stopped for ${name}, validate a human stepped in. <@${PHIL_SLACK_ID}>` }),
   }).catch((error) => console.error("slack handover failed:", error));
+}
+
+// Stays stopped until the next PROFIT, which starts a new conversation.
+export function stopBot(contactId: string) {
+  const growers = loadGrowers();
+  const conversation = growers[contactId]?.conversations.at(-1);
+  if (!conversation) throw new Error("No conversation");
+  conversation.humanSteppedAt = new Date().toISOString();
+  writeJson(conversationsFile, growers);
+  latestRun.set(contactId, (latestRun.get(contactId) ?? 0) + 1); // cancels a reply in progress
 }
 
 export async function receiveInbound(inbound: Inbound, runChat: RunChat) {

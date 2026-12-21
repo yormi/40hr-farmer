@@ -13,11 +13,11 @@ description: Turn a picked, interviewed Instagram post idea into a beat-by-beat 
    - why now: no trigger from the interview → "Why now? A conversation, the season, a result?"
    - why it matters: not clear from intention or chat → ask what it costs the farmer today
    - who it is for: always market gardeners growing greenhouse tomatoes → never repeat that; ask which ones: their problem or situation (e.g. "with an off-farm job")
-   - bridge: from the Show reference numbers; ask only if none vary by farm
+   - bridge: the effort the post asks of the farmer (hours or attention); ask only if unclear
 3. Beats follow the line; ≤3 content beats.
    - bullets: results and the feel, never the math steps
    - numbers as settled in the interview; none worked out here
-   - bridge, CTA: start from the newest approved outline in `social/content/outlines/` → adjust only what this post changes
+   - bridge, CTA: per `40hr-brand/reference/cta.md`; angle = the one the newest outline in `social/content/outlines/` didn't use
    - new fact or idea → ask which it changes: Show, Format or Line → "Ask me again" on the Talk page, or bank it
 4. Run checks:
    - generic advice → push toward his numbers, mistakes, contrarian take
@@ -34,8 +34,8 @@ description: Turn a picked, interviewed Instagram post idea into a beat-by-beat 
 - **Beats**, in order; each: idea (one sentence) + optional bullets adding meat (number, story, example)
   1. Opening: is this for me? → why now, why it matters, who it is for (which tomato growers: problem or situation only, e.g. "with an off-farm job"); as few words as possible
   2. Content: one beat per Show item, order set by the format
-  3. Bridge: why it's hard to repeat what the post showed on their farm: we have more experience, more data seen; no list of differences, no new figures, no question. PROFIT and the offer to help them do it → CTA only; promise only what the DM does (`40hr-brand/reference/profit-dm.md`)
-  4. CTA: comment PROFIT; wording in `social/content/instagram-post-process.html` (CTA section)
+  3. Bridge: tagged `time` or `bandwidth`; shape in `40hr-brand/reference/cta.md`; no new figures; promise only what the DM does (`40hr-brand/reference/profit-dm.md`)
+  4. CTA: comment PROFIT; spoken, on-screen and caption wording in `40hr-brand/reference/cta.md`
 - **Lessons:** 1–2 approved, non-default lessons applied, as `#<index> (<beat>)`; defaults followed without listing
 - Done when the script needs no new fact or number.
 

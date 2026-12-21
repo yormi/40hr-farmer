@@ -12,7 +12,7 @@ What does a farmer leave with?
 - Intention: what they'll know after that they didn't before.
 - Show: each item = number, story or example.
 - Beats: each answers "so what, for the farmer?"; the post ends on the insight or sets one up.
-- Bridge: the gap between the reference and their case is the insight they keep.
+- Bridge: links the post's topic to whether their tomatoes are worth the effort.
 
 
 ## Challenge

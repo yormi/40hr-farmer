@@ -17,7 +17,6 @@ Pick one per part; mark it in the post's bets.
 
 ## CTA (completers per PROFIT)
 - How-to tied to its dollar value before the CTA
-- The 3 current wordings against each other
+- Bridge angle: time vs bandwidth (`40hr-brand/reference/cta.md`)
 - CTA mid-reel + end vs end only
-- CTA spoken + on screen vs spoken only
 - Offer: "a few questions" vs "your number"

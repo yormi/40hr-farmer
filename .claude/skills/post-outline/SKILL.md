@@ -45,7 +45,7 @@ description: Turn a picked, interviewed Instagram post idea into a beat-by-beat 
 - Load `40hr-brand` before drafting; named growers and claims follow its rules.
 - Keep each post simple: one clear reference point that helps the viewer see their own case. Share freely; PROFIT DM is for their exact numbers.
 - One message per post; more → split into a series. Side ideas → `bank.md` per `post-pick/reference/bank-format.md`.
-- Load voice skill if it exists.
+- Read `40hr-brand/reference/voice-and-values.md` before writing.
 - Each correction from Guillaume → append to `~/Documents/Random_Projects/claude-skills/_system/inbox.md`: `- [skill: post-outline] [scope: <task>] <lesson>. Evidence: "<his words>"`. Weekly curator turns them into proposals → `/review-skills`.
 - DM sender stays neutral: no bot headline, never implies a human.
 - Use this outline as the model of a good one. Why it matters = Guillaume relating from his own experience, a list of real farm projects, then the honest strain. Example: "I can relate. Working full time on Orisha. Things don't go as fast as I'd like on the farm. Building the cold storage / Optimizing our tomato yields / Design an IPM solution for aphids in winter lettuce / Review soil tests and plan the fertility plan / Building procedure to support the team. Prioritizing is already hard. Time is already short. Stress is already high... all that before adding that extra job." Content beats = first person, his reasoning step by step: "Say I want to quit that job but need the $20K. Here's what I'd do" → yield gap from his experience with growers → "I need a third of a 30 x 96 greenhouse". Bridge per Outline shape (3).

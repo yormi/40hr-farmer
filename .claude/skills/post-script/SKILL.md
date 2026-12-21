@@ -25,7 +25,7 @@ description: Write teleprompter text for an Instagram post from an approved outl
 
 ## Rules
 - Load `40hr-brand` before writing.
-- Load voice skill if it exists.
+- Read `40hr-brand/reference/voice-and-values.md` before writing.
 - Each correction from Guillaume → append to `~/Documents/Random_Projects/claude-skills/_system/inbox.md`: `- [skill: post-script] [scope: <task>] <lesson>. Evidence: "<his words>"`. Weekly curator turns them into proposals → `/review-skills`.
 
 ## Files

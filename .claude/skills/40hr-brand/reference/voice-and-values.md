@@ -2,88 +2,139 @@
 
 Governs every piece of copy: landing page, emails, social, sales materials.
 
+## How we sound
+
+**Humble, specific, simplifying.**
+
+- **Humble:** understated, never the hero. "They seemed quite happy", not "they were thrilled".
+
+- **Specific:** name the problem with a detail only a grower would know.
+
+- **Simplifying:** then offer another way to see it that makes it easy to think about. Expertise shows in the simpler model, not the full calculation.
+
+- **From experience:** say what we've seen or been told, never what farmers are, do or want. "Farmers want more time off" → "Many growers have told us they want more time off".
+
+- **Trust is earned, never asked for:** no "trust me". It comes from how specific, simple and thorough our content is.
+
+- **Each post stays clean:** thoroughness comes from the whole body of content, not from one post.
+
+- **Spoken:** short, simple, clear images over complex sentences.
+
+- **Guillaume's own story** belongs when it gives the grower value or context. Cut the sentence: grower loses nothing → it goes.
+
+Simplifying, example: we couldn't tie a peak vent to extra revenue with real data. So we flipped it: how little does it have to prevent to pay for itself? A handful of prevented problems in the tomato greenhouse was enough. (Exact figures: ask Guillaume before quoting.)
+
+What we do, as Guillaume says it: "We help growers make more profit from their greenhouse tomatoes, so the farm can pay for the life they want."
+
+
+## Words
+
+- "Grower" over "farmer".
+
+- "Profit": the farm's profitability. "Income": what the household needs from the farm.
+
+- "We" = growers and Orisha side by side; Orisha is a partner to the grower, not a tool. Also for the work with growers: "we check the tomatoes are worth it first".
+
+
 ## Voice
 
 **We are:** honest, authentic, inspirational, simple, clear, humble, friendly.
 
 **We are NEVER:** manipulative, flashy, guilt-tripping, preachy, salesy.
 
+Endorsed line: *"Farming is beautiful. But life is richer when you still have energy for the people in it."*
+
+
 ## Style rules
 
-- **NO DASHES** in copy output. Avoid em-dashes and hyphen-dashes as stylistic punctuation. Use commas, periods, colons, or rewrite the sentence.
-- **Use contractions.** "We're," "you're," "don't," "it's," "they've." They keep the voice conversational and close to how the farmer actually talks. Reach for the unfolded form only when the sentence needs formal weight.
-- **Units: "ft²" over "sq. ft."** Cleaner and more modern when referencing greenhouse or field area. Applies to English copy; French copy uses "pi²".
-- **Concision is great, but not at the cost of clarity.** Don't trim meaning for brevity.
-- **Show, don't prescribe.** Give farmers what they need to see it for themselves, and let them decide. Never tell them what they should do. "You should quit your job" → "The greenhouse space you need to quit your off-farm job."
-- **Great narrative line beats clever phrases.** Copy should flow as a story, not a list of claims.
-- **The more story-driven, the better.** Lead with real situations, real farmers, real moments. Features come last, if at all.
-- Voice from the pitch deck is the reference. Example Guillaume endorsed: *"Farming is beautiful. But life is richer when you still have energy for the people in it."*
+- **No dashes** as stylistic punctuation. Use commas, periods, colons, or rewrite.
 
-## Positioning
+- **Contractions:** "we're", "don't", "it's". Unfolded form only for formal weight.
 
-- **The farmer is the hero.** Orisha is not the hero. Orisha is the guide and tool that helps the farmer live their mission.
-- **Go positive. Be aspirational and inspiring.** Not through hype, through real possibility.
+- **Units:** "ft²", not "sq. ft."; French copy: "pi²".
+
+- **Clarity over concision.** Never trim meaning.
+
+- **Show, don't prescribe.** "You should quit your job" → "The greenhouse space you need to quit your off-farm job."
+
+- **Story first:** real situations, real farmers, real moments. Features last, if at all. A narrative line beats clever phrases.
+
+- **The farmer is the hero.** Orisha is the guide and the partner.
+
+- **Aspirational through real possibility**, never hype.
+
 
 ## Promises and claims
 
-- **No claims.** Everybody is different. Don't generalize results.
-- **Use story and real farmer results** instead of claims or stats.
-- **No guarantees on the course.** The course is not a promise machine.
-- **Orisha product guarantees are possible** but **ask Guillaume first** before making one in copy.
+- No claims, no generalized results. Use story and real farmer results.
 
-## Scarcity and urgency
+- Guillaume's own belief from experience, said as his, is fine: "I believe we can go from 1 to 6 in one year."
 
-- **Light touch only**, and only when it's genuinely helpful to the reader. Example: "cohort starts May 15 if you want to join this round."
-- **Never pushy.** No fake countdowns. No "only 3 spots left" unless literally true and relevant.
+- No guarantees on the course.
+
+- Orisha product guarantee → ask Guillaume first.
+
+- Scarcity and urgency: only when true and helpful to the reader. "Cohort starts May 15 if you want to join this round." No fake countdowns.
+
 
 ## Testimonials
 
-- **OK to use when the farmer has given consent** to being quoted by name on the surface we're publishing to (landing page, brand site, emails, social). No consent, no public quote. Track consent in the farmer's internal brief.
-- **Don't put words in farmers' mouths.** Don't paraphrase into claims they didn't make.
-- If reframing or inferring, edge it: *"I think this is what she meant…"* or similar softener. Never assert on their behalf.
+- Named quote only with the farmer's consent for that surface; consent tracked in their internal brief.
+
+- Never paraphrase into claims they didn't make.
+
+- Inferring → soften: "I think this is what she meant…"
+
 
 ## Off-limits topics
 
 - Politics.
+
 - Religion.
+
 - Competitor bashing.
-- Fear-mongering, including about "Big Ag," chemicals, or climate doom.
+
+- Fear-mongering, including about "Big Ag", chemicals or climate doom.
+
 
 ## How we treat farmers
 
-- **Respectfully.** We're here to be helpful.
-- **Relevance is the job.** If we aren't relevant to a given farmer, we're adding to their burden. Maximize *relevance per mental calorie spent*.
-- **Segment cleverly** rather than pushing harder. The right message to the right farmer beats louder messages to everyone.
-- **Easy unsubscribe, always.** Never make it hard to leave.
-- It is **our job** to be relevant to the farmer, **not the farmer's job** to filter us.
-- **Every touchpoint earns its place.** No empty welcome emails, no empty thank-you pages. If the job is to confirm an action worked, say so and tell the reader what's coming next. Empty acknowledgments waste the moment when the reader is most attentive. See [Email sequences](email-sequences.md) for how this applies to email.
+- Relevance is our job, not the farmer's job to filter us. Maximize relevance per mental calorie spent.
+
+- Segment cleverly rather than push harder.
+
+- Easy unsubscribe, always.
+
+- Every touchpoint earns its place: confirm the action worked, say what's coming next. No empty welcome emails or thank-you pages. See [Email sequences](email-sequences.md).
+
 
 ## Copy quality bar
 
-What makes copy *land*:
+Lands:
 
-- **Honesty.** No overclaiming, no dressing up.
-- **Contrasts.** Tension between what is and what could be. Pain vs. possibility. Hard truth vs. hope.
-- **About them, not us.** Their lifestyle, their reality. Product is backstage.
-- **Inspirational but lucid.** Paint the better future, but stay humble about what we can and cannot do. Transparent about the *process* to that future. Don't promise the impossible.
-- **Emotional insight, not technical insight.** We're illuminating something they feel but haven't put into words.
-- **Specific without boring details.** Ground it in real scenes, but don't drift into trivia.
-- **Narrow and deep over broad and shallow.** Only what's relevant to market gardeners. Focused is more powerful than comprehensive.
+- Contrasts: what is vs what could be, hard truth vs hope.
 
-What makes copy *cringe*:
+- About them, not us: their lifestyle, their reality. Product backstage.
 
-- Empty sentences that sound good but say nothing.
+- Inspirational but lucid: honest about the process and what we can't do.
+
+- Emotional insight, not technical: something they feel but haven't put into words.
+
+- Narrow and deep: only what's relevant to market gardeners.
+
+Cringes:
+
+- Sentences that sound good and say nothing.
+
 - Stating the obvious.
-- Being about Orisha instead of about the farmer.
-- Center-stage energy when our role is support.
-- Generic SaaS or lifestyle-brand filler.
 
-**The test:** after reading it, does the farmer feel seen and understood, with a clearer picture of what's possible? If not, rewrite.
+- Anything that could sit in a generic SaaS email.
 
-## How to apply when writing
+**The test:** after reading, does the farmer feel seen and understood, with a clearer picture of what's possible? If not, rewrite.
 
-- Before drafting, ask: who am I writing to, and what do they need *right now*? If the answer is fuzzy, segment first.
-- After drafting, reread and cut anything that feels salesy, preachy, or like it's trying to impress.
-- If a line could appear in a generic SaaS email, rewrite it or delete it.
-- Always surface drafts to Guillaume for approval before they ship.
-- Numbers rounded and flat, no hedges; give the feel, never the math.
+
+## Before it ships
+
+- Before drafting: who is this for, and what do they need right now? Fuzzy → segment first.
+
+- Guillaume approves every draft.

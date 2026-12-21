@@ -16,11 +16,11 @@ Invites the viewer the post interested to go one step further. Spoken, 3 lines:
 
 1. Topic → effort: what the post showed costs the farmer hours or attention. Changes per post.
 
-2. First step with the farmers I work with: check the tomatoes are worth that effort.
+2. First step: we check the tomatoes are worth that effort.
 
 3. CTA: PROFIT gives them the same check.
 
-Says what we do with farmers, never what the viewer does wrong. "Not tomatoes" stays a possible answer.
+Says what we do, never what the viewer does wrong. "Not tomatoes" stays a possible answer.
 
 
 ### Angles
@@ -33,11 +33,11 @@ Two angles, tested against each other. Alternate post by post; tag the outline's
 
 Time, disease post:
 
-> "All of this takes hours. So with the farmers I work with, the first thing we do is check the tomatoes are worth those hours. Comment PROFIT and I'll DM you a few quick questions to see what yours could be worth."
+> "All of this takes hours. So the first thing we do is check the tomatoes are worth those hours. Comment PROFIT and I'll DM you a few quick questions to see what yours could be worth."
 
 Bandwidth, disease post:
 
-> "It's one more thing to watch, on a farm that already has too many. That's why the first thing I do with farmers is find out which crop deserves the attention. Comment PROFIT and I'll DM you a few quick questions to see if it's your tomatoes."
+> "It's one more thing to watch, on a farm that already has too many. That's why the first thing we do is find out which crop deserves the attention. Comment PROFIT and I'll DM you a few quick questions to see if it's your tomatoes."
 
 Bandwidth, workload post:
 

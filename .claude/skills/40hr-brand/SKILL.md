@@ -17,7 +17,7 @@ Read only the files the task needs.
 - visual-design.md: quiet farm journal aesthetic, UX principles
 - profit-dm.md: what the PROFIT comment triggers (DM ballpark on their numbers → call or free course). Read for any CTA or bridge.
 - cta.md: Instagram CTA plan (goal, bridge shape, time and bandwidth angles, placement, follow-up). Read for any post bridge or CTA.
-- copy-doctrine.md: confirmed copy rules (fit framing, inclusive "we", real farmer stories, felt numbers, reader-type sections). Read for any copy.
+- copy-doctrine.md: confirmed copy rules (fit framing, reader-type sections, "we", farmer stories, felt numbers). Read for any copy.
 
 ## internal/ (never publish verbatim)
 - story-and-origin.md: canonical 2024/2025 timeline, Drew, Gordon

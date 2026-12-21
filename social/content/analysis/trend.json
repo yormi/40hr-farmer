@@ -50,23 +50,23 @@
   },
   {
     "week": "2026-W49",
-    "per_profit": 299,
-    "hold": 0.461,
-    "watched": 0.2353695652173913,
+    "per_profit": 300,
+    "hold": 0.459,
+    "watched": 0.23506521739130437,
     "per_profit_watched": 73
   },
   {
     "week": "2026-W50",
-    "per_profit": 5713,
-    "hold": 0.586,
-    "watched": 0.4137058823529412,
-    "per_profit_watched": 2364
+    "per_profit": 2907,
+    "hold": 0.584,
+    "watched": 0.41264705882352937,
+    "per_profit_watched": 1200
   },
   {
     "week": "2026-W51",
-    "per_profit": 1350,
-    "hold": 0.573,
+    "per_profit": 1225,
+    "hold": 0.553,
     "watched": 0.23190322580645162,
-    "per_profit_watched": 133
+    "per_profit_watched": 238
   }
 ]

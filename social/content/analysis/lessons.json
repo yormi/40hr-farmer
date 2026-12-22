@@ -6,7 +6,7 @@
       "https://www.instagram.com/reel/Dgig8vfh2b8/"
     ],
     "default": false,
-    "context": "Reel opens on \"$40k profit off year-round tomatoes,\" then a 4,000→10,000 sq ft expansion projecting $350k sales and $180k profit. It closes: \"comment PROFIT to learn what profit your tomatoes could make.\""
+    "context": "Reel opens on \"$40k profit off year-round tomatoes,\" then a 4,000→10,000 sq ft expansion projecting $350k sales and $180k profit. It closes: \"comment PROFIT to learn what profit your tomatoes could make.\" Retention curves, Dec 22: the pruning reel had about 1,100 views reach the PROFIT ask and got 2 PROFIT (about 2,900 views per PROFIT). Three money reels had about 30–50 views reach it and got 1–3 each (about 570–1,290 views per PROFIT). Only 7 PROFIT in total."
   },
   {
     "text": "Open on a quick how-to the grower can see in the first second.",
@@ -123,5 +123,32 @@
     "default": false,
     "own": true,
     "context": "Reel opened on a wilted, shriveled tomato plant in a greenhouse. Only on-screen text: one-word captions (\"could\", \"leaves\"), no hook title. Voiceover opened: \"Snapping every starter could be keeping your plants weak.\""
+  },
+  {
+    "text": "Name a common habit, say it may be hurting them, show the damage in the first second.",
+    "part": "hook",
+    "posts": [
+      "https://www.instagram.com/reel/DgyEgZgSomc/"
+    ],
+    "default": false,
+    "context": "Opened on \"Snapping every sucker could be keeping your plants weak\" over a wilted plant. Retention curve: 64% still watching at 3 s, against 46–53% for three money reels. No presenter on camera and a different audience mix, so a lead, not proof."
+  },
+  {
+    "text": "Say the same thing out loud as on screen, from the first words.",
+    "part": "hook",
+    "posts": [
+      "https://www.instagram.com/reel/DhGmZ14ywng/"
+    ],
+    "default": false,
+    "context": "Screen: \"Is time on tomatoes a waste of time?\" Voice: \"a lot of them told me that tomato takes too much time.\" 41% still watching at 5 s. The off-farm job reel (DhD2uiey0JB) did not match: screen \"Want to quit your off-farm job?\", voice \"200 bed feet of greenhouse tomato…\"; 29% at 5 s. Different audience mix, so a lead, not proof."
+  },
+  {
+    "text": "Keep the bridge to one line, still on the post's topic.",
+    "part": "cta",
+    "posts": [
+      "https://www.instagram.com/reel/DhGmZ14ywng/"
+    ],
+    "default": false,
+    "context": "12-second bridge (69–81 s), from \"Your numbers will be different from ours\" to the tool: viewers still watching fell from 10% to 6%, after holding through the spinach comparison."
   }
 ]

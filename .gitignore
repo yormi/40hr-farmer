@@ -22,3 +22,6 @@ _site/
 
 # Local asset library; copy what the repo needs into its subproject.
 /assets/
+
+# Synced from Guillaume's phone; may hold private screenshots.
+social/content/analysis/phone-screenshots/

@@ -1,6 +1,6 @@
 {
-  "stage": "script",
-  "step": 1,
+  "stage": "outline",
+  "step": 2,
   "outline_transcript": [
     {
       "role": "claude",
@@ -93,9 +93,13 @@
     {
       "role": "claude",
       "text": "The bridge introduces the tool, so the CTA can just say how to use it and that it's a bot.\n\nDoes this CTA sound like you?"
+    },
+    {
+      "role": "claude",
+      "text": "The CTA runs long to say out loud, and your bridge already explains the tool.\n\n> \"Comment PROFIT and I'll DM you a few quick questions to see what your greenhouse tomatoes could be worth.\" (Recommended)\n> Keep the longer version\n\nWhich one sounds more like you?"
     }
   ],
-  "talk_stage": "Format",
+  "talk_stage": "Line",
   "talk_answers": {
     "Intention": {
       "trigger": "Pasa report: efficiency is one path to higher income",
@@ -345,6 +349,10 @@
     {
       "role": "claude",
       "text": "**Handoff: Profit per hour**\n\n**Intention:** People see the hours tomatoes take, but not how much those hours earn.\n\n**Why it matters:** \"Be more efficient\" is hard to act on. Comparing crops by the hour makes it doable.\n\n**Format:** Story. The farmer leaves feeling he has a new tool to reach his goal.\n\n**Story**\n1. You were overwhelmed, doing everything halfway, so you looked at what to cut. Spinach harvest took too long.\n2. The math: sales minus inputs (seeds, propane, etc.), divided by hours. Labor isn't counted.\n3. This year: tomatoes $75 an hour, spinach $30.\n4. After a $25 wage: $50 left for the mortgage versus $5.\n5. You dropped spinach and gave its space to tomatoes.\n6. Ending: you can now afford help for tomatoes.\n\n**Quick extras**\n- No Jang seeder to buy\n- Nursery space freed for year-round lettuce\n- Harvest time saved, more sales capacity\n- One less crop to train on\n\n**Background**\n- Trigger: the Pasa report. Profit margin didn't follow farm size, though bigger farms earned more total dollars. Efficiency is one path to higher income.\n- Ben Hartman's lean farm idea shaped your farm, which started with five crops.\n- Growers you've talked to: going from 2 to 3 hours a week on 500 ft² can take tomatoes from 1.5 to 9 lb/ft².\n\n**Keep in mind**\n- Share it as what you saw on your farm, no promises.\n- Footage: talking head plus greenhouse b-roll."
+    },
+    {
+      "role": "claude",
+      "text": "Your story turns on the math: $75 against $30 an hour, then $50 against $5 after wages.\n\nIf a grower remembers only one thing from this story, what is it?"
     }
   ],
   "sections": [

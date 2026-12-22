@@ -1,12 +1,12 @@
 {
   "rows": [],
   "medians": {
-    "hold": 0.553,
-    "watched": 0.2436346153846154,
-    "per_profit": 1225,
-    "per_profit_watched": 238,
-    "avg_watch_ms": 10980.0
+    "hold": 0.552,
+    "stayed_seconds": 22.9,
+    "per_profit": 616,
+    "per_profit_watched": 154
   },
   "verdicts": {},
+  "cta_tags": {},
   "lessons": []
 }

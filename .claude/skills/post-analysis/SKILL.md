@@ -4,7 +4,7 @@ description: Weekly performance analysis of 40hr Farmer Instagram reels: each po
 ---
 
 ## Success
-- Every reel of the week has hold, seconds watched, completers per PROFIT.
+- Every reel of the week has hold, stayers' seconds, completers per PROFIT.
 - Every linked reel's 3 tests have a verdict.
 - 1–3 lessons Guillaume approves, edits or rejects.
 - Lesson approved on 2 different posts → default.
@@ -14,7 +14,7 @@ description: Weekly performance analysis of 40hr Farmer Instagram reels: each po
 | Part | Metric | Source |
 |---|---|---|
 | Hook | 3-s hold = 1 − skip rate | Windsor `media_reel_skip_rate` |
-| Content | Seconds watched = avg watch time (`avg_watch_ms`), whatever the reel length | Windsor `media_reel_avg_watch_time` |
+| Content | `stayed_seconds`: average seconds watched by viewers who stayed past 3 s = (avg watch − (1 − hold) × 1.5) ÷ hold; skippers assumed to watch 1.5 s | Windsor `media_reel_avg_watch_time`, `media_reel_skip_rate` |
 | CTA | `per_profit_watched`: completers per PROFIT comment; completers ≈ views × % watched (avg watch ÷ reel length, length from Boréal `media_url`) until a completion count is found | Boréal `meta-publications` (`views`, `profit`) |
 | Overall target | views per PROFIT | Boréal `meta-publications` |
 
@@ -45,3 +45,4 @@ description: Weekly performance analysis of 40hr Farmer Instagram reels: each po
 - Load `40hr-brand` for any wording about growers.
 - Approved lessons: `social/content/analysis/lessons.json`; post-outline ranks ideas by them; post-script turns approved-once lessons into bets.
 - Each correction from Guillaume → append to `~/Documents/Random_Projects/claude-skills/_system/inbox.md`: `- [skill: post-analysis] [scope: <task>] <lesson>. Evidence: "<his words>"`.
+- Rankings and trends → split by hook, content, CTA; never overall only.

@@ -4,35 +4,36 @@
       "permalink": "https://www.instagram.com/reel/DgyEgZgSomc/",
       "date": "2026-12-10",
       "caption": "Prune them, keep them, too many, too few,\n\nIts tough to know",
-      "views": 5814,
+      "views": 5831,
       "profit": 2,
       "hold": 0.584,
-      "avg_watch_ms": 14030.0,
+      "avg_watch_ms": 14004.0,
       "thumbnail": "/api/analysis/thumb/DgyEgZgSomc.jpg",
-      "watched": 0.41264705882352937,
-      "per_profit": 2907,
-      "per_profit_watched": 1200
+      "watched": 0.4118823529411765,
+      "per_profit": 2916,
+      "per_profit_watched": 1201,
+      "stayed_seconds": 22.9
     },
     {
       "permalink": "https://www.instagram.com/reel/Dg0Sbo2Bi5g/",
       "date": "2026-12-11",
       "caption": "The wire tap routine is just too good not to share as often ",
-      "views": 3287,
+      "views": 3306,
       "profit": 0,
-      "hold": 0.554,
-      "avg_watch_ms": 10807.0,
+      "hold": 0.552,
+      "avg_watch_ms": 10764.0,
       "thumbnail": "/api/analysis/thumb/Dg0Sbo2Bi5g.jpg",
-      "watched": 0.30019444444444443,
+      "watched": 0.299,
       "per_profit": null,
-      "per_profit_watched": null
+      "per_profit_watched": null,
+      "stayed_seconds": 18.3
     }
   ],
   "medians": {
     "hold": 0.515,
-    "watched": 0.2436346153846154,
+    "stayed_seconds": 21.5,
     "per_profit": 767,
-    "per_profit_watched": 267,
-    "avg_watch_ms": 11030.5
+    "per_profit_watched": 267
   },
   "verdicts": {
     "https://www.instagram.com/reel/DgyEgZgSomc/": {
@@ -46,6 +47,7 @@
       "cta": "unclear"
     }
   },
+  "cta_tags": {},
   "lessons": [
     {
       "text": "Tie the post to a real profit result so the PROFIT CTA feels earned.",

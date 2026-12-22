@@ -11,7 +11,8 @@
       "thumbnail": "/api/analysis/thumb/DgLjzvcvn6C.jpg",
       "watched": 0.08226415094339623,
       "per_profit": null,
-      "per_profit_watched": null
+      "per_profit_watched": null,
+      "stayed_seconds": 23.5
     },
     {
       "permalink": "https://www.instagram.com/reel/DgK_QQ1B4b1/",
@@ -24,7 +25,8 @@
       "thumbnail": "/api/analysis/thumb/DgK_QQ1B4b1.jpg",
       "watched": 0.31358536585365854,
       "per_profit": 3777,
-      "per_profit_watched": 1184
+      "per_profit_watched": 1184,
+      "stayed_seconds": 21.5
     },
     {
       "permalink": "https://www.instagram.com/reel/DgN0Xj6hvRk/",
@@ -37,7 +39,8 @@
       "thumbnail": "/api/analysis/thumb/DgN0Xj6hvRk.jpg",
       "watched": 0.2852571428571429,
       "per_profit": null,
-      "per_profit_watched": null
+      "per_profit_watched": null,
+      "stayed_seconds": 18.0
     },
     {
       "permalink": "https://www.instagram.com/reel/DgQpixSOo-K/",
@@ -50,7 +53,8 @@
       "thumbnail": "/api/analysis/thumb/DgQpixSOo-K.jpg",
       "watched": 0.3456285714285714,
       "per_profit": 751,
-      "per_profit_watched": 260
+      "per_profit_watched": 260,
+      "stayed_seconds": 26.0
     }
   ],
   "medians": {
@@ -58,7 +62,7 @@
     "watched": 0.28597727272727275,
     "per_profit": null,
     "per_profit_watched": null,
-    "avg_watch_ms": 11555.0
+    "stayed_seconds": 20.4
   },
   "verdicts": {},
   "lessons": []

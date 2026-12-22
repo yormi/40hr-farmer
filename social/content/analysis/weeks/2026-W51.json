@@ -4,27 +4,29 @@
       "permalink": "https://www.instagram.com/reel/Dg-8d3Nu5ki/",
       "date": "2026-12-15",
       "caption": "Does your irrigation routine feel off?\n\nSqueeze that soil!\n\n",
-      "views": 4368,
+      "views": 4435,
       "profit": 1,
-      "hold": 0.612,
-      "avg_watch_ms": 10880.0,
+      "hold": 0.611,
+      "avg_watch_ms": 10866.0,
       "thumbnail": "/api/analysis/thumb/Dg-8d3Nu5ki.jpg",
-      "watched": 0.28631578947368425,
-      "per_profit": 4368,
-      "per_profit_watched": 1251
+      "watched": 0.2859473684210526,
+      "per_profit": 4435,
+      "per_profit_watched": 1268,
+      "stayed_seconds": 16.8
     },
     {
       "permalink": "https://www.instagram.com/reel/DhBW_nNOh3Q/",
       "date": "2026-12-16",
       "caption": "Guillaume was on a call with a farmer, talking about her gro",
-      "views": 1625,
+      "views": 1699,
       "profit": 3,
-      "hold": 0.472,
-      "avg_watch_ms": 12692.0,
+      "hold": 0.467,
+      "avg_watch_ms": 12589.0,
       "thumbnail": "/api/analysis/thumb/DhBW_nNOh3Q.jpg",
-      "watched": 0.09838759689922481,
-      "per_profit": 542,
-      "per_profit_watched": 53
+      "watched": 0.0975891472868217,
+      "per_profit": 566,
+      "per_profit_watched": 55,
+      "stayed_seconds": 25.2
     },
     {
       "permalink": "https://www.instagram.com/reel/DhBCVFeRiwY/",
@@ -37,54 +39,57 @@
       "thumbnail": "/api/analysis/thumb/DhBCVFeRiwY.jpg",
       "watched": 0.23190322580645162,
       "per_profit": null,
-      "per_profit_watched": null
+      "per_profit_watched": null,
+      "stayed_seconds": 11.4
     },
     {
       "permalink": "https://www.instagram.com/reel/DhD2uiey0JB/",
       "date": "2026-12-17",
       "caption": "Looking to quit your off farm job?\n\nPulling up numbers to se",
-      "views": 1225,
+      "views": 1286,
       "profit": 1,
-      "hold": 0.415,
-      "avg_watch_ms": 10819.0,
+      "hold": 0.414,
+      "avg_watch_ms": 10692.0,
       "thumbnail": "/api/analysis/thumb/DhD2uiey0JB.jpg",
-      "watched": 0.121561797752809,
-      "per_profit": 1225,
-      "per_profit_watched": 149
+      "watched": 0.12013483146067416,
+      "per_profit": 1286,
+      "per_profit_watched": 154,
+      "stayed_seconds": 23.7
     },
     {
       "permalink": "https://www.instagram.com/reel/DhGnXO1uxxE/",
       "date": "2026-12-18",
       "caption": "The best disease check in your greenhouse might be your cowo",
-      "views": 1201,
-      "profit": 2,
-      "hold": 0.553,
-      "avg_watch_ms": 11080.0,
+      "views": 1220,
+      "profit": 3,
+      "hold": 0.554,
+      "avg_watch_ms": 11089.0,
       "thumbnail": "/api/analysis/thumb/DhGnXO1uxxE.jpg",
-      "watched": 0.39571428571428574,
-      "per_profit": 600,
-      "per_profit_watched": 238
+      "watched": 0.3960357142857143,
+      "per_profit": 407,
+      "per_profit_watched": 161,
+      "stayed_seconds": 18.8
     },
     {
       "permalink": "https://www.instagram.com/reel/DhGmZ14ywng/",
       "date": "2026-12-18",
       "caption": "Is time spent on tomatoes wasted?\n\nTomatoes take up a lot of",
-      "views": 376,
-      "profit": 0,
-      "hold": 0.43,
-      "avg_watch_ms": 11958.0,
+      "views": 616,
+      "profit": 1,
+      "hold": 0.483,
+      "avg_watch_ms": 16201.0,
       "thumbnail": "/api/analysis/thumb/DhGmZ14ywng.jpg",
-      "watched": 0.14068235294117648,
-      "per_profit": null,
-      "per_profit_watched": null
+      "watched": 0.19060000000000002,
+      "per_profit": 616,
+      "per_profit_watched": 117,
+      "stayed_seconds": 31.9
     }
   ],
   "medians": {
     "hold": 0.515,
-    "watched": 0.2852571428571429,
+    "stayed_seconds": 19.6,
     "per_profit": 767,
-    "per_profit_watched": 267,
-    "avg_watch_ms": 10810.0
+    "per_profit_watched": 267
   },
   "verdicts": {
     "https://www.instagram.com/reel/Dg-8d3Nu5ki/": {
@@ -108,6 +113,7 @@
       "cta": "unclear"
     }
   },
+  "cta_tags": {},
   "lessons": [
     {
       "text": "Open on a quick how-to the grower can see in the first second.",

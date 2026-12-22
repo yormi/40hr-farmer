@@ -4,7 +4,8 @@
     "hold": 0.553,
     "watched": 0.2436346153846154,
     "per_profit": 1225,
-    "per_profit_watched": 238
+    "per_profit_watched": 238,
+    "avg_watch_ms": 10980.0
   },
   "verdicts": {},
   "lessons": []

@@ -54,6 +54,8 @@ Bandwidth, workload post:
 
 On-screen and caption wording stay fixed across posts; only the spoken bridge varies.
 
+Caption: first line = the post's hook; no "save this", "share this" or "follow" ask anywhere; PROFIT line last.
+
 
 ### After the comment
 

@@ -3,7 +3,7 @@
 ## Rules
 Every post tests 3 parts, one bet each:
 - Hook (on-screen hook + first spoken line) → 3-second hold.
-- Content → average % watched.
+- Content → average seconds watched.
 - CTA → completers per PROFIT comment.
 
 Bets:

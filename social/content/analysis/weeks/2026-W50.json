@@ -31,7 +31,8 @@
     "hold": 0.515,
     "watched": 0.2436346153846154,
     "per_profit": 767,
-    "per_profit_watched": 267
+    "per_profit_watched": 267,
+    "avg_watch_ms": 11030.5
   },
   "verdicts": {
     "https://www.instagram.com/reel/DgyEgZgSomc/": {

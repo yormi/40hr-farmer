@@ -4,69 +4,79 @@
     "per_profit": null,
     "hold": 0.56,
     "watched": 0.23570270270270272,
-    "per_profit_watched": null
+    "per_profit_watched": null,
+    "avg_watch_ms": 9408.5
   },
   {
     "week": "2026-W43",
     "per_profit": null,
     "hold": 0.55,
     "watched": 0.21859375,
-    "per_profit_watched": null
+    "per_profit_watched": null,
+    "avg_watch_ms": 7137
   },
   {
     "week": "2026-W44",
     "per_profit": null,
     "hold": 0.542,
     "watched": 0.2091111111111111,
-    "per_profit_watched": null
+    "per_profit_watched": null,
+    "avg_watch_ms": 16270
   },
   {
     "week": "2026-W45",
     "per_profit": null,
     "hold": 0.549,
     "watched": 0.2978461538461538,
-    "per_profit_watched": null
+    "per_profit_watched": null,
+    "avg_watch_ms": 11790.5
   },
   {
     "week": "2026-W46",
     "per_profit": null,
     "hold": 0.542,
     "watched": 0.2994318181818182,
-    "per_profit_watched": null
+    "per_profit_watched": null,
+    "avg_watch_ms": 12879.0
   },
   {
     "week": "2026-W47",
     "per_profit": null,
     "hold": 0.529,
     "watched": 0.2581785714285714,
-    "per_profit_watched": null
+    "per_profit_watched": null,
+    "avg_watch_ms": 6739.0
   },
   {
     "week": "2026-W48",
     "per_profit": 3781,
     "hold": 0.526,
     "watched": 0.31334146341463415,
-    "per_profit_watched": 1185
+    "per_profit_watched": 1185,
+    "avg_watch_ms": 12513.5
   },
   {
     "week": "2026-W49",
     "per_profit": 300,
     "hold": 0.459,
     "watched": 0.23506521739130437,
-    "per_profit_watched": 73
+    "per_profit_watched": 73,
+    "avg_watch_ms": 10716.5
   },
   {
     "week": "2026-W50",
     "per_profit": 2907,
     "hold": 0.584,
     "watched": 0.41264705882352937,
-    "per_profit_watched": 1200
+    "per_profit_watched": 1200,
+    "avg_watch_ms": 12418.5
   },
   {
     "week": "2026-W51",
     "per_profit": 1225,
     "hold": 0.553,
     "watched": 0.23190322580645162,
-    "per_profit_watched": 238
+    "per_profit_watched": 238,
+    "avg_watch_ms": 10980.0
   }
 ]

@@ -9,7 +9,7 @@ Pick one per part; mark it in the post's bets.
 - On-screen hook as question vs as result
 - 2-second "greenhouse tomatoes" intro visual vs none
 
-## Content (% watched)
+## Content (seconds watched)
 - Story vs numbers breakdown vs myth vs truth
 - Partner farmer's result vs our own farm's
 - One felt number vs no number

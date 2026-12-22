@@ -4,7 +4,7 @@ description: Weekly performance analysis of 40hr Farmer Instagram reels: each po
 ---
 
 ## Success
-- Every reel of the week has hold, % watched, completers per PROFIT.
+- Every reel of the week has hold, seconds watched, completers per PROFIT.
 - Every linked reel's 3 tests have a verdict.
 - 1–3 lessons Guillaume approves, edits or rejects.
 - Lesson approved on 2 different posts → default.
@@ -14,8 +14,8 @@ description: Weekly performance analysis of 40hr Farmer Instagram reels: each po
 | Part | Metric | Source |
 |---|---|---|
 | Hook | 3-s hold = 1 − skip rate | Windsor `media_reel_skip_rate` |
-| Content | % watched = avg watch ÷ reel length | Windsor `media_reel_avg_watch_time`; length from Boréal `media_url` |
-| CTA | `per_profit_watched`: completers per PROFIT comment; completers ≈ views × % watched until a completion count is found | Boréal `meta-publications` (`views`, `profit`) + content metric |
+| Content | Seconds watched = avg watch time (`avg_watch_ms`), whatever the reel length | Windsor `media_reel_avg_watch_time` |
+| CTA | `per_profit_watched`: completers per PROFIT comment; completers ≈ views × % watched (avg watch ÷ reel length, length from Boréal `media_url`) until a completion count is found | Boréal `meta-publications` (`views`, `profit`) |
 | Overall target | views per PROFIT | Boréal `meta-publications` |
 
 - Account `orisha_auto`, reels only. Match on permalink.
@@ -26,6 +26,11 @@ description: Weekly performance analysis of 40hr Farmer Instagram reels: each po
 - Confirmed/refuted: metric ≥ 15% better/worse than baseline, in the bet's direction.
 - Unclear: within 15%, or reel < 48 h old.
 - Bets come from the linked script (`bets_filmed`, else `bets`).
+
+## CTA tag
+- Tag every reel of the week: `time`, `bandwidth` (angles in `40hr-brand/reference/cta.md`), `other` (PROFIT ask, neither angle) or `none` (no PROFIT ask).
+- Source: the linked outline's bridge tag → else the reel's own words.
+- Enough reels per tag → compare their `per_profit_watched` medians in a cta lesson.
 
 ## Lessons
 - From confirmed or refuted tests only; unclear → no lesson.

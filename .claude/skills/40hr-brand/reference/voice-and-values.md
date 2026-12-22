@@ -24,7 +24,7 @@ Governs every piece of copy: landing page, emails, social, sales materials.
 
 Simplifying, example: we couldn't tie a peak vent to extra revenue with real data. So we flipped it: how little does it have to prevent to pay for itself? A handful of prevented problems in the tomato greenhouse was enough. (Exact figures: ask Guillaume before quoting.)
 
-What we do, as Guillaume says it: "We help growers make more profit from their greenhouse tomatoes, so the farm can pay for the life they want."
+What we do, as Guillaume says it: "With growers, we grow more profit from greenhouse tomatoes, so the farm can pay for the life they want."
 
 
 ## Words

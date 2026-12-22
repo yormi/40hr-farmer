@@ -32,6 +32,13 @@ description: Weekly performance analysis of 40hr Farmer Instagram reels: each po
 - Source: the linked outline's bridge tag → else the reel's own words.
 - Enough reels per tag → compare their `per_profit_watched` medians in a cta lesson.
 
+## Script lines
+- Source: retention graph screenshots in `social/content/analysis/phone-screenshots/` → `retention.json`.
+- Loss per line = share of remaining viewers who leave during it, vs the average of the other reels over the same seconds.
+- `better` / `worse`: ≥ 15% off that average and ≥ 1 point of all viewers.
+- `few` (don't judge): under 10% still watching, or fewer than 2 other reels that long.
+- Content and hook lessons may quote `better` / `worse` lines as evidence.
+
 ## Lessons
 - From confirmed or refuted tests only; unclear → no lesson.
 - One action for the next post, under 20 words; `part` = hook, content or cta.

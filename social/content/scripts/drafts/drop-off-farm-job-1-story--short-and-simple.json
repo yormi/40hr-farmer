@@ -1,5 +1,5 @@
 {
-  "step": 4,
+  "step": 5,
   "stage": "script",
   "talk_notes": [
     {
@@ -921,10 +921,11 @@
     {
       "id": "cta",
       "name": "CTA",
-      "picked": 1,
+      "picked": 2,
       "versions": [
         "Comment PROFIT to see how much income your own tomatoes can replace. It's a few quick questions in your DMs, for a ballpark on your farm.",
-        "To see how much income your own tomatoes can replace: Comment PROFIT, answer a few quick questions in your DMs and get a ballpark for your farm."
+        "To see how much income your own tomatoes can replace: Comment PROFIT, answer a few quick questions in your DMs and get a ballpark for your farm.",
+        "To see how much income your own tomatoes can replace, comment PROFIT. Answer a few quick questions in your DMs. You'll get a ballpark for your farm."
       ]
     }
   ],
@@ -999,14 +1000,16 @@
     "content": "The same idea cut to its shortest version, under a minute, beats the longer scripts: higher average % watched.",
     "cta": "Starting with \"Comment PROFIT\" beats starting with a question: the ask is clear right away, so more completers per comment."
   },
-  "proposals": [
-    {
-      "section": "cta",
-      "after": "To see how much income your own tomatoes can replace, comment PROFIT. Answer a few quick questions in your DMs. You'll get a ballpark for your farm.",
-      "why": "One long sentence becomes three short spoken ones",
-      "kind": "sharpen",
-      "before": "To see how much income your own tomatoes can replace: Comment PROFIT, answer a few quick questions in your DMs and get a ballpark for your farm."
-    }
-  ],
-  "reviewed": "sharpen"
+  "proposals": [],
+  "reviewed": "sharpen",
+  "hook_bets": {
+    "Could tomatoes replace your off-farm job?": "Question about the grower's own case beats a statement: 3-second hold above median.",
+    "Farming around an off-farm job?": "lesson #14: Screen says the same thing as the first spoken words (working off the farm): 3-second hold above median, more still watching at 5 s than the 29% of the last off-farm job reel.",
+    "Quit your job with greenhouse tomatoes": "lesson #1: Re-test the how-to default, outcome and crop named in the first second: 3-second hold beats the question hooks."
+  },
+  "hook_options": [
+    "Could tomatoes replace your off-farm job?",
+    "Farming around an off-farm job?",
+    "Quit your job with greenhouse tomatoes"
+  ]
 }

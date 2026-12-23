@@ -57,23 +57,23 @@
   },
   {
     "week": "2026-W50",
-    "per_profit": 2917,
+    "per_profit": 2924,
     "hold": 0.584,
     "stayed_seconds": 22.9,
-    "per_profit_watched": 1201
+    "per_profit_watched": 1205
   },
   {
     "week": "2026-W51",
-    "per_profit": 571,
+    "per_profit": 581,
     "hold": 0.554,
-    "stayed_seconds": 23.7,
-    "per_profit_watched": 155
+    "stayed_seconds": 23.6,
+    "per_profit_watched": 157
   },
   {
     "week": "2026-W52",
     "per_profit": null,
-    "hold": null,
-    "stayed_seconds": null,
+    "hold": 0.42,
+    "stayed_seconds": 32.9,
     "per_profit_watched": null
   }
 ]

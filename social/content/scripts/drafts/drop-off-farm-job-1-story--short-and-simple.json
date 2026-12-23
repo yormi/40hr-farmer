@@ -1,5 +1,5 @@
 {
-  "step": 3,
+  "step": 4,
   "stage": "script",
   "talk_notes": [
     {
@@ -870,7 +870,7 @@
     {
       "id": "opening",
       "name": "Opening",
-      "picked": 6,
+      "picked": 7,
       "versions": [
         "Working off the farm to pay the mortgage? A lot of growers I've talked with lately are. I work two jobs too, and the farm always waits.",
         "Working off the farm to pay the mortgage? Many growers I've talked with lately are. I work two jobs too, and the farm always waits.",
@@ -878,7 +878,8 @@
         "I'd need 200 bed feet of tomatoes to replace the job.",
         "Say my off-farm job pays $20,000 a year. I'd need to focus on 200 bed feet of tomatoes to quit.",
         "Say my off-farm job pays $20,000 a year. I need to focus on 200 bed feet of tomatoes to quit.",
-        "Say my off-farm job pays $20,000 a year. To quit, I'd focus on 200 bed feet of greenhouse tomatoes."
+        "Say my off-farm job pays $20,000 a year. To quit, I'd focus on 200 bed feet of greenhouse tomatoes.",
+        "Say my off-farm job pays $20,000 a year. To quit, I'd focus on just 200 bed feet of greenhouse tomatoes."
       ]
     },
     {
@@ -910,7 +911,7 @@
     {
       "id": "greenhouse-space",
       "name": "Greenhouse space",
-      "picked": 9,
+      "picked": 11,
       "versions": [
         "At $5 a pound, that's a third of a 30 by 96 foot greenhouse to replace the job.",
         "At $5 a pound, I'd need a third of a 30 by 100 foot greenhouse to replace the job.",
@@ -921,7 +922,9 @@
         "At $5 a pound, I only have to improve 200 bed feet of tomato to quit my job. I don't have the pressure to be perfect on the rest of the farm.",
         "At $5 a pound, the extra tomatoes from those 200 bed feet would pay that cost and replace my $20,000. The rest of the farm wouldn't have to be perfect.",
         "At $5 a pound, the extra tomatoes is enough to pay the extra costs and replace my $20,000. The rest of the farm wouldn't have to be perfect.",
-        "At $5 a pound, the extra tomatoes is enough to pay the extra costs and replace my $20,000. And I can drop the pressure to perfect the rest of the farm."
+        "At $5 a pound, the extra tomatoes is enough to pay the extra costs and replace my $20,000. And I can drop the pressure to perfect the rest of the farm.",
+        "At $5 a pound, the extra tomatoes is enough to pay the extra cost and replace my $20,000. And I can drop the pressure to perfect the rest of the farm.",
+        "At $5 a pound, the extra tomatoes would be enough to pay the extra cost and replace my $20,000. And I could drop the pressure to perfect the rest of the farm."
       ]
     },
     {
@@ -1019,14 +1022,35 @@
   },
   "proposals": [
     {
+      "section": "job-income",
+      "after": "I wouldn't fix the whole farm. I'd grow more profit from those few beds.",
+      "why": "Cuts filler; the $20,000 goal is already set.",
+      "kind": "sharpen",
+      "before": "I wouldn't try to fix the whole farm. I'd replace that income by growing more profit from those few beds."
+    },
+    {
+      "section": "yield-gap",
+      "after": "I believe most growers can pick four times more tomatoes from the same beds, in the first year. It costs $3 more per square foot, in propane and labor.",
+      "why": "Said as your belief, not a promise.",
+      "kind": "sharpen",
+      "before": "Most growers can pick four times more tomatoes off the same beds, in the first year. That costs $3 more per square foot, in propane and labor."
+    },
+    {
       "section": "greenhouse-space",
-      "after": "At $5 a pound, the extra tomatoes would be enough to pay those extra costs and replace my $20,000. And I could drop the pressure to perfect the rest of the farm.",
-      "why": "Fixes \"tomatoes is\"; hypothetical plan stays in would/could.",
-      "kind": "check",
-      "before": "At $5 a pound, the extra tomatoes is enough to pay the extra costs and replace my $20,000. And I can drop the pressure to perfect the rest of the farm."
+      "after": "At $5 a pound, the extra tomatoes would pay that extra cost and replace my $20,000. And I could stop trying to perfect the rest of the farm.",
+      "why": "Fewer words, plainer ending.",
+      "kind": "sharpen",
+      "before": "At $5 a pound, the extra tomatoes would be enough to pay the extra cost and replace my $20,000. And I could drop the pressure to perfect the rest of the farm."
+    },
+    {
+      "section": "cta",
+      "after": "Comment PROFIT to see how much income your own tomatoes can replace. Answer a few quick questions in your DMs, and you'll get a ballpark for your farm.",
+      "why": "Ask comes first, matching your CTA bet.",
+      "kind": "sharpen",
+      "before": "To see how much income your own tomatoes can replace, comment PROFIT. Answer a few quick questions in your DMs. You'll get a ballpark for your farm."
     }
   ],
-  "reviewed": "check",
+  "reviewed": "sharpen",
   "hook_bets": {
     "Could tomatoes replace your off-farm job?": "Naming tomatoes and the payoff beats naming only the situation: more greenhouse tomato growers stay past 3 seconds.",
     "Farming around an off-farm job?": "lesson #14: Screen says the same thing as the first spoken words (working off the farm): 3-second hold above median, more still watching at 5 s than the 29% of the last off-farm job reel.",

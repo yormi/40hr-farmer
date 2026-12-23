@@ -998,18 +998,22 @@
   "chosen": 0,
   "bets": {
     "content": "The same idea cut to its shortest version, under a minute, beats the longer scripts: higher average % watched.",
-    "cta": "Starting with \"Comment PROFIT\" beats starting with a question: the ask is clear right away, so more completers per comment."
+    "cta": "Starting with \"Comment PROFIT\" beats starting with a question: the ask is clear right away, so more completers per comment.",
+    "hook": "lesson #14: Screen says the same thing as the first spoken words (working off the farm): 3-second hold above median, more still watching at 5 s than the 29% of the last off-farm job reel."
   },
   "proposals": [],
   "reviewed": "sharpen",
   "hook_bets": {
-    "Could tomatoes replace your off-farm job?": "Question about the grower's own case beats a statement: 3-second hold above median.",
+    "Could tomatoes replace your off-farm job?": "Naming tomatoes and the payoff beats naming only the situation: more greenhouse tomato growers stay past 3 seconds.",
     "Farming around an off-farm job?": "lesson #14: Screen says the same thing as the first spoken words (working off the farm): 3-second hold above median, more still watching at 5 s than the 29% of the last off-farm job reel.",
-    "Quit your job with greenhouse tomatoes": "lesson #1: Re-test the how-to default, outcome and crop named in the first second: 3-second hold beats the question hooks."
+    "Quit your job with greenhouse tomatoes": "lesson #1: Re-test the how-to default, outcome and crop named in the first second: 3-second hold beats the question hooks.",
+    "Still farming around a day job?": "\"Still\" beats the neutral question: growers tired of two jobs feel seen, 3-second hold above median.",
+    "Off-farm job paying the mortgage?": "lesson #14: screen matches the first spoken words (job, mortgage): 3-second hold above the 'Want to quit your off-farm job?' reel."
   },
   "hook_options": [
-    "Could tomatoes replace your off-farm job?",
-    "Farming around an off-farm job?",
-    "Quit your job with greenhouse tomatoes"
-  ]
+    "Still farming around a day job?",
+    "Off-farm job paying the mortgage?",
+    "Farming around an off-farm job?"
+  ],
+  "screen_hook": "Farming around an off-farm job?"
 }

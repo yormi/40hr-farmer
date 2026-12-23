@@ -36,7 +36,7 @@ Why we do it: [strategy/instagram-posts.md](../../strategy/instagram-posts.md). 
 
 
 1. [x] Computer side of the "Reels" sync.
-2. [ ] Phone: create `DCIM/Reels` → accept "Reels" in Syncthing → set it as Open Camera's save location.
+2. [x] Phone: create `DCIM/Reels` → accept "Reels" in Syncthing → set it as Open Camera's save location.
 3. [ ] Film one test clip from the Prompter, with one line missed and repeated.
 4. [ ] Test matching and cutting on that clip.
 5. [ ] Keep all 3 on-screen hooks in the Scripting app, instead of picking one.

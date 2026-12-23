@@ -883,12 +883,13 @@
     {
       "id": "job-income",
       "name": "Job income",
-      "picked": 3,
+      "picked": 4,
       "versions": [
         "Say I need $20,000 to quit. I'd get it from a few beds of greenhouse tomatoes, not the whole farm.",
         "Say my off-farm job pays $20,000 a year. To quit, I'd make that profit from a few beds of greenhouse tomatoes, not the whole farm.",
         "To quit, I'd make that profit from a few beds of greenhouse tomatoes, not the whole farm.",
-        "To replace the income, I'd make that in profit from a few beds of greenhouse tomatoes, not the whole farm."
+        "To replace the income, I'd make that in profit from a few beds of greenhouse tomatoes, not the whole farm.",
+        "To replace that income, I'd grow more profit from a few beds of greenhouse tomatoes, not the whole farm."
       ]
     },
     {
@@ -907,14 +908,15 @@
     {
       "id": "greenhouse-space",
       "name": "Greenhouse space",
-      "picked": 5,
+      "picked": 6,
       "versions": [
         "At $5 a pound, that's a third of a 30 by 96 foot greenhouse to replace the job.",
         "At $5 a pound, I'd need a third of a 30 by 100 foot greenhouse to replace the job.",
         "At $5 a pound, I'd need about 200 bed feet of tomatoes to replace the job.",
         "At $5 a pound, I'd need 200 bed feet of tomatoes to replace the job.",
         "If I get  $5 a pound, that means I only have 200 bed feet of tomato to improve on the whole farm.",
-        "If I get $5 a pound, that means I only have 200 bed feet of tomato to improve on the whole farm to quit my job."
+        "If I get $5 a pound, that means I only have 200 bed feet of tomato to improve on the whole farm to quit my job.",
+        "At $5 a pound, I only have to improve 200 bed feet of tomato to quit my job. I don't have the pressure to be perfect on the rest of the farm."
       ]
     },
     {
@@ -1012,30 +1014,37 @@
   },
   "proposals": [
     {
-      "section": "job-income",
-      "after": "To replace that income, I'd grow more profit from a few beds of greenhouse tomatoes, not the whole farm.",
-      "why": "\"Make that in profit\" is hard to follow aloud.",
+      "section": "opening",
+      "after": "Say my off-farm job pays $20,000 a year. To quit, I'd focus on 200 bed feet of greenhouse tomatoes.",
+      "why": "Hypothetical tense; says greenhouse upfront; clearer link to quitting.",
       "kind": "check",
-      "before": "To replace the income, I'd make that in profit from a few beds of greenhouse tomatoes, not the whole farm."
+      "before": "Say my off-farm job pays $20,000 a year. I need to focus on 200 bed feet of tomatoes to quit."
+    },
+    {
+      "section": "job-income",
+      "after": "I wouldn't try to fix the whole farm. I'd replace that income by growing more profit from those few beds.",
+      "why": "Follows from opening; \"those beds\" ties back.",
+      "kind": "check",
+      "before": "To replace that income, I'd grow more profit from a few beds of greenhouse tomatoes, not the whole farm."
     },
     {
       "section": "yield-gap",
-      "after": "I'd do it by picking more off those same beds. I believe going from 1.5 to 6 pounds per square foot is doable in one year, for about $3 more per square foot in propane and labor.",
-      "why": "Links beats; belief instead of claim about most growers.",
+      "after": "I believe many growers can pick four times more tomatoes off the same beds, in the first year. It would cost about $3 more per square foot, in propane and labor.",
+      "why": "Generalized claim becomes your belief; cost turns hypothetical.",
       "kind": "check",
       "before": "Most growers can pick four times more tomatoes off the same beds, in the first year. That costs $3 more per square foot, in propane and labor."
     },
     {
       "section": "greenhouse-space",
-      "after": "At $5 a pound, the extra tomatoes from 200 bed feet would bring in about $20,000 in profit. That's my off-farm job covered.",
-      "why": "Closes the math; fixes tense and \"only have\" confusion.",
+      "after": "At $5 a pound, the extra tomatoes from those 200 bed feet would pay that cost and replace my $20,000. The rest of the farm wouldn't have to be perfect.",
+      "why": "Connects yield, cost and income; fixes tense jump.",
       "kind": "check",
-      "before": "If I get $5 a pound, that means I only have 200 bed feet of tomato to improve on the whole farm to quit my job."
+      "before": "At $5 a pound, I only have to improve 200 bed feet of tomato to quit my job. I don't have the pressure to be perfect on the rest of the farm."
     },
     {
       "section": "bridge",
-      "after": "",
-      "why": "Teleprompter would show \"...\"; script flows without it.",
+      "after": "That's my example. Your job, your beds and your price will give you a different number.",
+      "why": "Placeholder filled; makes \"I\" to \"you\" switch deliberate.",
       "kind": "check",
       "before": "..."
     }

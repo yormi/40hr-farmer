@@ -992,5 +992,36 @@
   "bets": {
     "content": "The same idea cut to its shortest version, under a minute, beats the longer scripts: higher average % watched.",
     "cta": "Starting with \"Comment PROFIT\" beats starting with a question: the ask is clear right away, so more completers per comment."
-  }
+  },
+  "proposals": [
+    {
+      "section": "job-income",
+      "after": "Say my off-farm job pays $20,000 a year. To quit, I'd make that profit from a few beds of greenhouse tomatoes, not the whole farm.",
+      "why": "\"$20,000 to quit\" sounded like one-time savings",
+      "kind": "check",
+      "before": "Say I need $20,000 to quit. I'd get it from a few beds of greenhouse tomatoes, not the whole farm."
+    },
+    {
+      "section": "yield-gap",
+      "after": "From what I've seen, most growers can pick four times more tomatoes off the same beds, in the first year. That usually costs $3 more per square foot, in propane and labor.",
+      "why": "Cold viewer would ask what the $3 pays for",
+      "kind": "check",
+      "before": "From what I've seen, most growers can pick four times more tomatoes off the same beds, in the first year. That usually costs $3 more per square foot."
+    },
+    {
+      "section": "greenhouse-space",
+      "after": "So if I sell at $5 a pound, I'd need 200 bed feet at that higher yield to replace the job.",
+      "why": "Bed feet; clarifies \"that's\"; keeps hypothetical \"I'd\"",
+      "kind": "check",
+      "before": "At $5 a pound, that's a third of a 30 by 96 foot greenhouse to replace the job."
+    },
+    {
+      "section": "bridge",
+      "after": "Obviously, for your farm, it depends on your price, your season, and if your customers can buy the extra 4,500 pounds.",
+      "why": "Marks I-to-you switch; ties pounds to higher yield",
+      "kind": "check",
+      "before": "Obviously, it depends on your price, your season, and if your customers can buy 4,500 more pounds."
+    }
+  ],
+  "reviewed": "check"
 }

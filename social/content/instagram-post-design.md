@@ -37,8 +37,8 @@ Why we do it: [strategy/instagram-posts.md](../../strategy/instagram-posts.md). 
 
 1. [x] Computer side of the "Reels" sync.
 2. [x] Phone: create `DCIM/Reels` → accept "Reels" in Syncthing → set it as Open Camera's save location.
-3. [ ] Film one test clip from the Prompter, with one line missed and repeated.
-4. [ ] Test matching and cutting on that clip.
+3. [x] Film one test clip from the Prompter, with one line missed and repeated.
+4. [x] Test matching and cutting on that clip. Prototype: `edited-reels/prototype/` (git-ignored).
 5. [ ] Keep all 3 on-screen hooks in the Scripting app, instead of picking one.
 6. [ ] Build the Edit page.
 7. [ ] Post the first 3 trial reels from the post app.
@@ -48,7 +48,7 @@ Why we do it: [strategy/instagram-posts.md](../../strategy/instagram-posts.md). 
 ## To confirm
 
 
-- [ ] Does matching clips to the script work on real footage?
+- [x] Does matching clips to the script work on real footage? Yes, Dec 23: 10 of 10 lines, quiet room. Greenhouse noise untested.
 - [x] Can Windsor upload a reel without picking the file by hand? Yes, tested Dec 23 with a dummy video, not published.
 - [ ] Is there enough Drive space for raw clips?
 - [ ] Does Instagram cut the reach of 3 near-identical trial reels posted the same day? One gets far less reach than the others → stagger the next batch.
@@ -89,6 +89,7 @@ FOLDER/
 Missing for the Edit page:
 
 - Matching to the script, on-screen hook, on-screen CTA
+- Its subtitles don't show on this computer (libass draws no text) → draw text as images with Pillow, as in the prototype.
 - Caption timing is estimated from the length of each script line. Accurate captions need speech recognition.
 - It has no speech recognition. This computer does: faster-whisper, already used by Analysis.
 - It cuts silence only. It doesn't find retakes or rambling. Speech recognition would make that possible.

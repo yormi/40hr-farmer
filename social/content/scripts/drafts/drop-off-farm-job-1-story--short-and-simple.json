@@ -1,5 +1,5 @@
 {
-  "step": 3,
+  "step": 4,
   "stage": "script",
   "talk_notes": [
     {
@@ -880,45 +880,51 @@
     {
       "id": "job-income",
       "name": "Job income",
-      "picked": 0,
+      "picked": 1,
       "versions": [
-        "Say I need $20,000 to quit. I'd get it from a few beds of greenhouse tomatoes, not the whole farm."
+        "Say I need $20,000 to quit. I'd get it from a few beds of greenhouse tomatoes, not the whole farm.",
+        "Say my off-farm job pays $20,000 a year. To quit, I'd make that profit from a few beds of greenhouse tomatoes, not the whole farm."
       ]
     },
     {
       "id": "yield-gap",
       "name": "Yield gap",
-      "picked": 3,
+      "picked": 4,
       "versions": [
         "Most growers I see get 1 to 2 pounds per square foot. I believe we can go from 1 to 6 in one year, for $3 more per square foot.",
         "Most growers I see get 1 to 2 pounds per square foot. I believe we can go from 1 to 6 in one year. That usually costs $3 more per square foot.",
         "I believe most growers can pick four times more tomatoes off the same beds, in the first year. That usually costs $3 more per square foot.",
-        "From what I've seen, most growers can pick four times more tomatoes off the same beds, in the first year. That usually costs $3 more per square foot."
+        "From what I've seen, most growers can pick four times more tomatoes off the same beds, in the first year. That usually costs $3 more per square foot.",
+        "From what I've seen, most growers can pick four times more tomatoes off the same beds, in the first year. That usually costs $3 more per square foot, in propane and labor."
       ]
     },
     {
       "id": "greenhouse-space",
       "name": "Greenhouse space",
-      "picked": 0,
+      "picked": 2,
       "versions": [
-        "At $5 a pound, that's a third of a 30 by 96 foot greenhouse to replace the job."
+        "At $5 a pound, that's a third of a 30 by 96 foot greenhouse to replace the job.",
+        "At $5 a pound, I'd need a third of a 30 by 100 foot greenhouse to replace the job.",
+        "At $5 a pound, I'd need about 200 bed feet of tomatoes to replace the job."
       ]
     },
     {
       "id": "bridge",
       "name": "Bridge",
-      "picked": 1,
+      "picked": 2,
       "versions": [
         "Obviously, it depends on your price, your season, and if your customers can buy 5,000 more pounds.",
-        "Obviously, it depends on your price, your season, and if your customers can buy 4,500 more pounds."
+        "Obviously, it depends on your price, your season, and if your customers can buy 4,500 more pounds.",
+        "..."
       ]
     },
     {
       "id": "cta",
       "name": "CTA",
-      "picked": 0,
+      "picked": 1,
       "versions": [
-        "Comment PROFIT to see how much income your own tomatoes can replace. It's a few quick questions in your DMs, for a ballpark on your farm."
+        "Comment PROFIT to see how much income your own tomatoes can replace. It's a few quick questions in your DMs, for a ballpark on your farm.",
+        "To see how much income your own tomatoes can replace: Comment PROFIT, answer a few quick questions in your DMs and get a ballpark for your farm."
       ]
     }
   ],
@@ -995,33 +1001,12 @@
   },
   "proposals": [
     {
-      "section": "job-income",
-      "after": "Say my off-farm job pays $20,000 a year. To quit, I'd make that profit from a few beds of greenhouse tomatoes, not the whole farm.",
-      "why": "\"$20,000 to quit\" sounded like one-time savings",
-      "kind": "check",
-      "before": "Say I need $20,000 to quit. I'd get it from a few beds of greenhouse tomatoes, not the whole farm."
-    },
-    {
-      "section": "yield-gap",
-      "after": "From what I've seen, most growers can pick four times more tomatoes off the same beds, in the first year. That usually costs $3 more per square foot, in propane and labor.",
-      "why": "Cold viewer would ask what the $3 pays for",
-      "kind": "check",
-      "before": "From what I've seen, most growers can pick four times more tomatoes off the same beds, in the first year. That usually costs $3 more per square foot."
-    },
-    {
-      "section": "greenhouse-space",
-      "after": "So if I sell at $5 a pound, I'd need 200 bed feet at that higher yield to replace the job.",
-      "why": "Bed feet; clarifies \"that's\"; keeps hypothetical \"I'd\"",
-      "kind": "check",
-      "before": "At $5 a pound, that's a third of a 30 by 96 foot greenhouse to replace the job."
-    },
-    {
-      "section": "bridge",
-      "after": "Obviously, for your farm, it depends on your price, your season, and if your customers can buy the extra 4,500 pounds.",
-      "why": "Marks I-to-you switch; ties pounds to higher yield",
-      "kind": "check",
-      "before": "Obviously, it depends on your price, your season, and if your customers can buy 4,500 more pounds."
+      "section": "cta",
+      "after": "To see how much income your own tomatoes can replace, comment PROFIT. Answer a few quick questions in your DMs. You'll get a ballpark for your farm.",
+      "why": "One long sentence becomes three short spoken ones",
+      "kind": "sharpen",
+      "before": "To see how much income your own tomatoes can replace: Comment PROFIT, answer a few quick questions in your DMs and get a ballpark for your farm."
     }
   ],
-  "reviewed": "check"
+  "reviewed": "sharpen"
 }

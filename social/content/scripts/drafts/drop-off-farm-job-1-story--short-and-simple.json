@@ -1,5 +1,5 @@
 {
-  "step": 4,
+  "step": 3,
   "stage": "script",
   "talk_notes": [
     {
@@ -870,45 +870,51 @@
     {
       "id": "opening",
       "name": "Opening",
-      "picked": 3,
+      "picked": 5,
       "versions": [
         "Working off the farm to pay the mortgage? A lot of growers I've talked with lately are. I work two jobs too, and the farm always waits.",
         "Working off the farm to pay the mortgage? Many growers I've talked with lately are. I work two jobs too, and the farm always waits.",
         "Working off the farm to pay the mortgage? Many growers I've talked with lately are. I work two jobs too, and farm projects always take way more time than I want.",
-        "I'd need 200 bed feet of tomatoes to replace the job."
+        "I'd need 200 bed feet of tomatoes to replace the job.",
+        "Say my off-farm job pays $20,000 a year. I'd need to focus on 200 bed feet of tomatoes to quit.",
+        "Say my off-farm job pays $20,000 a year. I need to focus on 200 bed feet of tomatoes to quit."
       ]
     },
     {
       "id": "job-income",
       "name": "Job income",
-      "picked": 2,
+      "picked": 3,
       "versions": [
         "Say I need $20,000 to quit. I'd get it from a few beds of greenhouse tomatoes, not the whole farm.",
         "Say my off-farm job pays $20,000 a year. To quit, I'd make that profit from a few beds of greenhouse tomatoes, not the whole farm.",
-        "To quit, I'd make that profit from a few beds of greenhouse tomatoes, not the whole farm."
+        "To quit, I'd make that profit from a few beds of greenhouse tomatoes, not the whole farm.",
+        "To replace the income, I'd make that in profit from a few beds of greenhouse tomatoes, not the whole farm."
       ]
     },
     {
       "id": "yield-gap",
       "name": "Yield gap",
-      "picked": 4,
+      "picked": 5,
       "versions": [
         "Most growers I see get 1 to 2 pounds per square foot. I believe we can go from 1 to 6 in one year, for $3 more per square foot.",
         "Most growers I see get 1 to 2 pounds per square foot. I believe we can go from 1 to 6 in one year. That usually costs $3 more per square foot.",
         "I believe most growers can pick four times more tomatoes off the same beds, in the first year. That usually costs $3 more per square foot.",
         "From what I've seen, most growers can pick four times more tomatoes off the same beds, in the first year. That usually costs $3 more per square foot.",
-        "From what I've seen, most growers can pick four times more tomatoes off the same beds, in the first year. That usually costs $3 more per square foot, in propane and labor."
+        "From what I've seen, most growers can pick four times more tomatoes off the same beds, in the first year. That usually costs $3 more per square foot, in propane and labor.",
+        "Most growers can pick four times more tomatoes off the same beds, in the first year. That costs $3 more per square foot, in propane and labor."
       ]
     },
     {
       "id": "greenhouse-space",
       "name": "Greenhouse space",
-      "picked": 3,
+      "picked": 5,
       "versions": [
         "At $5 a pound, that's a third of a 30 by 96 foot greenhouse to replace the job.",
         "At $5 a pound, I'd need a third of a 30 by 100 foot greenhouse to replace the job.",
         "At $5 a pound, I'd need about 200 bed feet of tomatoes to replace the job.",
-        "At $5 a pound, I'd need 200 bed feet of tomatoes to replace the job."
+        "At $5 a pound, I'd need 200 bed feet of tomatoes to replace the job.",
+        "If I get  $5 a pound, that means I only have 200 bed feet of tomato to improve on the whole farm.",
+        "If I get $5 a pound, that means I only have 200 bed feet of tomato to improve on the whole farm to quit my job."
       ]
     },
     {
@@ -1004,8 +1010,37 @@
     "cta": "Starting with \"Comment PROFIT\" beats starting with a question: the ask is clear right away, so more completers per comment.",
     "hook": "lesson #14: screen matches the first spoken words (job, mortgage): 3-second hold above the 'Want to quit your off-farm job?' reel."
   },
-  "proposals": [],
-  "reviewed": "sharpen",
+  "proposals": [
+    {
+      "section": "job-income",
+      "after": "To replace that income, I'd grow more profit from a few beds of greenhouse tomatoes, not the whole farm.",
+      "why": "\"Make that in profit\" is hard to follow aloud.",
+      "kind": "check",
+      "before": "To replace the income, I'd make that in profit from a few beds of greenhouse tomatoes, not the whole farm."
+    },
+    {
+      "section": "yield-gap",
+      "after": "I'd do it by picking more off those same beds. I believe going from 1.5 to 6 pounds per square foot is doable in one year, for about $3 more per square foot in propane and labor.",
+      "why": "Links beats; belief instead of claim about most growers.",
+      "kind": "check",
+      "before": "Most growers can pick four times more tomatoes off the same beds, in the first year. That costs $3 more per square foot, in propane and labor."
+    },
+    {
+      "section": "greenhouse-space",
+      "after": "At $5 a pound, the extra tomatoes from 200 bed feet would bring in about $20,000 in profit. That's my off-farm job covered.",
+      "why": "Closes the math; fixes tense and \"only have\" confusion.",
+      "kind": "check",
+      "before": "If I get $5 a pound, that means I only have 200 bed feet of tomato to improve on the whole farm to quit my job."
+    },
+    {
+      "section": "bridge",
+      "after": "",
+      "why": "Teleprompter would show \"...\"; script flows without it.",
+      "kind": "check",
+      "before": "..."
+    }
+  ],
+  "reviewed": "check",
   "hook_bets": {
     "Could tomatoes replace your off-farm job?": "Naming tomatoes and the payoff beats naming only the situation: more greenhouse tomato growers stay past 3 seconds.",
     "Farming around an off-farm job?": "lesson #14: Screen says the same thing as the first spoken words (working off the farm): 3-second hold above median, more still watching at 5 s than the 29% of the last off-farm job reel.",

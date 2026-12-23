@@ -4,7 +4,7 @@
       "permalink": "https://www.instagram.com/reel/DhQz5AjRj0v/",
       "date": "2026-12-22",
       "caption": "Are you sure about your tomato spacing?\n\nUndershooting can c",
-      "views": 942,
+      "views": 979,
       "profit": 0,
       "hold": 0.42,
       "avg_watch_ms": 14692.0,
@@ -18,10 +18,16 @@
   "medians": {
     "hold": 0.552,
     "stayed_seconds": 22.9,
-    "per_profit": 581,
+    "per_profit": 583,
     "per_profit_watched": 157
   },
-  "verdicts": {},
+  "verdicts": {
+    "https://www.instagram.com/reel/DhQz5AjRj0v/": {
+      "hook": "unclear",
+      "content": "unclear",
+      "cta": "unclear"
+    }
+  },
   "cta_tags": {
     "https://www.instagram.com/reel/DhQz5AjRj0v/": "other"
   },

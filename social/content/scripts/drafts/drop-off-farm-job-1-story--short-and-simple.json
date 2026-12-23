@@ -1039,5 +1039,11 @@
     "Farming around an off-farm job?"
   ],
   "screen_hook": "Off-farm job paying the mortgage?",
-  "finished": "2026-12-23"
+  "finished": "2026-12-23",
+  "filmed": "2026-12-23",
+  "bets_filmed": {
+    "hook": "lesson #14: screen matches the first spoken words (off-farm job), with the mortgage on screen only: 3-second hold above the 'Want to quit your off-farm job?' reel.",
+    "content": "The same idea cut to its shortest version, under a minute, beats the longer scripts: higher average % watched.",
+    "cta": "Starting with \"Comment PROFIT\" beats starting with a question: the ask is clear right away, so more completers per comment."
+  }
 }

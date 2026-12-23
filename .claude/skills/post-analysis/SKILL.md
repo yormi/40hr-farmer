@@ -38,6 +38,10 @@ description: Weekly performance analysis of 40hr Farmer Instagram reels: each po
 - `better` / `worse`: ≥ 15% off that average and ≥ 1 point of all viewers.
 - `few` (don't judge): under 10% still watching, or fewer than 2 other reels that long.
 - Content and hook lessons may quote `better` / `worse` lines as evidence.
+- Judge drops by beat; `better` / `worse` lines only locate them.
+- Drop during a beat → check the beat before it too.
+- Long reel → judge content by loss per beat, not `stayed_seconds` alone.
+- Content and hook lessons → name the beat, its time and viewers lost.
 
 ## Lessons
 - From confirmed or refuted tests only; unclear → no lesson.

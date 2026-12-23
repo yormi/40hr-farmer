@@ -57,7 +57,7 @@
         "date": "2026-12-09"
       }
     ],
-    "topic": "Planting"
+    "topic": "Seedlings"
   },
   {
     "id": "q4",
@@ -84,6 +84,13 @@
         "contact_id": "borupITrNdmB2ZtC4",
         "subject": "Re: Partnership help request",
         "date": "2026-12-16"
+      },
+      {
+        "quote": "If that is not enough light, could I hang two fixtures beside each other for a six flats (1 and 1/2 flats wide)?",
+        "email_id": "borTOSPocFHHLBApa",
+        "contact_id": "b1d68a5f-22dc-4812-b73c-3d6de3f690d5",
+        "subject": "Re: Lighting and heating questions",
+        "date": "2026-12-21"
       }
     ],
     "topic": "Lighting"
@@ -373,6 +380,13 @@
         "contact_id": "bornfmHo1SCzs740E",
         "subject": "Re: Partnership help request",
         "date": "2026-12-16"
+      },
+      {
+        "quote": "That would mean running a propane line the length of the greenhouse, which is a significant expense, so if it is not essential…?",
+        "email_id": "borTOSPocFHHLBApa",
+        "contact_id": "b1d68a5f-22dc-4812-b73c-3d6de3f690d5",
+        "subject": "Re: Lighting and heating questions",
+        "date": "2026-12-21"
       }
     ],
     "topic": "Heating"
@@ -477,6 +491,13 @@
         "contact_id": "09351bf9-3089-4e23-b54e-6d4aac0ee301",
         "subject": "Re: 🍅 Time to work on Tomatoes",
         "date": "2026-12-16"
+      },
+      {
+        "quote": "Please let me know your thoughts or if you have any suggestions.",
+        "email_id": "borw5eqxVVqloPGAB",
+        "contact_id": "09351bf9-3089-4e23-b54e-6d4aac0ee301",
+        "subject": "Re: 🍅 Time to work on Tomatoes",
+        "date": "2026-12-18"
       }
     ],
     "topic": "Planting"
@@ -492,6 +513,13 @@
         "contact_id": "09351bf9-3089-4e23-b54e-6d4aac0ee301",
         "subject": "Re: 🍅 Time to work on Tomatoes",
         "date": "2026-12-16"
+      },
+      {
+        "quote": "What are your thoughts on this layout?",
+        "email_id": "borw5eqxVVqloPGAB",
+        "contact_id": "09351bf9-3089-4e23-b54e-6d4aac0ee301",
+        "subject": "Re: 🍅 Time to work on Tomatoes",
+        "date": "2026-12-18"
       }
     ],
     "topic": "Planting"
@@ -507,6 +535,13 @@
         "contact_id": "09351bf9-3089-4e23-b54e-6d4aac0ee301",
         "subject": "Re: 🍅 Time to work on Tomatoes",
         "date": "2026-12-16"
+      },
+      {
+        "quote": "What's the recommended layout and spacing for the wire?",
+        "email_id": "borw5eqxVVqloPGAB",
+        "contact_id": "09351bf9-3089-4e23-b54e-6d4aac0ee301",
+        "subject": "Re: 🍅 Time to work on Tomatoes",
+        "date": "2026-12-18"
       }
     ],
     "topic": "Trellising"
@@ -552,6 +587,110 @@
         "contact_id": "b3e7925d-978a-4702-84f6-16589b812dbc",
         "subject": "Re: Fertigation",
         "date": "2026-12-14"
+      }
+    ],
+    "topic": "Irrigation"
+  },
+  {
+    "id": "q24",
+    "question": "How long should I solarize the soil before transplanting?",
+    "added": "2026-12-23",
+    "mentions": [
+      {
+        "quote": "Also, how long would you recommend for solarization with no heat on in the tunnel?",
+        "email_id": "borUAVrhTmsljOkqL",
+        "contact_id": "6a455f2a-e1c6-42c7-97b2-c1669bf756a7",
+        "subject": "Re: Soil too cold for transplanting",
+        "date": "2026-12-23"
+      }
+    ],
+    "topic": "Soil"
+  },
+  {
+    "id": "q25",
+    "question": "How do I warm my soil with a crop still growing?",
+    "added": "2026-12-23",
+    "mentions": [
+      {
+        "quote": "What would you suggest as the best solution for warming up the soil in our situation?",
+        "email_id": "borUAVrhTmsljOkqL",
+        "contact_id": "6a455f2a-e1c6-42c7-97b2-c1669bf756a7",
+        "subject": "Re: Soil too cold for transplanting",
+        "date": "2026-12-23"
+      },
+      {
+        "quote": "What are your thoughts?",
+        "email_id": "boroTvCJvHf72f7G2",
+        "contact_id": "bornfmHo1SCzs740E",
+        "subject": "Re: Soil too cold for transplanting",
+        "date": "2026-12-23"
+      }
+    ],
+    "topic": "Soil"
+  },
+  {
+    "id": "q26",
+    "question": "Can I use another compost or seedling mix than Vermont Compost?",
+    "added": "2026-12-23",
+    "mentions": [
+      {
+        "quote": "The vermont compost is hard to find here- can I use another type?",
+        "email_id": "borFnlYci1Lz1ODzL",
+        "contact_id": "borupITrNdmB2ZtC4",
+        "subject": "Re: Compost question",
+        "date": "2026-12-22"
+      },
+      {
+        "quote": "Do you feel strongly about the Vermont compost for vee, or is any seedling mix ok to use?",
+        "email_id": "borNbK4SrStFNV1HK",
+        "contact_id": "bornfmHo1SCzs740E",
+        "subject": "Re: Partnership help request",
+        "date": "2026-12-21"
+      }
+    ],
+    "topic": "Compost"
+  },
+  {
+    "id": "q27",
+    "question": "Can Orisha open my fertigation valve automatically on alternate days?",
+    "added": "2026-12-23",
+    "mentions": [
+      {
+        "quote": "Would it be possible to program that valve to open automatically on alternate days, or would I have to operate it through the app?",
+        "email_id": "borVwKZRC1ifGPWyO",
+        "contact_id": "b3e7925d-978a-4702-84f6-16589b812dbc",
+        "subject": "Re: Fertigation",
+        "date": "2026-12-22"
+      }
+    ],
+    "topic": "Irrigation"
+  },
+  {
+    "id": "q28",
+    "question": "Can I use a different seedling tray size than recommended?",
+    "added": "2026-12-23",
+    "mentions": [
+      {
+        "quote": "Can we use proptek 144s instead of 128s?",
+        "email_id": "borNbK4SrStFNV1HK",
+        "contact_id": "bornfmHo1SCzs740E",
+        "subject": "Re: Partnership help request",
+        "date": "2026-12-21"
+      }
+    ],
+    "topic": "Seedlings"
+  },
+  {
+    "id": "q29",
+    "question": "Do I need the hose siphon if I have a dosatron?",
+    "added": "2026-12-23",
+    "mentions": [
+      {
+        "quote": "We have a dosatron in our greenhouse, should we still buy the hose siphon?",
+        "email_id": "borNbK4SrStFNV1HK",
+        "contact_id": "bornfmHo1SCzs740E",
+        "subject": "Re: Partnership help request",
+        "date": "2026-12-21"
       }
     ],
     "topic": "Irrigation"

@@ -42,9 +42,8 @@ Rules out: polishing one post for weeks, chasing views, picking winners on likes
 2. Keep the offer fixed. Change one thing per trial: on-screen hook first, then spoken opening, content or ask wording.
 3. Film once per topic: one clip, 3 on-screen hooks → 3 reels.
 4. Post the 3 as trial reels on the same day. Target: 15% still watching at the ask (money posts today: 3-6%).
-5. Share the winner with everyone, by hand in the Instagram app.
-6. Log each trial. Twice a week, take 10 minutes to pick the next tests.
-7. Check PROFIT comments across posts, to make sure winners bring growers in.
+5. Log each trial. Twice a week, take 10 minutes to pick the next tests.
+6. Check PROFIT comments across posts, to make sure posts that hold attention also bring growers in.
 
 
 ## What we test
@@ -55,7 +54,7 @@ Rules out: polishing one post for weeks, chasing views, picking winners on likes
 | Hook | % who stay past 3 seconds | On-screen hook, then spoken opening |
 | Content | Average watch time, compared at similar video lengths | Story, example, pace |
 | Call to action | PROFIT comments per person who reaches the ask, pooled across posts | Wording of the ask, same offer |
-| **Whole post: picks the winner** | % still watching at "comment PROFIT", target 15% | One part at a time |
+| **Whole post: main number** | % still watching at "comment PROFIT", target 15% | One part at a time |
 
 Change only one thing per trial. Comments are rare: combine results across several posts before calling a winning call to action.
 
@@ -81,6 +80,7 @@ Start with the goals where we have a real grower story, including Ferme Décembr
 - Recut [Is time on tomatoes wasted?](https://www.instagram.com/reel/DhGmZ14ywng/) from 86 s to about 33 s, then trial it against the 86 s original. Compare the share of viewers still watching at the ask.
     - Keep: "tomato takes too much time" → "it's true, but it's worth it" → 120 hours per bed, $13,000 made, $4,000 in costs → $75 an hour, against $30 for spinach → comment PROFIT
     - Needs: the raw clip
+- Pick a winner among the 3 trials and share it with everyone, by hand in the Instagram app.
 - Test captions: same reel and on-screen hook, different caption.
 - Several spoken hooks per script. Try when all 3 on-screen hooks lose people equally early.
 

@@ -26,8 +26,7 @@ Why we do it: [strategy/instagram-posts.md](../../strategy/instagram-posts.md). 
     - Same caption on all 3 reels
     - Approved reels → trial reels through Windsor → log
 7. Measure: Windsor results + phone screenshot of the retention graph → log.
-8. Decide: choose the winner and the next change. Guillaume shares the winner in the app.
-9. **Archive raw clips** (to automate): Google Drive, Orisha account, through rclone
+8. **Archive raw clips** (to automate): Google Drive, Orisha account, through rclone
     - One folder per script; clip name = date + script name
     - One index: script, date, clip links, transcript, on-screen hooks, results
     - Upload → check the Drive copy is complete → delete from `social/content/reels/` (also deletes it from the phone)
@@ -137,6 +136,7 @@ Judge at a fixed number of views. About 1,000 is a starting point for the hook, 
 ## Later
 
 
+- Winner: pick the best of the 3 trials → app opens the reel → Guillaume taps Share in Instagram.
 - Voice guide: best transcripts → one page every skill reads.
 - Carousels: 5-7 slides from a published reel.
 - Several spoken hooks in the Scripting app and Prompter.

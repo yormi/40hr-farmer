@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Instagram posts</title>
-<meta name="claude:search" content="Flowchart of the Instagram post process: idea, script, film, transfer, edit, approve, post 3 trial reels, measure, pick a winner, share, archive. Shows who does each step and what is built.">
+<meta name="claude:search" content="Flowchart of the Instagram post process, all in the app: idea, script, film, transfer, edit, approve, post 3 trial reels, measure, archive. Marks what is built.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#10191e);--ink:light-dark(#121212,#e8eef1);--muted:light-dark(#555,#9fb0b8);--lane:light-dark(#f5f8f9,#152229);--todo:light-dark(#dfe8ec,#263a44);--built:light-dark(#cde7de,#14463a);--line:light-dark(#7d8d95,#7f929b)}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10191e);--ink:light-dark(#121212,#e8eef1);--muted:light-dark(#555,#9fb0b8);--todo:light-dark(#dfe8ec,#263a44);--built:light-dark(#cde7de,#14463a);--line:light-dark(#7d8d95,#7f929b)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif}
@@ -12,8 +12,7 @@ main{max-width:1480px;margin:0 auto;padding:clamp(20px,3vw,36px) clamp(16px,2.5v
 h1{font:600 clamp(28px,4vw,36px)/1.1 "Source Serif 4",Georgia,serif;margin:0 0 20px}
 .chart{overflow-x:auto}
 svg{display:block;width:100%;min-width:960px;height:auto;font-family:inherit}
-.lane{fill:var(--lane)}.lane-name{fill:var(--muted);font-size:15px;font-weight:600}
-.built{fill:var(--built)}.todo{fill:var(--todo)}.decision{fill:var(--bg);stroke:var(--line);stroke-width:1.5}
+.built{fill:var(--built)}.todo{fill:var(--todo)}
 .name{fill:var(--ink);font-size:17px;font-weight:600}.detail{fill:var(--muted);font-size:14px}
 .path{fill:none;stroke:var(--line);stroke-width:2}.answer{fill:var(--ink);font-size:15px;font-weight:600}
 .key{display:flex;gap:20px;flex-wrap:wrap;margin:16px 0 0;color:var(--muted);font-size:14px}
@@ -22,11 +21,8 @@ svg{display:block;width:100%;min-width:960px;height:auto;font-family:inherit}
 <main>
 <h1>Instagram posts</h1>
 <div class="chart">
-<svg viewBox="0 0 1400 580" role="img" aria-label="Flowchart from idea to shared winner, looping back to the script when no reel wins">
+<svg viewBox="0 0 1400 350" role="img" aria-label="Flowchart from idea to archive, looping back to the next idea">
 <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="var(--line)"/></marker></defs>
-<rect class="lane" x="0" y="20" width="1400" height="160" rx="14"/><text class="lane-name" x="140" y="46">You, in the app</text>
-<rect class="lane" x="0" y="205" width="1400" height="150" rx="14"/><text class="lane-name" x="140" y="231">The app, on its own</text>
-<rect class="lane" x="0" y="405" width="1400" height="160" rx="14"/><text class="lane-name" x="140" y="548">You, in the app · twice a week</text>
 <g id="paths"></g><g id="steps"></g>
 </svg>
 </div>
@@ -34,29 +30,24 @@ svg{display:block;width:100%;min-width:960px;height:auto;font-family:inherit}
 </main>
 <script>
 const steps = [
-  [40, 70, "built", "1. Idea", ["Money posts only"]],
-  [225, 70, "built", "2. Script", ["1 script,", "3 on-screen hooks"]],
-  [410, 70, "built", "3. Film", ["Read the Prompter,", "phone records"]],
-  [595, 240, "todo", "4. Transfer", ["Phone → computer"]],
-  [780, 240, "todo", "5. Edit", ["Cuts, subtitles, CTA,", "1 reel per hook"]],
-  [965, 70, "todo", "6. Approve", ["3 reels side by side"]],
-  [1150, 240, "todo", "7. Post 3 trials", ["Same day,", "same caption"]],
-  [1150, 440, "built", "8. Measure", ["% still watching", "at the ask"]],
-  [595, 440, "todo", "9. Share winner", ["App opens the reel,", "you tap Share"]],
-  [380, 440, "todo", "10. Archive", ["Raw clip →", "Google Drive"]],
+  [30, 20, "built", "1. Idea", ["Money posts only"]],
+  [310, 20, "built", "2. Script", ["1 script,", "3 on-screen hooks"]],
+  [590, 20, "built", "3. Film", ["Read the Prompter,", "phone records"]],
+  [870, 20, "todo", "4. Transfer", ["Phone → computer"]],
+  [1150, 20, "todo", "5. Edit", ["Cuts, subtitles, CTA,", "1 reel per hook"]],
+  [1150, 220, "todo", "6. Approve", ["3 reels side by side"]],
+  [870, 220, "todo", "7. Post 3 trials", ["Same day,", "same caption"]],
+  [590, 220, "built", "8. Measure", ["% still watching", "at the ask"]],
+  [310, 220, "todo", "9. Archive", ["Raw clip →", "Google Drive"]],
 ];
 const paths = [
-  "M200 115H223", "M385 115H408", "M570 115H675V238", "M755 285H778", "M940 285H1045V162", "M1125 115H1230V238",
-  "M1230 330V438", "M1150 485H1042", "M850 485H757", "M595 485H542",
-  "M945 430V380H305V162", "M380 485H120V162",
+  "M250 70H308", "M530 70H588", "M810 70H868", "M1090 70H1148", "M1260 120V218",
+  "M1150 270H1092", "M870 270H812", "M590 270H532", "M310 270H140V122",
 ];
 document.getElementById("paths").innerHTML = paths.map((path) => `<path class="path" d="${path}" marker-end="url(#arrow)"/>`).join("");
 document.getElementById("steps").innerHTML = steps.map(([x, y, state, name, details]) =>
-  `<rect class="${state}" x="${x}" y="${y}" width="160" height="90" rx="10"/><text class="name" x="${x + 14}" y="${y + 29}">${name}</text>` +
-  details.map((detail, index) => `<text class="detail" x="${x + 14}" y="${y + 51 + index * 19}">${detail}</text>`).join("")).join("") +
-  `<path class="decision" d="M945 430 1040 485 945 540 850 485Z"/><text class="name" x="945" y="482" text-anchor="middle">Clear</text><text class="name" x="945" y="502" text-anchor="middle">winner?</text>
-   <text class="answer" x="803" y="475" text-anchor="middle">Yes</text>
-   <text class="answer" x="625" y="372" text-anchor="middle">No: change one thing, trial again</text>
-   <text class="answer" x="230" y="475" text-anchor="middle">Next idea</text>`;
+  `<rect class="${state}" x="${x}" y="${y}" width="220" height="100" rx="10"/><text class="name" x="${x + 18}" y="${y + 33}">${name}</text>` +
+  details.map((detail, index) => `<text class="detail" x="${x + 18}" y="${y + 57 + index * 20}">${detail}</text>`).join("")).join("") +
+  `<text class="answer" x="156" y="195">Next post</text>`;
 </script>
 </body></html>

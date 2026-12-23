@@ -41,7 +41,7 @@ description: Weekly performance analysis of 40hr Farmer Instagram reels: each po
 - Judge drops by beat; `better` / `worse` lines only locate them.
 - Drop during a beat → check the beat before it too.
 - Long reel → judge content by loss per beat, not `stayed_seconds` alone.
-- Content and hook lessons → name the beat, its time and viewers lost.
+- Content and hook lessons → name the beat, its time and % lost of the viewers who entered it.
 
 ## Lessons
 - From confirmed or refuted tests only; unclear → no lesson.

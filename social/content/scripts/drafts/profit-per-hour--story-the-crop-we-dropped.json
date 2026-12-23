@@ -1,6 +1,6 @@
 {
-  "stage": "outline",
-  "step": 2,
+  "stage": "script",
+  "step": 1,
   "outline_transcript": [
     {
       "role": "claude",

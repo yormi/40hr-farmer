@@ -5,7 +5,7 @@
       "date": "2026-12-22",
       "posted_at": "2026-12-22T19:34:03+0000",
       "caption": "Are you sure about your tomato spacing?\n\nUndershooting can c",
-      "views": 984,
+      "views": 989,
       "profit": 0,
       "hold": 0.42,
       "avg_watch_ms": 14692.0,
@@ -27,10 +27,33 @@
       "hook": "unclear",
       "content": "unclear",
       "cta": "unclear"
+    },
+    "https://www.instagram.com/reel/DhD2uiey0JB/": {
+      "cta": "unclear"
+    },
+    "https://www.instagram.com/reel/DhGnXO1uxxE/": {
+      "cta": "unclear"
+    },
+    "https://www.instagram.com/reel/DhGmZ14ywng/": {
+      "cta": "unclear"
     }
   },
   "cta_tags": {
-    "https://www.instagram.com/reel/DhQz5AjRj0v/": "other"
+    "https://www.instagram.com/reel/DhQz5AjRj0v/": "other",
+    "https://www.instagram.com/reel/DhD2uiey0JB/": "other",
+    "https://www.instagram.com/reel/DhGnXO1uxxE/": "other",
+    "https://www.instagram.com/reel/DhGmZ14ywng/": "other"
   },
-  "lessons": []
+  "lessons": [
+    {
+      "text": "Tie the post to a real profit result so the PROFIT CTA feels earned.",
+      "part": "cta",
+      "why": "Guess: $75/hour reel, 64 completers per PROFIT vs 157 median; only 2 PROFIT",
+      "same_as": 0,
+      "retire": null,
+      "reels": [
+        "https://www.instagram.com/reel/DhGmZ14ywng/"
+      ]
+    }
+  ]
 }

@@ -642,5 +642,11 @@
     "Count your leaders per ft²"
   ],
   "screen_hook": "Sure of your spacing ? Small changes can get you a lot",
-  "finished": "2026-12-18"
+  "finished": "2026-12-18",
+  "filmed": "2026-12-23",
+  "bets_filmed": {
+    "hook": "lesson #1: \"Sure of your spacing?\" + \"1 in 3 had their tomatoes spaced too far apart\" makes growers doubt a small fix they can check themselves; hold above median.",
+    "content": "lesson #8: tie the spacing payoff to the CTA goal (more sales for little extra cost, might pay for a manager to take pressure off); average seconds watched past 3 s above median.",
+    "cta": "lesson #0: the $500 to $45K spacing result makes PROFIT feel earned; completers per PROFIT comment better than median."
+  }
 }

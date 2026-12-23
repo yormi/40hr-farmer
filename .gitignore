@@ -25,3 +25,6 @@ _site/
 
 # Synced from Guillaume's phone; may hold private screenshots.
 social/content/analysis/phone-screenshots/
+
+# Raw clips synced from Guillaume's phone.
+/social/content/reels/

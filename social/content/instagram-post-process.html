@@ -1,49 +1,62 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Instagram posts</title>
-<meta name="claude:search" content="A short to-do sheet for the Instagram post process: what is left to build or settle. An eight-step flow in one row of session boxes (anytime capture, scripting, filming, publishing, weekly analysis), with built steps marked; a one-time item to build (voice guide) and a later carousel repurposing tool sit in the chart.">
+<meta name="claude:search" content="Flowchart of the Instagram post process: idea, script, film, transfer, edit, approve, post 3 trial reels, measure, pick a winner, share, archive. Shows who does each step and what is built.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#10191e);--ink:light-dark(#121212,#e8eef1);--mut:light-dark(#555,#9fb0b8);--red:#e3120b;--pan:light-dark(#e3ecf0,#1a2a32);--rule:light-dark(#d5dde1,#2a3b44)}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10191e);--ink:light-dark(#121212,#e8eef1);--muted:light-dark(#555,#9fb0b8);--lane:light-dark(#f5f8f9,#152229);--todo:light-dark(#dfe8ec,#263a44);--built:light-dark(#cde7de,#14463a);--line:light-dark(#7d8d95,#7f929b)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
-main{max-width:1180px;margin:0 auto;padding:clamp(20px,3vw,36px) max(4vw,16px)}
-h1,h2{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.1;margin:0}
-h1{font-size:clamp(28px,4vw,36px);margin-bottom:16px}
-ul{margin:0 0 16px;padding-left:1.1em}li{margin:4px 0}
-h2.sec{font-size:24px;margin-bottom:6px}
-.flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;align-items:start;counter-reset:step}
-.grp{border:1.5px dashed var(--rule);border-radius:10px;padding:8px;display:flex;flex-direction:column;gap:6px}
-.gl{font-size:12px;font-weight:600;color:var(--mut)}
-.st{padding:8px 10px;border-radius:6px;background:var(--pan);counter-increment:step;font-size:15px}
-.st b::before{content:counter(step) ". ";font-family:"Source Serif 4",serif}
-.st span{display:block;color:var(--mut);font-size:13px;line-height:1.35}
-.st.extra{counter-increment:none}.st.extra b::before{content:none}
-.st.built{background:light-dark(#d6ebe4,#123a31)}
-.loop{color:var(--mut);font-size:13px;margin:8px 0 28px;display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
-.key{display:flex;gap:6px;align-items:center}.key i{width:12px;height:12px;border-radius:3px;display:inline-block}.kb{background:light-dark(#d6ebe4,#123a31)}.kt{background:var(--pan);margin-left:8px}
-.sec+.flow{margin-top:12px}
-.also li{margin:8px 0}
-.later{font-size:12px;font-weight:500;padding:1px 8px;border-radius:99px;background:var(--pan);color:var(--mut);margin-left:6px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif}
+main{max-width:1480px;margin:0 auto;padding:clamp(20px,3vw,36px) clamp(16px,2.5vw,36px)}
+h1{font:600 clamp(28px,4vw,36px)/1.1 "Source Serif 4",Georgia,serif;margin:0 0 20px}
+.chart{overflow-x:auto}
+svg{display:block;width:100%;min-width:960px;height:auto;font-family:inherit}
+.lane{fill:var(--lane)}.lane-name{fill:var(--muted);font-size:15px;font-weight:600}
+.built{fill:var(--built)}.todo{fill:var(--todo)}.hand{fill:var(--bg);stroke:var(--line);stroke-width:1.5}
+.name{fill:var(--ink);font-size:17px;font-weight:600}.detail{fill:var(--muted);font-size:14px}
+.path{fill:none;stroke:var(--line);stroke-width:2}.answer{fill:var(--ink);font-size:15px;font-weight:600}
+.key{display:flex;gap:20px;flex-wrap:wrap;margin:16px 0 0;color:var(--muted);font-size:14px}
+.key i{display:inline-block;width:13px;height:13px;border-radius:3px;margin-right:6px;vertical-align:-1px}
 </style></head><body>
 <main>
 <h1>Instagram posts</h1>
-
-
-
-<ol class="flow">
-<li class="grp once"><div class="gl">Once</div><div class="st extra"><b>Voice guide</b><span>Best transcripts → one page every skill reads</span></div></li>
-<li class="grp"><div class="gl">Anytime</div><div class="st built"><b>Capture the idea</b></div></li>
-<li class="grp"><div class="gl">Scripting session</div><div class="st built"><b>Outline</b></div><div class="st built"><b>Script</b></div></li>
-<li class="grp"><div class="gl">Filming session</div><div class="st built"><b>Film</b></div></li>
-<li class="grp"><div class="gl">Publishing session</div><div class="st"><b>Edit</b><span>Cuts, captions, overlays</span></div><div class="st"><b>Caption</b><span>Colleague writes it for now</span></div><div class="st"><b>Publish</b><span>By hand while flagged</span></div></li>
-<li class="grp"><div class="gl">Weekly</div><div class="st built"><b>Analysis</b></div></li>
-<li class="grp"><div class="gl">Repurpose</div><div class="st extra"><b>Carousels</b><span>Later · new tool, 5–7 slides from a published reel</span></div></li>
-</ol>
-<p class="loop">Analysis lessons feed the next ideas. <span class="key"><i class="kb"></i>Built <i class="kt"></i>To build</span></p>
-
-
-
+<div class="chart">
+<svg viewBox="0 0 1400 580" role="img" aria-label="Flowchart from idea to shared winner, looping back to the script when no reel wins">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="var(--line)"/></marker></defs>
+<rect class="lane" x="0" y="20" width="1400" height="160" rx="14"/><text class="lane-name" x="20" y="46">You</text>
+<rect class="lane" x="0" y="205" width="1400" height="150" rx="14"/><text class="lane-name" x="20" y="231">The app</text>
+<rect class="lane" x="0" y="405" width="1400" height="160" rx="14"/><text class="lane-name" x="20" y="548">Review, twice a week</text>
+<g id="paths"></g><g id="steps"></g>
+</svg>
+</div>
+<p class="key"><span><i style="background:var(--built)"></i>Built</span><span><i style="background:var(--todo)"></i>To build</span><span><i style="border:1.5px solid var(--line)"></i>By hand</span></p>
 </main>
+<script>
+const steps = [
+  [40, 70, "built", "1. Idea", ["Money posts only"]],
+  [225, 70, "built", "2. Script", ["1 script,", "3 on-screen hooks"]],
+  [410, 70, "built", "3. Film", ["Read the Prompter,", "with Open Camera"]],
+  [595, 240, "todo", "4. Transfer", ["Phone → computer"]],
+  [780, 240, "todo", "5. Edit", ["Cuts, subtitles, CTA,", "1 reel per hook"]],
+  [965, 70, "todo", "6. Approve", ["3 reels side by side"]],
+  [1150, 240, "todo", "7. Post 3 trials", ["Same day,", "same caption"]],
+  [1150, 440, "built", "8. Measure", ["% still watching", "at the ask"]],
+  [595, 440, "hand", "9. Share winner", ["With everyone,", "in Instagram"]],
+  [380, 440, "todo", "10. Archive", ["Raw clip →", "Google Drive"]],
+];
+const paths = [
+  "M200 115H223", "M385 115H408", "M570 115H675V238", "M755 285H778", "M940 285H1045V162", "M1125 115H1230V238",
+  "M1230 330V438", "M1150 485H1042", "M850 485H757", "M595 485H542",
+  "M945 430V380H305V162", "M380 485H120V162",
+];
+document.getElementById("paths").innerHTML = paths.map((path) => `<path class="path" d="${path}" marker-end="url(#arrow)"/>`).join("");
+document.getElementById("steps").innerHTML = steps.map(([x, y, state, name, details]) =>
+  `<rect class="${state}" x="${x}" y="${y}" width="160" height="90" rx="10"/><text class="name" x="${x + 14}" y="${y + 29}">${name}</text>` +
+  details.map((detail, index) => `<text class="detail" x="${x + 14}" y="${y + 51 + index * 19}">${detail}</text>`).join("")).join("") +
+  `<path class="hand" d="M945 430 1040 485 945 540 850 485Z"/><text class="name" x="945" y="482" text-anchor="middle">Clear</text><text class="name" x="945" y="502" text-anchor="middle">winner?</text>
+   <text class="answer" x="803" y="475" text-anchor="middle">Yes</text>
+   <text class="answer" x="625" y="372" text-anchor="middle">No: change one thing, trial again</text>
+   <text class="answer" x="230" y="475" text-anchor="middle">Next idea</text>`;
+</script>
 </body></html>
